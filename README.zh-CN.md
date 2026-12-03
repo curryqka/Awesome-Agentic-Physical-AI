@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 282 条](PAPERS.md)
+[完整文献索引 · 285 条](PAPERS.md)
 
 本仓库是《面向具身系统的智能体物理 AI 综述：从快慢控制到自进化》的配套阅读清单。综述覆盖机器人操作、移动导航和自动驾驶，讨论系统如何在单个回合中协调快速执行与慢速推理，以及如何利用执行经验保留对后续回合有效的更新。
 
@@ -40,7 +40,7 @@
 
 ## 代表系统
 
-以下 44 个系统来自论文表 2，均输出可执行动作或轨迹。表中列出综述具体讨论的评测设置，系统文献覆盖至 2026 年 11 月下旬。
+本节按五种范式列出 **86 个系统**。每组先列论文表 2 的对照条目（共 44 项），再列配套仓库增补的系统（共 42 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
 
 架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示执行器无需单独调度 S2。“启动时”涵盖任务起点和子任务边界，“事件”指由执行过程中的反馈触发。“冻结”表示没有跨回合保留的更新。
 
@@ -55,6 +55,27 @@
 | [EMMA](https://openreview.net/forum?id=kH3t5lmOU8) | 自动驾驶 · 开环评测 | VLA | 无 | 冻结 |
 | [Neuro-symbolic guard](https://arxiv.org/abs/2608.11451) | 自动驾驶 · 闭环仿真 | E2E | 无 | 冻结 |
 
+| 增补系统 | 应用领域 | 系统如何工作 |
+|---|---|---|
+| [RT-1](https://www.roboticsproceedings.org/rss19/p025.html) | 机器人操作 | Transformer 根据相机观测历史和语言指令预测离散化的机器人动作。 |
+| [RT-2](https://proceedings.mlr.press/v229/zitkovich23a.html) | 机器人操作 | 把机器人动作编码为词元，使视觉语言模型能同时学习机器人控制与网络图文任务。 |
+| [Diffusion Policy](https://journals.sagepub.com/doi/10.1177/02783649241273668) | 机器人操作 | 条件扩散模型对动作序列去噪，并随新观测到来重新规划。 |
+| [ACT (ALOHA)](https://www.roboticsproceedings.org/rss19/p016.html) | 机器人操作 | 策略从遥操作示范中学习成段预测动作，协调双臂完成精细操作。 |
+| [PerAct](https://proceedings.mlr.press/v205/shridhar23a.html) | 机器人操作 | 策略根据语言指令，从体素化场景中选择三维操作动作。 |
+| [VIMA](https://arxiv.org/abs/2210.03094) | 机器人操作 | 用交错排列的文字和图像指定操作任务，策略结合提示与交互历史预测动作。 |
+| [Octo](https://roboticsproceedings.org/rss20/p090.html) | 机器人操作 | 通用策略在多种机器人的轨迹上预训练，再适配新的观测类型和动作空间。 |
+| [3D Diffusion Policy (DP3)](https://www.roboticsproceedings.org/rss20/p067.html) | 机器人操作 | 从点云中提取紧凑的三维表示，用它引导扩散策略生成操作动作。 |
+| [DD-PPO PointGoal agent](https://openreview.net/forum?id=H1gX8C4YPr) | 移动导航 | 用分布式强化学习训练导航策略，在未见过的仿真环境中到达指定目标点。 |
+| [HAMT](https://arxiv.org/abs/2110.13309) | 移动导航 | 导航模型结合语言指令与历史全景观测，选择下一步移动方向。 |
+| [ViNT](https://proceedings.mlr.press/v229/shah23a.html) | 移动导航 | 同一个视觉策略在多个机器人平台的数据上学习，根据目标图像预测航路点。 |
+| [NoMaD](https://arxiv.org/abs/2310.07896) | 移动导航 | 通过遮蔽目标图像，让同一个扩散策略既能朝已知目标导航，也能在未知环境中探索。 |
+| [Learning by Cheating](https://proceedings.mlr.press/v100/chen20a.html) | 自动驾驶 | 视觉驾驶策略通过模仿能够读取仿真器特权状态的教师学习控制。 |
+| [TransFuser](https://doi.org/10.1109/TPAMI.2022.3200245) | 自动驾驶 | 用 Transformer 融合相机与激光雷达特征，引导驾驶策略。 |
+| [TCP](https://arxiv.org/abs/2206.08129) | 自动驾驶 | 利用轨迹预测分支引导控制量预测，实现端到端驾驶。 |
+| [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | 自动驾驶 | 将跟踪、建图、运动预测和占用预测连接到自车规划目标。 |
+| [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | 自动驾驶 | 用向量表示道路几何和交通参与者运动，约束自车轨迹规划。 |
+| [DriveAdapter](https://arxiv.org/abs/2308.00398) | 自动驾驶 | 用适配器将感知特征对齐到已训练驾驶规划器所需的表示。 |
+
 ### 程序化与工具调用智能体
 
 | 系统 | 领域与评测 | S1 / S2 架构 | 触发与调度 | 更新对象与反馈 |
@@ -65,6 +86,18 @@
 | [HITCH](https://arxiv.org/abs/2611.08039) | 操作 · 仿真与实机 | E2E · 程序或工具 | 启动时 | 冻结 |
 | [ForceHarness](https://arxiv.org/abs/2611.21099) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 启动时 | 冻结 |
 | [MTRDrive](https://doi.org/10.1109/ICRA57385.2026.11697309) | 自动驾驶 · 开环评测 | VLA · 程序或工具 | 启动时 | 冻结 |
+
+| 增补系统 | 应用领域 | 系统如何工作 |
+|---|---|---|
+| [SayCan](https://proceedings.mlr.press/v205/ichter23a.html) | 移动操作 | 把语言模型对任务相关性的判断与机器人对技能可执行性的估计结合起来，选择下一项技能。 |
+| [Inner Monologue](https://proceedings.mlr.press/v205/huang23c.html) | 机器人操作 | 语言规划器根据场景与技能执行结果的反馈决定下一步行动。 |
+| [VoxPoser](https://proceedings.mlr.press/v229/huang23b.html) | 机器人操作 | 语言模型生成代码来构建三维价值图，运动规划器据此生成机器人轨迹。 |
+| [ReKep](https://proceedings.mlr.press/v270/huang25g.html) | 机器人操作 | 视觉语言模型将任务步骤写成关键点约束，优化器据此求解机器人运动。 |
+| [SayPlan](https://proceedings.mlr.press/v229/rana23a.html) | 移动操作 | 语言规划器搜索三维场景图，利用仿真反馈修订跨房间任务计划。 |
+| [LLM-Planner](https://arxiv.org/abs/2212.04088) | 移动操作 | 语言规划器利用少量示例生成子目标，并在执行家居指令时依据观测更新计划。 |
+| [SayNav](https://arxiv.org/abs/2309.04077) | 移动导航 | 用场景图约束语言模型生成的子目标，再由局部导航策略逐个执行。 |
+| [Agent-Driver](https://openreview.net/forum?id=UPE6WYE8vg) | 自动驾驶 | 语言智能体在规划自车轨迹前调用驾驶工具并检索过往经验。 |
+| [LanguageMPC](https://arxiv.org/abs/2310.03026) | 自动驾驶 | 语言模型将高层驾驶决策转换为模型预测控制器的参数。 |
 
 ### 快慢双系统架构
 
@@ -83,6 +116,17 @@
 | [AutoAgent0](https://arxiv.org/abs/2610.18866) | 自动驾驶 · 闭环仿真 | E2E · 程序或工具 | 事件 | 冻结 |
 | [Dual-process planner](https://arxiv.org/abs/2610.04088) | 自动驾驶 · 闭环仿真 | E2E · 规则 | 价值或不确定性 | 冻结 |
 
+| 增补系统 | 应用领域 | 系统如何工作 |
+|---|---|---|
+| [RoboDual](https://arxiv.org/abs/2410.08001) | 机器人操作 | 低频通用策略提供指导，高频专用策略负责生成机器人动作。 |
+| [HiRT](https://proceedings.mlr.press/v270/zhang25b.html) | 机器人操作 | 快速控制器复用最近一次视觉语言表示，慢速模型按较低频率更新该表示。 |
+| [Hi Robot](https://proceedings.mlr.press/v267/shi25d.html) | 机器人操作 | 高层 VLA 将开放式请求或口头纠正转换为低层 VLA 可执行的指令。 |
+| [GR00T N1](https://arxiv.org/abs/2503.14734) | 机器人操作 | 以较低频率运行的视觉语言主干为快速动作模块提供条件，驱动人形机器人。 |
+| [ThinkAct](https://papers.neurips.cc/paper_files/paper/2025/hash/7749f9c0d5ff109231be21e910a3ced2-Abstract-Conference.html) | 机器人操作 | 推理模型将视觉计划编码为潜在表示，再交给独立的动作策略执行。 |
+| [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | 移动导航 | VLA 给出前进距离等空间指令，由足式运动策略转换为关节动作。 |
+| [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 | 驾驶规划器与视觉语言模型共享视觉特征，并按各自的频率运行。 |
+| [ETA](https://openaccess.thecvf.com/content/ICCV2025/html/Hamdan_ETA_Efficiency_through_Thinking_Ahead_A_Dual_Approach_to_Self-Driving_ICCV_2025_paper.html) | 自动驾驶 | 快速驾驶策略利用对慢模型特征的预测，在等待下一次慢速推理时继续决策。 |
+
 ### 统一快慢模型
 
 | 系统 | 领域与评测 | S1 / S2 架构 | 触发与调度 | 更新对象与反馈 |
@@ -95,6 +139,12 @@
 | [AutoVLA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
 | [CoC-CFG](https://arxiv.org/abs/2610.40002) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
 | [Scene-Adaptive VLA](https://arxiv.org/abs/2610.24590) | 自动驾驶 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
+
+| 增补系统 | 应用领域 | 系统如何工作 |
+|---|---|---|
+| [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | 机器人操作 | 扩散策略在预测动作时学习未来观测的潜在表示。 |
+| [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | 自动驾驶 | 驾驶 VLM 为扩散轨迹规划器提供条件，再用强化学习训练规划器。 |
+| [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | 自动驾驶 | 模型学习在哪些场景下显式推理能改善轨迹，从而决定何时启用慢思考模式。 |
 
 ### 自进化智能体
 
@@ -112,6 +162,13 @@
 | [FastHarness](https://arxiv.org/abs/2610.31427) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 价值或不确定性 · 跨回合 | 运行时支撑系统 · 学习型评估器 |
 | [REINS](https://arxiv.org/abs/2611.10748) | 自动驾驶 · 闭环仿真 · 开环评测 | 规则 · 独立视觉语言模型 | 事件 · 跨回合 | 记忆或规则 · 规则验证 |
 | [EvoAD](https://arxiv.org/abs/2610.23886) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E · WAM | 跨回合 | 记忆或规则 · 学习型评估器 |
+
+| 增补系统 | 应用领域 | 系统如何工作 |
+|---|---|---|
+| [RoboCat](https://arxiv.org/abs/2306.11706) | 机器人操作 | 适配新任务的智能体采集机器人轨迹，扩充下一轮通用策略的训练数据。 |
+| [π*₀.₆ (RECAP)](https://www.roboticsproceedings.org/rss22/p087.html) | 机器人操作 | 利用真实机器人的执行轨迹与专家纠正，通过优势条件化训练更新策略。 |
+| [DiLu](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | 自动驾驶 | 驾驶智能体复盘决策，将所得经验存入记忆，并在后续场景中检索。 |
+| [LeapAD](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | 自动驾驶 | 慢速分析过程将经验写入记忆库，为后续驾驶决策提供指导。 |
 
 ## 基准与评测
 

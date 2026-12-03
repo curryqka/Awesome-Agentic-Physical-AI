@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 282 works](PAPERS.md)
+[Full paper index · 285 works](PAPERS.md)
 
 A curated companion reading list for **A Survey of Agentic Physical AI for Embodied Systems: From Fast-Slow Control to Self-Evolution**.
 
@@ -42,7 +42,7 @@ The survey distinguishes four within-episode designs: pre-agentic baselines, pro
 
 ## Representative systems
 
-The list below follows the manuscript's Table 2: 44 systems that output executable actions or trajectories. The entries reflect the settings reviewed in the manuscript, not necessarily all settings in each original work. Source links are taken from its bibliography. Coverage extends through late November 2026.
+This section lists **86 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (44 systems in total), followed by additional systems in the companion guide (42 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = no separately scheduled S2 call. **Triggers:** Setup = task start or subtask boundary; Event = execution event; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
@@ -57,6 +57,27 @@ The list below follows the manuscript's Table 2: 44 systems that output executab
 | [EMMA](https://openreview.net/forum?id=kH3t5lmOU8) | AD · Sim-OL | VLA | None | Frozen |
 | [Neuro-symbolic guard](https://arxiv.org/abs/2608.11451) | AD · Sim-CL | E2E | None | Frozen |
 
+| Additional system | Domain | How it works |
+|---|---|---|
+| [RT-1](https://www.roboticsproceedings.org/rss19/p025.html) | Manipulation | A transformer maps a camera history and a language instruction to discretized robot actions. |
+| [RT-2](https://proceedings.mlr.press/v229/zitkovich23a.html) | Manipulation | Robot actions are encoded as tokens so a vision-language model can learn control alongside web tasks. |
+| [Diffusion Policy](https://journals.sagepub.com/doi/10.1177/02783649241273668) | Manipulation | A conditional diffusion model denoises an action sequence and replans as new observations arrive. |
+| [ACT (ALOHA)](https://www.roboticsproceedings.org/rss19/p016.html) | Manipulation | A policy trained on teleoperated demonstrations predicts action chunks for coordinated two-arm manipulation. |
+| [PerAct](https://proceedings.mlr.press/v205/shridhar23a.html) | Manipulation | A language-conditioned policy selects a 3D action from a voxelized scene. |
+| [VIMA](https://arxiv.org/abs/2210.03094) | Manipulation | Interleaved text and images specify manipulation tasks, and the policy predicts actions from the prompt and interaction history. |
+| [Octo](https://roboticsproceedings.org/rss20/p090.html) | Manipulation | A generalist policy pretrained on trajectories from multiple robots can be adapted to new observations and action spaces. |
+| [3D Diffusion Policy (DP3)](https://www.roboticsproceedings.org/rss20/p067.html) | Manipulation | A compact point-cloud representation conditions a diffusion policy for manipulation. |
+| [DD-PPO PointGoal agent](https://openreview.net/forum?id=H1gX8C4YPr) | Navigation | Distributed reinforcement learning trains a navigation policy to reach a specified goal in unseen simulated environments. |
+| [HAMT](https://arxiv.org/abs/2110.13309) | Navigation | A navigation transformer uses the instruction and a history of panoramic observations to choose the next move. |
+| [ViNT](https://proceedings.mlr.press/v229/shah23a.html) | Navigation | One goal-conditioned visual policy learns from several robot platforms and predicts waypoints toward a goal image. |
+| [NoMaD](https://arxiv.org/abs/2310.07896) | Navigation | Masking the goal image lets one diffusion policy generate navigation or exploration actions. |
+| [Learning by Cheating](https://proceedings.mlr.press/v100/chen20a.html) | Driving | A vision-based driver imitates a teacher that can observe the privileged simulator state. |
+| [TransFuser](https://doi.org/10.1109/TPAMI.2022.3200245) | Driving | Transformer fusion combines camera and LiDAR features to guide the driving policy. |
+| [TCP](https://arxiv.org/abs/2206.08129) | Driving | A trajectory prediction branch guides direct control prediction for end-to-end driving. |
+| [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | Driving | Tracking, mapping, motion forecasting and occupancy prediction support a shared planning objective. |
+| [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | Driving | Vectorized road geometry and agent motion constrain the planned ego trajectory. |
+| [DriveAdapter](https://arxiv.org/abs/2308.00398) | Driving | An adapter aligns learned perception features with the representations expected by a trained driving planner. |
+
 ### Programmatic and tool-using agents
 
 | System | Domain & evaluation | S1 / S2 architecture | Trigger / schedule | Update & signal |
@@ -67,6 +88,18 @@ The list below follows the manuscript's Table 2: 44 systems that output executab
 | [HITCH](https://arxiv.org/abs/2611.08039) | Manip. · S+R | E2E · Code/Tool | Setup | Frozen |
 | [ForceHarness](https://arxiv.org/abs/2611.21099) | Manip. · S+R | Rule · Code/Tool | Setup | Frozen |
 | [MTRDrive](https://doi.org/10.1109/ICRA57385.2026.11697309) | AD · Sim-OL | VLA · Code/Tool | Setup | Frozen |
+
+| Additional system | Domain | How it works |
+|---|---|---|
+| [SayCan](https://proceedings.mlr.press/v205/ichter23a.html) | Mobile manipulation | Skill selection combines a language model’s estimate of task relevance with the robot’s estimate of skill feasibility. |
+| [Inner Monologue](https://proceedings.mlr.press/v205/huang23c.html) | Manipulation | A language planner uses feedback about the scene and skill outcomes to choose what the robot should do next. |
+| [VoxPoser](https://proceedings.mlr.press/v229/huang23b.html) | Manipulation | Language-generated code builds 3D value maps that a motion planner uses to synthesize robot trajectories. |
+| [ReKep](https://proceedings.mlr.press/v270/huang25g.html) | Manipulation | A vision-language model expresses task stages as constraints on keypoints. An optimizer turns them into motions. |
+| [SayPlan](https://proceedings.mlr.press/v229/rana23a.html) | Mobile manipulation | A language planner searches a 3D scene graph and revises multi-room robot plans using simulator feedback. |
+| [LLM-Planner](https://arxiv.org/abs/2212.04088) | Mobile manipulation | Few-shot language planning uses observations to update subgoals during household instruction following. |
+| [SayNav](https://arxiv.org/abs/2309.04077) | Navigation | A scene graph grounds language-generated subgoals that a local navigation policy executes. |
+| [Agent-Driver](https://openreview.net/forum?id=UPE6WYE8vg) | Driving | A language agent queries driving tools and retrieves past experience before planning an ego trajectory. |
+| [LanguageMPC](https://arxiv.org/abs/2310.03026) | Driving | A language model translates high-level driving decisions into parameters for a model-predictive controller. |
 
 ### Fast-slow dual-system architectures
 
@@ -85,6 +118,17 @@ The list below follows the manuscript's Table 2: 44 systems that output executab
 | [AutoAgent0](https://arxiv.org/abs/2610.18866) | AD · Sim-CL | E2E · Code/Tool | Event | Frozen |
 | [Dual-process planner](https://arxiv.org/abs/2610.04088) | AD · Sim-CL | E2E · Rule | Val/Unc | Frozen |
 
+| Additional system | Domain | How it works |
+|---|---|---|
+| [RoboDual](https://arxiv.org/abs/2410.08001) | Manipulation | A slower generalist supplies guidance to a faster specialist that produces the robot’s actions. |
+| [HiRT](https://proceedings.mlr.press/v270/zhang25b.html) | Manipulation | The fast controller reuses the most recent vision-language representation while the slow model refreshes it. |
+| [Hi Robot](https://proceedings.mlr.press/v267/shi25d.html) | Manipulation | A high-level VLA translates an open-ended request or verbal correction into instructions for a low-level VLA. |
+| [GR00T N1](https://arxiv.org/abs/2503.14734) | Manipulation | A slower vision-language backbone conditions a fast action module for humanoid control. |
+| [ThinkAct](https://papers.neurips.cc/paper_files/paper/2025/hash/7749f9c0d5ff109231be21e910a3ced2-Abstract-Conference.html) | Manipulation | A reasoning model encodes a visual plan into a latent representation used by a separate action policy. |
+| [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | Navigation | A VLA issues spatial commands, such as a forward distance, for a learned legged-locomotion policy to execute. |
+| [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | Driving | A driving planner and a vision-language model share visual features and run on different schedules. |
+| [ETA](https://openaccess.thecvf.com/content/ICCV2025/html/Hamdan_ETA_Efficiency_through_Thinking_Ahead_A_Dual_Approach_to_Self-Driving_ICCV_2025_paper.html) | Driving | A fast driving policy uses a forecast of slow-model features while the next expensive inference is pending. |
+
 ### Unified fast-slow models
 
 | System | Domain & evaluation | S1 / S2 architecture | Trigger / schedule | Update & signal |
@@ -97,6 +141,12 @@ The list below follows the manuscript's Table 2: 44 systems that output executab
 | [AutoVLA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | AD · Sim-OL · Sim-CL | Unified | Val/Unc | Frozen |
 | [CoC-CFG](https://arxiv.org/abs/2610.40002) | AD · Sim-OL · Sim-CL | Unified | Val/Unc | Frozen |
 | [Scene-Adaptive VLA](https://arxiv.org/abs/2610.24590) | AD · Sim-CL | Unified | Val/Unc | Frozen |
+
+| Additional system | Domain | How it works |
+|---|---|---|
+| [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | Manipulation | A diffusion policy learns to anticipate future observations in latent space while predicting actions. |
+| [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | Driving | A driving VLM conditions a diffusion trajectory planner, which is further trained with reinforcement learning. |
+| [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | Driving | The model learns when explicit reasoning improves a trajectory enough to use its slow mode. |
 
 ### Self-evolving agents
 
@@ -114,6 +164,13 @@ The list below follows the manuscript's Table 2: 44 systems that output executab
 | [FastHarness](https://arxiv.org/abs/2610.31427) | Manip. · Sim-CL | VLA · Ext-VLM | Val/Unc · Cross-Ep | Harness · Judge |
 | [REINS](https://arxiv.org/abs/2611.10748) | AD · Sim-CL · Sim-OL | Rule · Ext-VLM | Event · Cross-Ep | Mem/Rule · Rule Verif. |
 | [EvoAD](https://arxiv.org/abs/2610.23886) | AD · Sim-OL · Sim-CL | E2E · WAM | Cross-Ep | Mem/Rule · Judge |
+
+| Additional system | Domain | How it works |
+|---|---|---|
+| [RoboCat](https://arxiv.org/abs/2306.11706) | Manipulation | A task-adapted agent collects new robot trajectories that are added to the data for the next generalist policy. |
+| [π*₀.₆ (RECAP)](https://www.roboticsproceedings.org/rss22/p087.html) | Manipulation | Real robot rollouts and expert corrections supply experience for advantage-conditioned policy updates. |
+| [DiLu](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | Driving | The driving agent reflects on its decisions, stores the resulting experience and retrieves it in later scenarios. |
+| [LeapAD](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | Driving | A slower analytical process contributes experience to a memory bank that guides later driving decisions. |
 
 ## Benchmarks and evaluations
 

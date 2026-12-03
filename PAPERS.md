@@ -2,9 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The current survey bibliography contains **271 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 11 further readings selected for this repository.
+The current survey bibliography contains **271 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 14 further readings selected for this repository.
 
-本索引收录当前综述书目的 **271 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 11 篇拓展阅读，年份按所链版本标注。
+本索引收录当前综述书目的 **271 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 14 篇拓展阅读，年份按所链版本标注。
 
 [Manuscript bibliography · 稿件书目](#bibliography) · [Further reading · 拓展阅读](#further-reading)
 
@@ -392,3 +392,6 @@ The current survey bibliography contains **271 works**. Section numbers show whe
 | 2023 | [SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments](https://arxiv.org/abs/2309.04077) | Navigation / 移动导航 |
 | 2023 | [RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation](https://arxiv.org/abs/2306.11706) | Cross-episode learning / 跨回合学习 |
 | 2023 | [DriveAdapter: Breaking the Coupling Barrier of Perception and Planning in End-to-End Autonomous Driving](https://arxiv.org/abs/2308.00398) | Driving policy training / 驾驶策略训练 |
+| 2021 | [History Aware Multimodal Transformer for Vision-and-Language Navigation](https://arxiv.org/abs/2110.13309) | Instruction-following navigation / 指令导航 |
+| 2023 | [ViNT: A Foundation Model for Visual Navigation](https://proceedings.mlr.press/v229/shah23a.html) | Visual navigation / 视觉导航 |
+| 2023 | [NoMaD: Goal Masked Diffusion Policies for Navigation and Exploration](https://arxiv.org/abs/2310.07896) | Navigation and exploration / 导航与探索 |
