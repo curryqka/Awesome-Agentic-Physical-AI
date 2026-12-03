@@ -1,5 +1,9 @@
 # Awesome Agentic Physical AI 🤖🚗
 
+**English** | [简体中文](README.zh-CN.md)
+
+[Full paper index · 282 works](PAPERS.md)
+
 A curated companion reading list for **A Survey of Agentic Physical AI for Embodied Systems: From Fast-Slow Control to Self-Evolution**.
 
 > **Working draft.** This repository follows the current manuscript and is intended for author review. Paper, project and citation links will be added when available. Individual bibliography links and table entries should be checked against their primary sources before release.
@@ -8,12 +12,24 @@ This survey brings together work on robot manipulation, mobile navigation and au
 
 ## Contents
 
+- [Landmark reading guide](#landmark-reading-guide)
+- [Full paper index](PAPERS.md)
 - [Overview](#overview)
 - [Representative systems](#representative-systems)
 - [Benchmarks and evaluations](#benchmarks-and-evaluations)
 - [Training and evaluation](#training-and-evaluation)
 - [Contributing](#contributing)
 - [Citation](#citation)
+
+## Landmark reading guide
+
+| Topic | Reading question | Start with |
+|---|---|---|
+| Language-guided planning | How does a language instruction become an executable skill or program? | [SayCan](https://proceedings.mlr.press/v205/ichter23a.html) · [Code as Policies](https://ieeexplore.ieee.org/document/10160591) · [PaLM-E](https://proceedings.mlr.press/v202/driess23a.html) |
+| Robot policies | How do diffusion policies and vision-language-action models represent actions? | [Diffusion Policy](https://journals.sagepub.com/doi/10.1177/02783649241273668) · [RT-2](https://proceedings.mlr.press/v229/zitkovich23a.html) · [OpenVLA](https://proceedings.mlr.press/v270/kim25c.html) · [π₀](https://www.roboticsproceedings.org/rss21/p010.html) |
+| Driving and planning | How does a driving system connect perception to planning and control? | [TransFuser](https://doi.org/10.1109/TPAMI.2022.3200245) · [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) · [DriveVLM](https://proceedings.mlr.press/v270/tian25c.html) |
+| Data and evaluation | What can a dataset, a simulator and a closed-loop benchmark each measure? | [Open X-Embodiment](https://ieeexplore.ieee.org/document/10611477) · [LIBERO](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html) · [CARLA](https://proceedings.mlr.press/v78/dosovitskiy17a.html) · [nuScenes](https://openaccess.thecvf.com/content_CVPR_2020/html/Caesar_nuScenes_A_Multimodal_Dataset_for_Autonomous_Driving_CVPR_2020_paper.html) · [Bench2Drive](https://proceedings.neurips.cc/paper_files/paper/2024/hash/017761f94a1cd66d01c041aff85492c4-Abstract-Datasets_and_Benchmarks_Track.html) |
+| Learning from experience | How can data collected by a policy improve later behavior? | [DAgger](https://proceedings.mlr.press/v15/ross11a.html) · [RoboCat](https://arxiv.org/abs/2306.11706) |
 
 ## Overview
 
