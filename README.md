@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 285 works](PAPERS.md)
+[Full paper index · 744 works](PAPERS.md)
 
 A curated companion reading list for **A Survey of Agentic Physical AI for Embodied Systems: From Fast-Slow Control to Self-Evolution**.
 
@@ -42,7 +42,7 @@ The survey distinguishes four within-episode designs: pre-agentic baselines, pro
 
 ## Representative systems
 
-This section lists **86 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (44 systems in total), followed by additional systems in the companion guide (42 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
+This section lists **156 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (101 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = no separately scheduled S2 call. **Triggers:** Setup = task start or subtask boundary; Event = execution event; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
@@ -77,6 +77,14 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | Driving | Tracking, mapping, motion forecasting and occupancy prediction support a shared planning objective. |
 | [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | Driving | Vectorized road geometry and agent motion constrain the planned ego trajectory. |
 | [DriveAdapter](https://arxiv.org/abs/2308.00398) | Driving | An adapter aligns learned perception features with the representations expected by a trained driving planner. |
+| [Commit2Drive](https://arxiv.org/abs/2611.34614) | Driving | A driving VLA treats its language decision as a commitment that the planned trajectory must satisfy. |
+| [SilentWAM](https://arxiv.org/abs/2611.29125) | Driving | A driving world action model plans from the hidden states of masked future tokens instead of decoding future frames. |
+| [FastWorld](https://arxiv.org/abs/2611.28779) | Driving | A decision-aware driving world model supports planning at 132 frames per second. |
+| [Dynamic Forcing](https://arxiv.org/abs/2611.33799) | Manipulation | A world action model keeps a few dynamic tokens and uses dense future frames only as training-time guidance. |
+| [ζ₀](https://arxiv.org/abs/2611.29277) | Humanoid control | A humanoid world action model jointly predicts the scene and the body’s response. |
+| [nanoAstra](https://arxiv.org/abs/2611.29338) | Manipulation | A 9B VLM is trained as a manipulation foundation model that acts through parameterized semantic action primitives. |
+| [OpenFlyV2](https://arxiv.org/abs/2610.39287) | Navigation | An onboard aerial VLA generates flight waypoints at 10 Hz on a Jetson Orin NX. |
+| [VLA ≈ kNN](https://arxiv.org/abs/2611.13160) | Manipulation | Retrieving demonstration action chunks without training gives a strong reference point for VLA evaluation. |
 
 ### Programmatic and tool-using agents
 
@@ -87,6 +95,8 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [Reins arm harness](https://arxiv.org/abs/2611.16632) | Manip. · Real | Rule · Code/Tool | Setup | Frozen |
 | [HITCH](https://arxiv.org/abs/2611.08039) | Manip. · S+R | E2E · Code/Tool | Setup | Frozen |
 | [ForceHarness](https://arxiv.org/abs/2611.21099) | Manip. · S+R | Rule · Code/Tool | Setup | Frozen |
+| [ZAP](https://arxiv.org/abs/2610.35817) | Manip. · S+R | Rule · Code/Tool | Event | Frozen |
+| [Robo-MOPD](https://arxiv.org/abs/2611.30997) | Manip. · Sim-CL | VLA · Code/Tool | Event | Frozen |
 | [MTRDrive](https://doi.org/10.1109/ICRA57385.2026.11697309) | AD · Sim-OL | VLA · Code/Tool | Setup | Frozen |
 
 | Additional system | Domain | How it works |
@@ -100,6 +110,15 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [SayNav](https://arxiv.org/abs/2309.04077) | Navigation | A scene graph grounds language-generated subgoals that a local navigation policy executes. |
 | [Agent-Driver](https://openreview.net/forum?id=UPE6WYE8vg) | Driving | A language agent queries driving tools and retrieves past experience before planning an ego trajectory. |
 | [LanguageMPC](https://arxiv.org/abs/2310.03026) | Driving | A language model translates high-level driving decisions into parameters for a model-predictive controller. |
+| [RoboHarness-RL](https://arxiv.org/abs/2611.32016) | Manipulation | A compact VLM learns multi-turn tool calls for manipulation through reinforcement learning on task outcomes. |
+| [EmbodyAgent](https://arxiv.org/abs/2611.26196) | Manipulation | A code-as-policy VLM agent is post-trained with teacher distillation, supervised fine-tuning and reinforcement learning. |
+| [ACAP](https://arxiv.org/abs/2611.31205) | Manipulation | Several coding agents control one robot asynchronously to reduce the time cost of control. |
+| [SketchMate](https://arxiv.org/abs/2610.41844) | Manipulation | A VLM measures geometric primitives and mate frames with tools, and a planner performs precision insertion. |
+| [WorldSketch](https://arxiv.org/abs/2611.00513) | Mobile manipulation | A VLM builds a minimal kinematic world model on which a geometric planner optimizes contact and motion. |
+| [Objectives as Policies](https://arxiv.org/abs/2611.18298) | Manipulation | A VLM writes staged cost programs that a shared sampling-based model-predictive controller executes. |
+| [3D skill envelopes](https://arxiv.org/abs/2611.32245) | Manipulation | The volume swept by a frozen VLA’s successful executions becomes a tool for skill ordering and code repair. |
+| [PyRUA-Dex](https://arxiv.org/abs/2611.33144) | Manipulation | Skills explored by parallel coding agents are distilled into programmatic bimanual dexterous policies. |
+| [CodeWAM](https://arxiv.org/abs/2611.32483) | Driving | Executable code represents ego dynamics inside a driving world action model that scores candidate plans. |
 
 ### Fast-slow dual-system architectures
 
@@ -111,6 +130,8 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [TUD](https://arxiv.org/abs/2610.05025) | Manip. · S+R | VLA · Ext-VLM | Val/Unc | Frozen |
 | [ASPEN](https://arxiv.org/abs/2610.36285) | Nav. · Sim-CL | Rule · Ext-VLM | Val/Unc | Frozen |
 | [LOGIV](https://arxiv.org/abs/2610.40016) | Manip. · S+R | VLA · Rule | Event | Frozen |
+| [RePlan-VLA](https://arxiv.org/abs/2611.23843) | Manip. · S+R | WAM · Ext-VLM | Event | Frozen |
+| [RoC](https://arxiv.org/abs/2611.26341) | Manip. · S+R | WAM · Ext-VLM | Event | Frozen |
 | [DriveVLM-Dual](https://proceedings.mlr.press/v270/tian25c.html) | AD · S+R | E2E · Ext-VLM | Fixed | Frozen |
 | [Senna](https://link.springer.com/article/10.1007/s11263-026-03002-y) | AD · Sim-OL | E2E · Ext-VLM | Unreported | Frozen |
 | [FASIONAD++](https://doi.org/10.1109/ICRA57385.2026.11696634) | AD · Sim-OL · Sim-CL | E2E · Ext-VLM | Val/Unc | Frozen |
@@ -128,6 +149,21 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | Navigation | A VLA issues spatial commands, such as a forward distance, for a learned legged-locomotion policy to execute. |
 | [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | Driving | A driving planner and a vision-language model share visual features and run on different schedules. |
 | [ETA](https://openaccess.thecvf.com/content/ICCV2025/html/Hamdan_ETA_Efficiency_through_Thinking_Ahead_A_Dual_Approach_to_Self-Driving_ICCV_2025_paper.html) | Driving | A fast driving policy uses a forecast of slow-model features while the next expensive inference is pending. |
+| [DASH](https://arxiv.org/abs/2611.11854) | Manipulation | A humanoid VLA runs its vision-language backbone and action head as separate processes, so control keeps its rate. |
+| [Leap-VLA](https://arxiv.org/abs/2611.01011) | Manipulation | A high-rate action expert is conditioned on the age of a cached low-rate VLM state. |
+| [CauSyncVLA](https://arxiv.org/abs/2611.25667) | Manipulation | A causal latent world model predicts current perception from delayed visual anchors for asynchronous control. |
+| [Asynchronous Robot Policies](https://arxiv.org/abs/2611.05155) | Manipulation | A lightweight action expert reads the latest key-value memory of a semantic VLM and is trained for its staleness. |
+| [REA](https://arxiv.org/abs/2610.42053) | Manipulation | Policies are routed by success rates measured in advance, a visual judge checks each policy return, and a shared-budget ladder escalates recovery. |
+| [RoboHarness-Zero](https://arxiv.org/abs/2611.30550) | Manipulation | A frozen VLA handles continuous control while a zero-shot VLM plans, monitors and falls back to primitive code. |
+| [EmboEagle](https://arxiv.org/abs/2611.31173) | Manipulation | A stateful VLM supervises a world action model in long-horizon manipulation. |
+| [InteractVLA](https://arxiv.org/abs/2611.22584) | Manipulation | A flow-based VLA becomes a steerable tool that follows agent-specified end-effector targets. |
+| [AgenticJevNav](https://arxiv.org/abs/2611.19912) | Navigation | A navigation agent consults a judge only when it is blocked, fails or makes little progress. |
+| [LeaP-VLN](https://arxiv.org/abs/2611.20676) | Navigation | An independent progress verifier confirms subtask completion before the navigation agent advances. |
+| [MATCH](https://arxiv.org/abs/2610.38248) | Navigation | Planner and executor are trained jointly on-policy for instruction following in continuous environments. |
+| [LLM-guided planar loco-manipulation](https://arxiv.org/abs/2610.40248) | Mobile manipulation | An LLM planner outputs skills, objects and geometric targets for a quadruped that pushes objects. |
+| [VG-Steer](https://arxiv.org/abs/2611.25199) | Manipulation | A VLM selects task-relevant entity pairs and transfers fine motions from successful trajectories to steer a frozen policy. |
+| [Robo-MLT](https://arxiv.org/abs/2611.13039) | Manipulation | A dual-system design coordinates high-level planning and low-level execution in long-horizon laboratory tasks. |
+| [Blind-spot cooperative perception](https://arxiv.org/abs/2611.10819) | Driving | A VLM infers blind spots and requests perception from other vehicles through dialogue. |
 
 ### Unified fast-slow models
 
@@ -147,6 +183,9 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | Manipulation | A diffusion policy learns to anticipate future observations in latent space while predicting actions. |
 | [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | Driving | A driving VLM conditions a diffusion trajectory planner, which is further trained with reinforcement learning. |
 | [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | Driving | The model learns when explicit reasoning improves a trajectory enough to use its slow mode. |
+| [RAFT](https://arxiv.org/abs/2611.04368) | Manipulation | Reasoning adapters are trained first and kept frozen while actions are fine-tuned. |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A VLM and a world action model exchange a learnable plan embedding and are trained jointly. |
+| [Bind-WAM](https://arxiv.org/abs/2611.15368) | Manipulation | A router lets a world action model imagine future frames only when language-object binding is uncertain. |
 
 ### Self-evolving agents
 
@@ -162,8 +201,15 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [LEXP](https://arxiv.org/abs/2610.41320) | Manip. · Real | Rule · Ext-VLM | Cross-Ep | Mem/Rule · Judge |
 | [RoboACE](https://arxiv.org/abs/2611.13034) | Manip. · Sim-CL | VLA · Ext-VLM | Cross-Ep | Harness · Frozen Snap. |
 | [FastHarness](https://arxiv.org/abs/2610.31427) | Manip. · Sim-CL | VLA · Ext-VLM | Val/Unc · Cross-Ep | Harness · Judge |
+| [SOLVE (keyposes)](https://arxiv.org/abs/2611.34750) | Manip. · S+R | Rule · Code/Tool | Event · Cross-Ep | Mem/Rule · Sim-Priv |
+| [ESI](https://arxiv.org/abs/2611.18176) | Manip. · Sim-CL | VLA · Ext-VLM | Setup · Cross-Ep | Weights · Skill · Judge |
+| [RoboEvo²](https://arxiv.org/abs/2611.34675) | Manip. · S+R | VLA · Code/Tool | Cross-Ep | Weights · Skill · Sim-Priv |
+| [TinyAstral](https://arxiv.org/abs/2610.41216) | Manip. · S+R | Rule · Code/Tool | Cross-Ep | Harness · Weights · Sim-Priv |
+| [JiL](https://arxiv.org/abs/2611.30188) | Manip. · S+R | WAM · Ext-VLM | Val/Unc · Cross-Ep | Weights · Sim-Priv |
 | [REINS](https://arxiv.org/abs/2611.10748) | AD · Sim-CL · Sim-OL | Rule · Ext-VLM | Event · Cross-Ep | Mem/Rule · Rule Verif. |
 | [EvoAD](https://arxiv.org/abs/2610.23886) | AD · Sim-OL · Sim-CL | E2E · WAM | Cross-Ep | Mem/Rule · Judge |
+| [ROSE-Drive](https://arxiv.org/abs/2611.30438) | AD · Sim-CL | E2E · Ext-VLM | Fixed · Cross-Ep | Skill · Rule Verif. |
+| [AgentMoT](https://arxiv.org/abs/2611.30389) | AD · Sim-CL | Unified | Val/Unc · Cross-Ep | Weights · Skill · Rule Verif. |
 
 | Additional system | Domain | How it works |
 |---|---|---|
@@ -171,6 +217,30 @@ This section lists **86 systems** across five paradigms. Each group starts with 
 | [π*₀.₆ (RECAP)](https://www.roboticsproceedings.org/rss22/p087.html) | Manipulation | Real robot rollouts and expert corrections supply experience for advantage-conditioned policy updates. |
 | [DiLu](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | Driving | The driving agent reflects on its decisions, stores the resulting experience and retrieves it in later scenarios. |
 | [LeapAD](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | Driving | A slower analytical process contributes experience to a memory bank that guides later driving decisions. |
+| [Teaching a Tree to Recover](https://arxiv.org/abs/2610.39775) | Navigation | An LLM supervisor is distilled online into a decision tree whose unneeded rules counterfactual replay retires. |
+| [XMind](https://arxiv.org/abs/2611.32209) | Driving | An LLM driving agent revises its decision when counterfactually verified risk memories conflict with it. |
+| [Ask to Evolve](https://arxiv.org/abs/2610.39446) | Navigation | A navigation harness combines help-seeking with persistent spatial memory that improves with retained experience. |
+| [Agentic-Teacher](https://arxiv.org/abs/2611.17394) | Manipulation | A coding agent writes demonstration generators from VLA failure states, and the frozen base model filters the data. |
+| [Gated recursive self-improvement](https://arxiv.org/abs/2611.36868) | Manipulation | A language model adapts a policy’s training program, and a gate keeps a candidate only if it matches or beats its parent. |
+| [Failure-driven data flywheel](https://arxiv.org/abs/2611.34698) | Driving | Failure maps guide data generation in reconstructed real scenes for post-training driving VLAs. |
+| [RoboCoEvo](https://arxiv.org/abs/2611.19081) | Manipulation | Agent-written recovery programs generate corrective experience for a VLA, whose new failures redirect the programs. |
+| [Embodied-Harness](https://arxiv.org/abs/2611.27689) | Manipulation | An actor and a reflector revise only the harness from execution evidence. |
+| [Skeptic](https://arxiv.org/abs/2611.33560) | Manipulation | Grounded event logs guide failure diagnosis, and a skill enters the library only after independent reproduction. |
+| [Sequential recovery updates](https://arxiv.org/abs/2611.02555) | Manipulation | Each update adds a recovery skill only if all previously successful trajectories still replay exactly. |
+| [ReWeave](https://arxiv.org/abs/2611.31053) | Manipulation | A harness is optimized together with a physical task topology grown from interaction. |
+| [VISTA](https://arxiv.org/abs/2610.35051) | Manipulation | A meta-agent runs probing rollouts before it edits an embodied harness. |
+| [RESET](https://arxiv.org/abs/2611.31894) | Manipulation | One real demonstration yields a verified simulation world in which a coding agent improves skills. |
+| [EvoTER](https://arxiv.org/abs/2611.27797) | Manipulation | An embodied agent evolves through tool-use experience and reflection across episodes. |
+| [Agent on Guard](https://arxiv.org/abs/2611.30101) | Manipulation | A programming agent’s intervention timing, recovery skills and hand-back conditions for a frozen policy are revised over time. |
+| [NavRSI](https://arxiv.org/abs/2611.27499) | Navigation | A designer agent with privileged diagnostics revises a navigation harness. |
+| [AeroRSI](https://arxiv.org/abs/2611.24077) | Navigation | Repairs to an aerial VLA are judged by letting the failed flight continue from the repaired point. |
+| [ELEVATE](https://arxiv.org/abs/2610.38388) | Mobile manipulation | A coding agent writes rewards and curricula to train new quadruped controllers when a physical capability is missing. |
+| [TERRA](https://arxiv.org/abs/2610.38657) | Navigation | Exploration targets the model errors that affect the task, so a rover adapts in a few real trials. |
+| [Exoskeleton assistance RSI](https://arxiv.org/abs/2611.01581) | Wearable robotics | An agent rewrites exoskeleton assistance code from user feedback and muscle activity. |
+| [Compounding Physical RSI](https://arxiv.org/abs/2611.06654) | Manipulation | A failure is localized to a task stage, repaired with offline reinforcement learning and promoted after full-suite evaluation. |
+| [Weight-space programming](https://arxiv.org/abs/2611.31715) | Manipulation | An LLM agent edits a tiny fraction of a VLA’s action-expert weights to repair recurring stuck states. |
+| [Closed-form instruction distillation](https://arxiv.org/abs/2611.11894) | Manipulation | The layer-wise effect of a clarified instruction is written into a VLA’s weights in closed form. |
+| [RoboBuilder](https://arxiv.org/abs/2611.23855) | Manipulation | Coding agents co-design robots and learn the simulator from measurements and videos of real runs. |
 
 ## Benchmarks and evaluations
 
@@ -212,9 +282,62 @@ The manuscript separates general-purpose closed-loop benchmarks from targeted an
 | [EmbodiedCLBench](https://arxiv.org/abs/2610.13021) | Manip. · continual decisions | Offline replay · 168 basic and 100 compositional tasks | Continual | State-transition checks · held-out composition |
 | [VABAR](https://arxiv.org/abs/2611.06881) | Manip. · program revision | Sim-CL · six task classes, 33 reusable skills | Revision | Sim-Priv · held-out success after execution feedback |
 
+### More evaluations discussed in the text
+
+These evaluations appear in the manuscript text but not in Table 3. Domain abbreviations follow the tables above.
+
+| Evaluation | Domain & task | Focus |
+|---|---|---|
+| [Mind2Act World](https://arxiv.org/abs/2611.26444) | Manip. · bimanual tasks | Separate mind, act and mind-to-act views with failure attribution |
+| [HospitalBench](https://arxiv.org/abs/2611.19274) | Manip. · hospital chores | Where causal task chains break and how agents respond |
+| [RoboPRO](https://arxiv.org/abs/2611.26971) | Manip. · bimanual tasks | Perturbations and obstacles across 80 tasks |
+| [LIBERO-MOR](https://arxiv.org/abs/2611.28867) | Manip. · robustness | Paired clean and perturbed versions under 22 perturbation types |
+| [DTU-Bench](https://arxiv.org/abs/2611.34538) | Manip. · runtime task change | Adapting when the target changes during execution |
+| [Mirror test](https://arxiv.org/abs/2611.33010) | Manip. · visual robustness | Mirrored tabletops on RoboDojo |
+| [RoboARC](https://arxiv.org/abs/2611.33390) | Manip. · spatial constraints | Physical puzzles with privileged and real-sensor regimes |
+| [Embodied First Exam](https://arxiv.org/abs/2611.12177) | Manip. · agent control | Coding agents controlling robots on 456 core tasks |
+| [ROAM-Bench](https://arxiv.org/abs/2611.33143) | Manip. · Nav. · active spatial evidence | Evidence gathering checked against simulator state |
+| [LEAF](https://arxiv.org/abs/2611.36670) | Manip. · learning from failure | Clean success, in-attempt repair and cross-attempt recovery |
+| [RoboARCade](https://arxiv.org/abs/2611.08209) | Manip. · agent-as-policy | Long-horizon control and false success claims |
+| [CRONOS](https://arxiv.org/abs/2611.05080) | Manip. · non-episodic RL | Reinforcement learning without resets |
+| [ContinualDrive](https://arxiv.org/abs/2611.32529) | AD · continual planner updates | Release verdicts anchored to the deployed checkpoint |
+| [Geographic overlap in NAVSIM](https://arxiv.org/abs/2611.28177) | AD · evaluation splits | Geographically disjoint test splits |
+| [Road understanding in driving VLAs](https://arxiv.org/abs/2611.33878) | AD · road knowledge | Seen versus unseen roads and map compliance |
+| [GWMDriveVLA](https://arxiv.org/abs/2611.40897) | AD · driving VLAs | Ten VLA families under image degradation |
+| [DriveOddsBench](https://arxiv.org/abs/2611.29275) | AD · world-model calibration | Whether world-model futures match real-world odds |
+| [Plan response of driving world models](https://arxiv.org/abs/2611.15260) | AD · world models | Scene response to unexecuted plans |
+| [CriticalScenes](https://arxiv.org/abs/2611.33255) | AD · scenario generation | Photorealistic critical interactions for closed-loop adaptation |
+| [RoboColosseum](https://arxiv.org/abs/2611.02497) | Manip. · in-the-wild hardware | Pairwise comparisons from 124 sites |
+| [ScaleEvals](https://arxiv.org/abs/2611.28411) | Manip. · hardware evaluation | Reset-free autonomous play scored by a VLM |
+| [Stochastic challenges](https://arxiv.org/abs/2611.12804) | Manip. · hardware evaluation | Sampled tasks in reproducible real scenes |
+| [Genie Sim Benchmark](https://arxiv.org/abs/2611.15020) | Manip. · real-to-sim fidelity | Paired real and simulated tasks |
+| [ManiLadder](https://arxiv.org/abs/2611.16374) | Manip. · difficulty levels | Calibrated difficulty checked on hardware |
+| [RoboColiseum](https://arxiv.org/abs/2611.27042) | Manip. · simulation platform | Budget-aware scoring of progress, resource use and completion |
+| [RoboDyna](https://arxiv.org/abs/2611.26969) | Manip. · dynamic scenes | Synchronous and asynchronous protocols |
+| [SWEEP-Bench](https://arxiv.org/abs/2611.30637) | Manip. · conveyor speeds | Whether policies act on the speed they see |
+| [RoboClock](https://arxiv.org/abs/2611.32233) | Manip. · time-aware tasks | Time windows, event responses and throughput |
+| [RoboLiveMem](https://arxiv.org/abs/2611.30047) | Manip. · memory under time pressure | Memory when the world does not wait |
+| [Answering Without Arriving](https://arxiv.org/abs/2611.01958) | Nav. · embodied QA audit | Answers without reaching the target |
+| [SayDo](https://arxiv.org/abs/2611.30957) | Manip. · safety | The same hazards from chat to closed-loop control |
+| [ArmedAgent](https://arxiv.org/abs/2611.11438) | Manip. · safety of coding agents | Robustness, misuse and indirect injection |
+| [RoboDx](https://arxiv.org/abs/2611.23816) | Nav. · software repair and diagnosis | Fault-injected repair with hidden verification |
+
 ## Training and evaluation
 
-The survey covers imitation learning, reinforcement learning, on-policy distillation, non-parametric optimization, reward modeling and verification. It also discusses reporting task success alongside latency, model calls and inference cost, and evaluating retained revisions on held-out tasks.
+The survey covers imitation learning, reinforcement learning, on-policy distillation, non-parametric optimization, reward modeling and verification. It also discusses reporting task success alongside latency, model calls and inference cost, and evaluating retained revisions on held-out tasks. Recent works discussed in the training and challenge sections:
+
+- **Data generation and imitation:** [DriveDreamer-RSI](https://arxiv.org/abs/2611.30671) · [Robot-aligned 3D Gaussian splatting](https://arxiv.org/abs/2610.35626) · [Set-valued relabeling](https://arxiv.org/abs/2611.24273) · [Robotic Data Inoculation](https://arxiv.org/abs/2610.39054) · [GUILD](https://arxiv.org/abs/2611.05368) · [PAD](https://arxiv.org/abs/2611.25604)
+- **Reinforcement learning and human intervention:** [PHIL](https://arxiv.org/abs/2611.05667) · [Generalist robot policy RL](https://arxiv.org/abs/2611.06905) · [ExRL](https://arxiv.org/abs/2611.13482) · [Reasoning models trained in simulation](https://arxiv.org/abs/2611.18562) · [CoRAct](https://arxiv.org/abs/2610.39543) · [PrimeSim](https://arxiv.org/abs/2611.04870)
+- **On-policy distillation:** [DelayOPSD](https://arxiv.org/abs/2611.30534) · [Hindsight self-distillation](https://arxiv.org/abs/2611.25777) · [Embodied-Corrector](https://arxiv.org/abs/2611.15651) · [Robo-MOPD](https://arxiv.org/abs/2611.30997) · [Pisco Sour](https://arxiv.org/abs/2611.37909) · [DiffMPC students with DAgger](https://arxiv.org/abs/2611.25197) · [World-model-guided navigation distillation](https://arxiv.org/abs/2611.07730)
+- **Non-parametric optimization:** [X-Harness study](https://arxiv.org/abs/2611.34778) · [F³](https://arxiv.org/abs/2611.24708) · [A Matrix with Steps](https://arxiv.org/abs/2611.20230) · [CRAFT robot-agent harness](https://arxiv.org/abs/2611.19952) · [EmbodiExp](https://arxiv.org/abs/2610.39180) · [World In-Context Learning](https://arxiv.org/abs/2611.12885)
+- **Reward modeling and verification:** [PROVE](https://arxiv.org/abs/2611.33733) · [Robotic reward models review](https://arxiv.org/abs/2611.20741) · [AgentRoboCritic](https://arxiv.org/abs/2611.26613) · [Rollout then Recycle](https://arxiv.org/abs/2611.03168) · [Progress through errors and recovery](https://arxiv.org/abs/2610.39125) · [Auditing imagined rewards](https://arxiv.org/abs/2611.04873) · [WAM-Sim0.1](https://arxiv.org/abs/2611.07939)
+- **Evaluation protocols:** [Success rates are not model properties](https://arxiv.org/abs/2611.38676) · [Validation loss and real-robot success](https://arxiv.org/abs/2611.00283) · [Reset dependence](https://arxiv.org/abs/2611.29518) · [Camera equalisation of illuminance](https://arxiv.org/abs/2611.13810) · [RACE](https://arxiv.org/abs/2611.05838)
+- **Grounding reasoning in action:** [Auriga](https://arxiv.org/abs/2611.01112) · [Synonym robustness of a VLA](https://arxiv.org/abs/2611.24076) · [Quantize by Doing](https://arxiv.org/abs/2610.38661) · [CPNav](https://arxiv.org/abs/2611.10366) · [Neural Fidelity Calibration](https://arxiv.org/abs/2611.28260)
+- **Scheduling and latency:** [Serving agentic robot fleets](https://arxiv.org/abs/2611.01404) · [Scaling VLA serving](https://arxiv.org/abs/2611.14969) · [When Delay Meets Drift](https://arxiv.org/abs/2611.02101) · [VLALagBench](https://arxiv.org/abs/2611.03103) · [SAGE-Drive](https://arxiv.org/abs/2611.29947) · [Cognitive-Horizon Action Chunking](https://arxiv.org/abs/2611.25587) · [FastRoverVLA](https://arxiv.org/abs/2611.26242) · [Sample-and-verify driving plans](https://arxiv.org/abs/2611.33621) · [Full-ledger audit of adaptive reasoning (digital)](https://arxiv.org/abs/2611.22778)
+- **Verification and diagnosis:** [Streaming failure forecasting](https://arxiv.org/abs/2611.11688) · [EgoOddball](https://arxiv.org/abs/2611.38981) · [Best-of-N reward hacking](https://arxiv.org/abs/2611.33398) · [Detecting is not choosing](https://arxiv.org/abs/2611.29553) · [Goodhart in the Planner](https://arxiv.org/abs/2611.09670) · [Grasp-feasibility audit](https://arxiv.org/abs/2611.09130) · [RAVEL](https://arxiv.org/abs/2611.01139) · [Seeing Is Not Steering](https://arxiv.org/abs/2611.27638) · [Action-conditioned VLM monitoring](https://arxiv.org/abs/2611.07540) · [Simulator contact artifacts](https://arxiv.org/abs/2610.41857) · [Grounded robot self-improvement](https://arxiv.org/abs/2611.39595) · [Resolution Hypothesis (digital)](https://arxiv.org/abs/2611.23068)
+- **Safety and human oversight:** [PhysVLMM](https://arxiv.org/abs/2610.40539) · [CATWAY](https://arxiv.org/abs/2611.31694) · [WAtcher](https://arxiv.org/abs/2611.34124) · [EVOLVE guardrail tools](https://arxiv.org/abs/2611.02516) · [Recoverability policy editing](https://arxiv.org/abs/2611.34403) · [AlpaSafe](https://arxiv.org/abs/2611.28509)
+
+The [full paper index](PAPERS.md) adds 254 further in-scope works from the authors’ paper-tracking pool.
 
 ## Contributing
 

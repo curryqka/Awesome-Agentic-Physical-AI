@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 285 条](PAPERS.md)
+[完整文献索引 · 744 条](PAPERS.md)
 
 本仓库是《面向具身系统的智能体物理 AI 综述：从快慢控制到自进化》的配套阅读清单。综述覆盖机器人操作、移动导航和自动驾驶，讨论系统如何在单个回合中协调快速执行与慢速推理，以及如何利用执行经验保留对后续回合有效的更新。
 
@@ -40,7 +40,7 @@
 
 ## 代表系统
 
-本节按五种范式列出 **86 个系统**。每组先列论文表 2 的对照条目（共 44 项），再列配套仓库增补的系统（共 42 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
+本节按五种范式列出 **156 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 101 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
 
 架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示执行器无需单独调度 S2。“启动时”涵盖任务起点和子任务边界，“事件”指由执行过程中的反馈触发。“冻结”表示没有跨回合保留的更新。
 
@@ -75,6 +75,14 @@
 | [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | 自动驾驶 | 将跟踪、建图、运动预测和占用预测连接到自车规划目标。 |
 | [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | 自动驾驶 | 用向量表示道路几何和交通参与者运动，约束自车轨迹规划。 |
 | [DriveAdapter](https://arxiv.org/abs/2308.00398) | 自动驾驶 | 用适配器将感知特征对齐到已训练驾驶规划器所需的表示。 |
+| [Commit2Drive](https://arxiv.org/abs/2611.34614) | 自动驾驶 | 驾驶 VLA 把语言决策当作规划轨迹必须满足的承诺，使决策与轨迹保持一致。 |
+| [SilentWAM](https://arxiv.org/abs/2611.29125) | 自动驾驶 | 驾驶世界动作模型直接从被掩码未来词元的隐状态做规划，不解码未来画面。 |
+| [FastWorld](https://arxiv.org/abs/2611.28779) | 自动驾驶 | 面向决策的高效驾驶世界模型，规划速度达到每秒 132 帧。 |
+| [Dynamic Forcing](https://arxiv.org/abs/2611.33799) | 机器人操作 | 世界动作模型只保留少量动态词元，稠密未来画面只在训练时作为引导。 |
+| [ζ₀](https://arxiv.org/abs/2611.29277) | 人形机器人 | 人形世界动作模型联合预测场景变化与身体响应。 |
+| [nanoAstra](https://arxiv.org/abs/2611.29338) | 机器人操作 | 把 9B 视觉语言模型训练成操作基础模型，通过参数化语义动作原语输出动作。 |
+| [OpenFlyV2](https://arxiv.org/abs/2610.39287) | 移动导航 | 机载空中 VLA 在 Jetson Orin NX 上以 10 Hz 生成飞行航点。 |
+| [VLA ≈ kNN](https://arxiv.org/abs/2611.13160) | 机器人操作 | 不训练、只检索示范动作块，为 VLA 评测提供有力的参照基线。 |
 
 ### 程序化与工具调用智能体
 
@@ -85,6 +93,8 @@
 | [Reins arm harness](https://arxiv.org/abs/2611.16632) | 操作 · 实机 | 规则 · 程序或工具 | 启动时 | 冻结 |
 | [HITCH](https://arxiv.org/abs/2611.08039) | 操作 · 仿真与实机 | E2E · 程序或工具 | 启动时 | 冻结 |
 | [ForceHarness](https://arxiv.org/abs/2611.21099) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 启动时 | 冻结 |
+| [ZAP](https://arxiv.org/abs/2610.35817) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 事件 | 冻结 |
+| [Robo-MOPD](https://arxiv.org/abs/2611.30997) | 操作 · 闭环仿真 | VLA · 程序或工具 | 事件 | 冻结 |
 | [MTRDrive](https://doi.org/10.1109/ICRA57385.2026.11697309) | 自动驾驶 · 开环评测 | VLA · 程序或工具 | 启动时 | 冻结 |
 
 | 增补系统 | 应用领域 | 系统如何工作 |
@@ -98,6 +108,15 @@
 | [SayNav](https://arxiv.org/abs/2309.04077) | 移动导航 | 用场景图约束语言模型生成的子目标，再由局部导航策略逐个执行。 |
 | [Agent-Driver](https://openreview.net/forum?id=UPE6WYE8vg) | 自动驾驶 | 语言智能体在规划自车轨迹前调用驾驶工具并检索过往经验。 |
 | [LanguageMPC](https://arxiv.org/abs/2310.03026) | 自动驾驶 | 语言模型将高层驾驶决策转换为模型预测控制器的参数。 |
+| [RoboHarness-RL](https://arxiv.org/abs/2611.32016) | 机器人操作 | 紧凑视觉语言模型通过基于任务结果的强化学习，学会用多轮工具调用操作机器人。 |
+| [EmbodyAgent](https://arxiv.org/abs/2611.26196) | 机器人操作 | 代码即策略的视觉语言模型智能体经教师蒸馏、监督微调和强化学习后训练。 |
+| [ACAP](https://arxiv.org/abs/2611.31205) | 机器人操作 | 多个编码智能体异步并行地控制同一台机器人，降低控制的时间成本。 |
+| [SketchMate](https://arxiv.org/abs/2610.41844) | 机器人操作 | 视觉语言模型用几何工具测出几何基元和配合坐标系，由规划器完成精密插装。 |
+| [WorldSketch](https://arxiv.org/abs/2611.00513) | 移动操作 | 视觉语言模型搭建最小运动学世界模型，几何规划器在其上优化接触与运动。 |
+| [Objectives as Policies](https://arxiv.org/abs/2611.18298) | 机器人操作 | 视觉语言模型编写分阶段代价程序，由共享的采样式模型预测控制器执行。 |
+| [3D skill envelopes](https://arxiv.org/abs/2611.32245) | 机器人操作 | 把冻结 VLA 成功执行时扫过的三维体积作为工具，用于技能排序与代码修复。 |
+| [PyRUA-Dex](https://arxiv.org/abs/2611.33144) | 机器人操作 | 多个编码智能体并行探索技能，再凝练为程序化的双手灵巧策略。 |
+| [CodeWAM](https://arxiv.org/abs/2611.32483) | 自动驾驶 | 用可执行代码表示自车动力学，嵌入驾驶世界动作模型为候选规划打分。 |
 
 ### 快慢双系统架构
 
@@ -109,6 +128,8 @@
 | [TUD](https://arxiv.org/abs/2610.05025) | 操作 · 仿真与实机 | VLA · 独立视觉语言模型 | 价值或不确定性 | 冻结 |
 | [ASPEN](https://arxiv.org/abs/2610.36285) | 导航 · 闭环仿真 | 规则 · 独立视觉语言模型 | 价值或不确定性 | 冻结 |
 | [LOGIV](https://arxiv.org/abs/2610.40016) | 操作 · 仿真与实机 | VLA · 规则 | 事件 | 冻结 |
+| [RePlan-VLA](https://arxiv.org/abs/2611.23843) | 操作 · 仿真与实机 | WAM · 独立视觉语言模型 | 事件 | 冻结 |
+| [RoC](https://arxiv.org/abs/2611.26341) | 操作 · 仿真与实机 | WAM · 独立视觉语言模型 | 事件 | 冻结 |
 | [DriveVLM-Dual](https://proceedings.mlr.press/v270/tian25c.html) | 自动驾驶 · 仿真与实机 | E2E · 独立视觉语言模型 | 固定间隔 | 冻结 |
 | [Senna](https://link.springer.com/article/10.1007/s11263-026-03002-y) | 自动驾驶 · 开环评测 | E2E · 独立视觉语言模型 | 未报告 | 冻结 |
 | [FASIONAD++](https://doi.org/10.1109/ICRA57385.2026.11696634) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E · 独立视觉语言模型 | 价值或不确定性 | 冻结 |
@@ -126,6 +147,21 @@
 | [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | 移动导航 | VLA 给出前进距离等空间指令，由足式运动策略转换为关节动作。 |
 | [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 | 驾驶规划器与视觉语言模型共享视觉特征，并按各自的频率运行。 |
 | [ETA](https://openaccess.thecvf.com/content/ICCV2025/html/Hamdan_ETA_Efficiency_through_Thinking_Ahead_A_Dual_Approach_to_Self-Driving_ICCV_2025_paper.html) | 自动驾驶 | 快速驾驶策略利用对慢模型特征的预测，在等待下一次慢速推理时继续决策。 |
+| [DASH](https://arxiv.org/abs/2611.11854) | 机器人操作 | 人形 VLA 把视觉语言主干与动作头拆成独立进程，控制频率不受主干大小影响。 |
+| [Leap-VLA](https://arxiv.org/abs/2611.01011) | 机器人操作 | 高频动作专家以低频视觉语言模型缓存状态的时效为条件出动作。 |
+| [CauSyncVLA](https://arxiv.org/abs/2611.25667) | 机器人操作 | 因果潜世界模型从延迟的视觉锚点预测当前感知，支撑异步控制。 |
+| [Asynchronous Robot Policies](https://arxiv.org/abs/2611.05155) | 机器人操作 | 轻量动作专家读取语义视觉语言模型最新的键值记忆，并针对记忆陈旧进行训练。 |
+| [REA](https://arxiv.org/abs/2610.42053) | 机器人操作 | 按事先测得的成功率在策略间路由，每次策略返回后由视觉判官检查，并通过共享预算的升级阶梯恢复。 |
+| [RoboHarness-Zero](https://arxiv.org/abs/2611.30550) | 机器人操作 | 冻结 VLA 负责连续控制，零样本视觉语言模型负责规划与监控，卡住时退回原语代码。 |
+| [EmboEagle](https://arxiv.org/abs/2611.31173) | 机器人操作 | 有状态的视觉语言模型监督世界动作模型完成长时程操作。 |
+| [InteractVLA](https://arxiv.org/abs/2611.22584) | 机器人操作 | 把流匹配 VLA 变成可引导的工具，按智能体给定的末端目标执行。 |
+| [AgenticJevNav](https://arxiv.org/abs/2611.19912) | 移动导航 | 导航智能体只在受阻、失败或进展不足时请判官复核。 |
+| [LeaP-VLN](https://arxiv.org/abs/2611.20676) | 移动导航 | 独立进度验证器确认子任务完成后，导航智能体才继续推进。 |
+| [MATCH](https://arxiv.org/abs/2610.38248) | 移动导航 | 规划器与执行器在连续环境的指令导航中同步在线联合训练。 |
+| [LLM-guided planar loco-manipulation](https://arxiv.org/abs/2610.40248) | 移动操作 | 大语言模型规划器为推物的四足机器人输出技能、物体和几何目标。 |
+| [VG-Steer](https://arxiv.org/abs/2611.25199) | 机器人操作 | 视觉语言模型挑出与任务相关的实体对，迁移成功轨迹中的细微运动来引导冻结策略。 |
+| [Robo-MLT](https://arxiv.org/abs/2611.13039) | 机器人操作 | 双系统框架协调高层规划与底层执行，完成医学检验实验室的长时程操作。 |
+| [Blind-spot cooperative perception](https://arxiv.org/abs/2611.10819) | 自动驾驶 | 视觉语言模型推断盲区，并通过对话向其他车辆索取感知结果。 |
 
 ### 统一快慢模型
 
@@ -145,6 +181,9 @@
 | [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | 机器人操作 | 扩散策略在预测动作时学习未来观测的潜在表示。 |
 | [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | 自动驾驶 | 驾驶 VLM 为扩散轨迹规划器提供条件，再用强化学习训练规划器。 |
 | [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | 自动驾驶 | 模型学习在哪些场景下显式推理能改善轨迹，从而决定何时启用慢思考模式。 |
+| [RAFT](https://arxiv.org/abs/2611.04368) | 机器人操作 | 先训练推理适配器，再在冻结适配器的条件下微调动作。 |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | 机器人操作 | 视觉语言模型与世界动作模型通过可学习的计划嵌入交换信息，并联合训练。 |
+| [Bind-WAM](https://arxiv.org/abs/2611.15368) | 机器人操作 | 路由器只在语言与物体的绑定不确定时，才让世界动作模型想象未来画面。 |
 
 ### 自进化智能体
 
@@ -160,8 +199,15 @@
 | [LEXP](https://arxiv.org/abs/2610.41320) | 操作 · 实机 | 规则 · 独立视觉语言模型 | 跨回合 | 记忆或规则 · 学习型评估器 |
 | [RoboACE](https://arxiv.org/abs/2611.13034) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 跨回合 | 运行时支撑系统 · 固定评测快照 |
 | [FastHarness](https://arxiv.org/abs/2610.31427) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 价值或不确定性 · 跨回合 | 运行时支撑系统 · 学习型评估器 |
+| [SOLVE (keyposes)](https://arxiv.org/abs/2611.34750) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 事件 · 跨回合 | 记忆或规则 · 仿真器特权信息 |
+| [ESI](https://arxiv.org/abs/2611.18176) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 启动时 · 跨回合 | 权重 · 技能 · 学习型评估器 |
+| [RoboEvo²](https://arxiv.org/abs/2611.34675) | 操作 · 仿真与实机 | VLA · 程序或工具 | 跨回合 | 权重 · 技能 · 仿真器特权信息 |
+| [TinyAstral](https://arxiv.org/abs/2610.41216) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 跨回合 | 运行时支撑系统 · 权重 · 仿真器特权信息 |
+| [JiL](https://arxiv.org/abs/2611.30188) | 操作 · 仿真与实机 | WAM · 独立视觉语言模型 | 价值或不确定性 · 跨回合 | 权重 · 仿真器特权信息 |
 | [REINS](https://arxiv.org/abs/2611.10748) | 自动驾驶 · 闭环仿真 · 开环评测 | 规则 · 独立视觉语言模型 | 事件 · 跨回合 | 记忆或规则 · 规则验证 |
 | [EvoAD](https://arxiv.org/abs/2610.23886) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E · WAM | 跨回合 | 记忆或规则 · 学习型评估器 |
+| [ROSE-Drive](https://arxiv.org/abs/2611.30438) | 自动驾驶 · 闭环仿真 | E2E · 独立视觉语言模型 | 固定间隔 · 跨回合 | 技能 · 规则验证 |
+| [AgentMoT](https://arxiv.org/abs/2611.30389) | 自动驾驶 · 闭环仿真 | 统一模型 | 价值或不确定性 · 跨回合 | 权重 · 技能 · 规则验证 |
 
 | 增补系统 | 应用领域 | 系统如何工作 |
 |---|---|---|
@@ -169,6 +215,30 @@
 | [π*₀.₆ (RECAP)](https://www.roboticsproceedings.org/rss22/p087.html) | 机器人操作 | 利用真实机器人的执行轨迹与专家纠正，通过优势条件化训练更新策略。 |
 | [DiLu](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | 自动驾驶 | 驾驶智能体复盘决策，将所得经验存入记忆，并在后续场景中检索。 |
 | [LeapAD](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | 自动驾驶 | 慢速分析过程将经验写入记忆库，为后续驾驶决策提供指导。 |
+| [Teaching a Tree to Recover](https://arxiv.org/abs/2610.39775) | 移动导航 | 把大语言模型监督者在线蒸馏成决策树，并用反事实回放淘汰不需要的规则。 |
+| [XMind](https://arxiv.org/abs/2611.32209) | 自动驾驶 | 大语言模型驾驶智能体在经反事实验证的风险记忆与初判冲突时改判。 |
+| [Ask to Evolve](https://arxiv.org/abs/2610.39446) | 移动导航 | 导航运行时支撑系统结合主动求助与持久空间记忆，表现随保留的经验提升。 |
+| [Agentic-Teacher](https://arxiv.org/abs/2611.17394) | 机器人操作 | 编码智能体从 VLA 的失败状态出发编写示范生成器，冻结的基座模型负责过滤数据。 |
+| [Gated recursive self-improvement](https://arxiv.org/abs/2611.36868) | 机器人操作 | 语言模型改写策略的训练程序，门控只保留不劣于父代的候选。 |
+| [Failure-driven data flywheel](https://arxiv.org/abs/2611.34698) | 自动驾驶 | 用失败图谱指导在重建真实场景中生成数据，用于后训练驾驶 VLA。 |
+| [RoboCoEvo](https://arxiv.org/abs/2611.19081) | 机器人操作 | 智能体编写的恢复程序为 VLA 产生纠正经验，VLA 的新失败再引导程序修改。 |
+| [Embodied-Harness](https://arxiv.org/abs/2611.27689) | 机器人操作 | 执行者与反思者根据执行证据只修改运行时支撑系统。 |
+| [Skeptic](https://arxiv.org/abs/2611.33560) | 机器人操作 | 用有依据的事件日志做失败诊断，技能经独立复现后才进入技能库。 |
+| [Sequential recovery updates](https://arxiv.org/abs/2611.02555) | 机器人操作 | 每次更新新增一个恢复技能，前提是所有已成功轨迹仍能精确重放。 |
+| [ReWeave](https://arxiv.org/abs/2611.31053) | 机器人操作 | 运行时支撑系统与从交互中生长出的物理任务拓扑一起优化。 |
+| [VISTA](https://arxiv.org/abs/2610.35051) | 机器人操作 | 元智能体先运行探查失败的回合，再修改具身运行时支撑系统。 |
+| [RESET](https://arxiv.org/abs/2611.31894) | 机器人操作 | 由一条真实示范构建经核验的仿真世界，编码智能体在其中改进技能。 |
+| [EvoTER](https://arxiv.org/abs/2611.27797) | 机器人操作 | 具身智能体通过工具使用经验与反思跨回合进化。 |
+| [Agent on Guard](https://arxiv.org/abs/2611.30101) | 机器人操作 | 编程智能体对冻结策略的介入时机、恢复技能和交还条件随经验不断修订。 |
+| [NavRSI](https://arxiv.org/abs/2611.27499) | 移动导航 | 掌握特权诊断信息的设计者智能体修改导航运行时支撑系统。 |
+| [AeroRSI](https://arxiv.org/abs/2611.24077) | 移动导航 | 让失败的空中 VLA 从修复点继续飞行，以此判断修复是否有效。 |
+| [ELEVATE](https://arxiv.org/abs/2610.38388) | 移动操作 | 缺少物理能力时，编码智能体编写奖励与课程，训练新的四足控制器。 |
+| [TERRA](https://arxiv.org/abs/2610.38657) | 移动导航 | 把探索集中在影响任务的模型误差上，让火星车用少量实机试验完成适应。 |
+| [Exoskeleton assistance RSI](https://arxiv.org/abs/2611.01581) | 可穿戴机器人 | 智能体根据用户反馈与肌电信号改写外骨骼助力代码。 |
+| [Compounding Physical RSI](https://arxiv.org/abs/2611.06654) | 机器人操作 | 把失败定位到任务阶段，用离线强化学习修复，经全套件评测后再晋升。 |
+| [Weight-space programming](https://arxiv.org/abs/2611.31715) | 机器人操作 | 大语言模型智能体只改写 VLA 动作专家中极少量的参数，修复反复出现的卡死状态。 |
+| [Closed-form instruction distillation](https://arxiv.org/abs/2611.11894) | 机器人操作 | 把清晰改写后指令的逐层效应以闭式写入 VLA 权重。 |
+| [RoboBuilder](https://arxiv.org/abs/2611.23855) | 机器人操作 | 编码智能体协同设计机器人，并根据实机测量与视频修正仿真器。 |
 
 ## 基准与评测
 
@@ -210,9 +280,62 @@
 | [EmbodiedCLBench](https://arxiv.org/abs/2610.13021) | 操作 · 持续决策 | 离线回放 · 168 项基础任务、100 项组合任务 | 持续学习 | 状态转移检查 · 未参与训练的任务组合 |
 | [VABAR](https://arxiv.org/abs/2611.06881) | 操作 · 程序修订 | 闭环仿真 · 六类任务、33 项可复用技能 | 修订 | 仿真器特权信息 · 利用执行反馈修订后在留出任务上的成功率 |
 
+### 正文讨论的其他评测
+
+以下评测出现在正文中，未列入论文表 3。
+
+| 评测 | 领域与任务 | 评测重点 |
+|---|---|---|
+| [Mind2Act World](https://arxiv.org/abs/2611.26444) | 操作 · 双臂任务 | 分开评测认知、执行与两者衔接，并做失败归因 |
+| [HospitalBench](https://arxiv.org/abs/2611.19274) | 操作 · 医院杂务 | 因果任务链在哪里断开、智能体如何应对 |
+| [RoboPRO](https://arxiv.org/abs/2611.26971) | 操作 · 双臂任务 | 80 项任务上的扰动与避障 |
+| [LIBERO-MOR](https://arxiv.org/abs/2611.28867) | 操作 · 鲁棒性 | 22 类扰动下的干净与扰动配对评测 |
+| [DTU-Bench](https://arxiv.org/abs/2611.34538) | 操作 · 运行时任务变更 | 执行中更换目标后的任务适应 |
+| [Mirror test](https://arxiv.org/abs/2611.33010) | 操作 · 视觉鲁棒性 | RoboDojo 上加入镜面桌面 |
+| [RoboARC](https://arxiv.org/abs/2611.33390) | 操作 · 空间约束 | 分特权状态与真实传感两种设定的物理拼图 |
+| [Embodied First Exam](https://arxiv.org/abs/2611.12177) | 操作 · 智能体控制 | 编码智能体在 456 项核心任务上控制机器人 |
+| [ROAM-Bench](https://arxiv.org/abs/2611.33143) | 操作 · 导航 · 主动空间取证 | 对照仿真状态检查主动取证 |
+| [LEAF](https://arxiv.org/abs/2611.36670) | 操作 · 从失败中学习 | 干净成功、回合内修复与跨回合恢复分开计分 |
+| [RoboARCade](https://arxiv.org/abs/2611.08209) | 操作 · 智能体直接当策略 | 长时程控制与虚假成功声明 |
+| [CRONOS](https://arxiv.org/abs/2611.05080) | 操作 · 非回合式强化学习 | 无重置的强化学习 |
+| [ContinualDrive](https://arxiv.org/abs/2611.32529) | 自动驾驶 · 规划器持续更新 | 以已部署版本为锚的发布判定 |
+| [Geographic overlap in NAVSIM](https://arxiv.org/abs/2611.28177) | 自动驾驶 · 评测划分 | 地理不相交的测试划分 |
+| [Road understanding in driving VLAs](https://arxiv.org/abs/2611.33878) | 自动驾驶 · 道路理解 | 已见与未见道路、地图合规 |
+| [GWMDriveVLA](https://arxiv.org/abs/2611.40897) | 自动驾驶 · 驾驶 VLA | 十类 VLA 在图像退化下的统一评测 |
+| [DriveOddsBench](https://arxiv.org/abs/2611.29275) | 自动驾驶 · 世界模型校准 | 世界模型生成的未来是否符合真实概率 |
+| [Plan response of driving world models](https://arxiv.org/abs/2611.15260) | 自动驾驶 · 世界模型 | 对未执行规划的场景响应 |
+| [CriticalScenes](https://arxiv.org/abs/2611.33255) | 自动驾驶 · 场景生成 | 用于闭环适应的照片级危险交互 |
+| [RoboColosseum](https://arxiv.org/abs/2611.02497) | 操作 · 真实场景实机 | 124 个站点的成对比较 |
+| [ScaleEvals](https://arxiv.org/abs/2611.28411) | 操作 · 实机评测 | 免重置自主游玩并由视觉语言模型评分 |
+| [Stochastic challenges](https://arxiv.org/abs/2611.12804) | 操作 · 实机评测 | 在可复现真实场景中随机抽取任务 |
+| [Genie Sim Benchmark](https://arxiv.org/abs/2611.15020) | 操作 · 真实到仿真保真度 | 真机与仿真配对任务 |
+| [ManiLadder](https://arxiv.org/abs/2611.16374) | 操作 · 难度分级 | 难度经校准并在实机上检验 |
+| [RoboColiseum](https://arxiv.org/abs/2611.27042) | 操作 · 仿真评测平台 | 综合进度、资源使用与完成度的预算感知计分 |
+| [RoboDyna](https://arxiv.org/abs/2611.26969) | 操作 · 动态场景 | 同步与异步两种评测协议 |
+| [SWEEP-Bench](https://arxiv.org/abs/2611.30637) | 操作 · 传送带速度 | 策略是否按看到的速度行动 |
+| [RoboClock](https://arxiv.org/abs/2611.32233) | 操作 · 时间约束任务 | 时间窗、事件响应与吞吐约束 |
+| [RoboLiveMem](https://arxiv.org/abs/2611.30047) | 操作 · 时间压力下的记忆 | 世界不等待时的记忆能力 |
+| [Answering Without Arriving](https://arxiv.org/abs/2611.01958) | 导航 · 具身问答审计 | 未到达目标也能答题 |
+| [SayDo](https://arxiv.org/abs/2611.30957) | 操作 · 安全 | 同一隐患从对话到闭环控制 |
+| [ArmedAgent](https://arxiv.org/abs/2611.11438) | 操作 · 编码智能体安全 | 鲁棒性、滥用与间接注入 |
+| [RoboDx](https://arxiv.org/abs/2611.23816) | 导航 · 软件修复与诊断 | 注入故障的修复与隐藏验证 |
+
 ## 训练与评估
 
-综述讨论模仿学习、强化学习、同策略蒸馏、非参数优化、奖励建模与验证。评估时可将任务成功率与推理延迟、模型调用次数和计算成本并列报告，并在留出任务上检验跨回合保留的更新。
+综述讨论模仿学习、强化学习、同策略蒸馏、非参数优化、奖励建模与验证。评估时可将任务成功率与推理延迟、模型调用次数和计算成本并列报告，并在留出任务上检验跨回合保留的更新。训练与挑战两章讨论的近期工作：
+
+- **数据生成与模仿学习:** [DriveDreamer-RSI](https://arxiv.org/abs/2611.30671) · [Robot-aligned 3D Gaussian splatting](https://arxiv.org/abs/2610.35626) · [Set-valued relabeling](https://arxiv.org/abs/2611.24273) · [Robotic Data Inoculation](https://arxiv.org/abs/2610.39054) · [GUILD](https://arxiv.org/abs/2611.05368) · [PAD](https://arxiv.org/abs/2611.25604)
+- **强化学习与人工介入:** [PHIL](https://arxiv.org/abs/2611.05667) · [Generalist robot policy RL](https://arxiv.org/abs/2611.06905) · [ExRL](https://arxiv.org/abs/2611.13482) · [Reasoning models trained in simulation](https://arxiv.org/abs/2611.18562) · [CoRAct](https://arxiv.org/abs/2610.39543) · [PrimeSim](https://arxiv.org/abs/2611.04870)
+- **同策略蒸馏:** [DelayOPSD](https://arxiv.org/abs/2611.30534) · [Hindsight self-distillation](https://arxiv.org/abs/2611.25777) · [Embodied-Corrector](https://arxiv.org/abs/2611.15651) · [Robo-MOPD](https://arxiv.org/abs/2611.30997) · [Pisco Sour](https://arxiv.org/abs/2611.37909) · [DiffMPC students with DAgger](https://arxiv.org/abs/2611.25197) · [World-model-guided navigation distillation](https://arxiv.org/abs/2611.07730)
+- **非参数优化:** [X-Harness study](https://arxiv.org/abs/2611.34778) · [F³](https://arxiv.org/abs/2611.24708) · [A Matrix with Steps](https://arxiv.org/abs/2611.20230) · [CRAFT robot-agent harness](https://arxiv.org/abs/2611.19952) · [EmbodiExp](https://arxiv.org/abs/2610.39180) · [World In-Context Learning](https://arxiv.org/abs/2611.12885)
+- **奖励建模与验证:** [PROVE](https://arxiv.org/abs/2611.33733) · [Robotic reward models review](https://arxiv.org/abs/2611.20741) · [AgentRoboCritic](https://arxiv.org/abs/2611.26613) · [Rollout then Recycle](https://arxiv.org/abs/2611.03168) · [Progress through errors and recovery](https://arxiv.org/abs/2610.39125) · [Auditing imagined rewards](https://arxiv.org/abs/2611.04873) · [WAM-Sim0.1](https://arxiv.org/abs/2611.07939)
+- **评测协议:** [Success rates are not model properties](https://arxiv.org/abs/2611.38676) · [Validation loss and real-robot success](https://arxiv.org/abs/2611.00283) · [Reset dependence](https://arxiv.org/abs/2611.29518) · [Camera equalisation of illuminance](https://arxiv.org/abs/2611.13810) · [RACE](https://arxiv.org/abs/2611.05838)
+- **推理落地为动作:** [Auriga](https://arxiv.org/abs/2611.01112) · [Synonym robustness of a VLA](https://arxiv.org/abs/2611.24076) · [Quantize by Doing](https://arxiv.org/abs/2610.38661) · [CPNav](https://arxiv.org/abs/2611.10366) · [Neural Fidelity Calibration](https://arxiv.org/abs/2611.28260)
+- **调度与延迟:** [Serving agentic robot fleets](https://arxiv.org/abs/2611.01404) · [Scaling VLA serving](https://arxiv.org/abs/2611.14969) · [When Delay Meets Drift](https://arxiv.org/abs/2611.02101) · [VLALagBench](https://arxiv.org/abs/2611.03103) · [SAGE-Drive](https://arxiv.org/abs/2611.29947) · [Cognitive-Horizon Action Chunking](https://arxiv.org/abs/2611.25587) · [FastRoverVLA](https://arxiv.org/abs/2611.26242) · [Sample-and-verify driving plans](https://arxiv.org/abs/2611.33621) · [Full-ledger audit of adaptive reasoning (digital)](https://arxiv.org/abs/2611.22778)
+- **验证与诊断:** [Streaming failure forecasting](https://arxiv.org/abs/2611.11688) · [EgoOddball](https://arxiv.org/abs/2611.38981) · [Best-of-N reward hacking](https://arxiv.org/abs/2611.33398) · [Detecting is not choosing](https://arxiv.org/abs/2611.29553) · [Goodhart in the Planner](https://arxiv.org/abs/2611.09670) · [Grasp-feasibility audit](https://arxiv.org/abs/2611.09130) · [RAVEL](https://arxiv.org/abs/2611.01139) · [Seeing Is Not Steering](https://arxiv.org/abs/2611.27638) · [Action-conditioned VLM monitoring](https://arxiv.org/abs/2611.07540) · [Simulator contact artifacts](https://arxiv.org/abs/2610.41857) · [Grounded robot self-improvement](https://arxiv.org/abs/2611.39595) · [Resolution Hypothesis (digital)](https://arxiv.org/abs/2611.23068)
+- **安全与人工监督:** [PhysVLMM](https://arxiv.org/abs/2610.40539) · [CATWAY](https://arxiv.org/abs/2611.31694) · [WAtcher](https://arxiv.org/abs/2611.34124) · [EVOLVE guardrail tools](https://arxiv.org/abs/2611.02516) · [Recoverability policy editing](https://arxiv.org/abs/2611.34403) · [AlpaSafe](https://arxiv.org/abs/2611.28509)
+
+[完整文献索引](PAPERS.md) 另列作者论文追踪候选池中属于综述范围的 254 篇拓展阅读。
 
 ## 参与贡献
 
