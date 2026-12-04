@@ -46,7 +46,7 @@
 
 本节按五种范式列出 **153 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 98 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
 
-架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示执行器无需单独调度 S2。“启动时”涵盖任务起点和子任务边界，“事件”指由执行过程中的反馈触发。“冻结”表示没有跨回合保留的更新。
+架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示执行器无需单独调度 S2。“启动时”涵盖任务起点和子任务边界，“事件”指由执行过程中的反馈触发。“冻结”表示没有跨回合保留的更新。
 
 ### 前智能体基线
 
@@ -203,14 +203,14 @@
 | [RoboACE](https://arxiv.org/abs/2611.13034) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 跨回合 | 运行时支撑系统 · 固定评测快照 |
 | [FastHarness](https://arxiv.org/abs/2610.31427) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 价值或不确定性 · 跨回合 | 运行时支撑系统 · 学习型评估器 |
 | [SOLVE (keyposes)](https://arxiv.org/abs/2611.34750) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 事件 · 跨回合 | 记忆或规则 · 仿真器特权信息 |
-| [ESI](https://arxiv.org/abs/2611.18176) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 启动时 · 跨回合 | 权重 · 技能 · 学习型评估器 |
+| [ESI](https://arxiv.org/abs/2611.18176v2) | 操作 · 闭环仿真 | VLA · 独立视觉语言模型 | 启动时 · 跨回合 | 权重 · 学习型评估器 |
 | [RoboEvo²](https://arxiv.org/abs/2611.34675) | 操作 · 仿真与实机 | VLA · 程序或工具 | 跨回合 | 权重 · 技能 · 仿真器特权信息 |
 | [TinyAstral](https://arxiv.org/abs/2610.41216) | 操作 · 仿真与实机 | 规则 · 程序或工具 | 跨回合 | 运行时支撑系统 · 权重 · 仿真器特权信息 |
 | [JiL](https://arxiv.org/abs/2611.30188) | 操作 · 仿真与实机 | WAM · 独立视觉语言模型 | 价值或不确定性 · 跨回合 | 权重 · 仿真器特权信息 |
 | [REINS](https://arxiv.org/abs/2611.10748) | 自动驾驶 · 闭环仿真 · 开环评测 | 规则 · 独立视觉语言模型 | 事件 · 跨回合 | 记忆或规则 · 规则验证 |
 | [EvoAD](https://arxiv.org/abs/2610.23886) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E · WAM | 跨回合 | 记忆或规则 · 学习型评估器 |
-| [ROSE-Drive](https://arxiv.org/abs/2611.30438) | 自动驾驶 · 闭环仿真 | E2E · 独立视觉语言模型 | 固定间隔 · 跨回合 | 技能 · 规则验证 |
-| [AgentMoT](https://arxiv.org/abs/2611.30389) | 自动驾驶 · 闭环仿真 | 统一模型 | 价值或不确定性 · 跨回合 | 权重 · 技能 · 规则验证 |
+| [ROSE-Drive](https://arxiv.org/abs/2611.30438) | 自动驾驶 · 闭环仿真 | E2E · 独立视觉语言模型 | 固定间隔 · 跨回合 | 技能 · 运行时支撑 · 规则验证 |
+| [AgentMoT](https://arxiv.org/abs/2611.30389) | 自动驾驶 · 闭环仿真 | MoT · 共享权重 | 事件 · 价值或不确定性 · 跨回合 | 权重 · 技能 · 规则验证 |
 
 | 增补系统 | 应用领域 | 系统如何工作 |
 |---|---|---|
@@ -327,7 +327,7 @@
 
 - **数据生成与模仿学习:** [DriveDreamer-RSI](https://arxiv.org/abs/2611.30671) · [Robot-aligned 3D Gaussian splatting](https://arxiv.org/abs/2610.35626) · [Set-valued relabeling](https://arxiv.org/abs/2611.24273) · [Robotic Data Inoculation](https://arxiv.org/abs/2610.39054) · [GUILD](https://arxiv.org/abs/2611.05368) · [PAD](https://arxiv.org/abs/2611.25604)
 - **强化学习与人工介入:** [PHIL](https://arxiv.org/abs/2611.05667) · [Generalist robot policy RL](https://arxiv.org/abs/2611.06905) · [ExRL](https://arxiv.org/abs/2611.13482) · [Reasoning models trained in simulation](https://arxiv.org/abs/2611.18562) · [CoRAct](https://arxiv.org/abs/2610.39543) · [PrimeSim](https://arxiv.org/abs/2611.04870)
-- **同策略蒸馏:** [DelayOPSD](https://arxiv.org/abs/2611.30534) · [Hindsight self-distillation](https://arxiv.org/abs/2611.25777) · [Embodied-Corrector](https://arxiv.org/abs/2611.15651) · [Robo-MOPD](https://arxiv.org/abs/2611.30997) · [Pisco Sour](https://arxiv.org/abs/2611.37909) · [DiffMPC students with DAgger](https://arxiv.org/abs/2611.25197) · [World-model-guided navigation distillation](https://arxiv.org/abs/2611.07730)
+- **蒸馏:** [DelayOPSD](https://arxiv.org/abs/2611.30534) · [Hindsight self-distillation](https://arxiv.org/abs/2611.25777) · [Embodied-Corrector](https://arxiv.org/abs/2611.15651) · [Robo-MOPD](https://arxiv.org/abs/2611.30997) · [Pisco Sour](https://arxiv.org/abs/2611.37909) · [DiffMPC students with DAgger](https://arxiv.org/abs/2611.25197) · [World-model-guided navigation distillation](https://arxiv.org/abs/2611.07730)
 - **非参数优化:** [X-Harness study](https://arxiv.org/abs/2611.34778) · [F³](https://arxiv.org/abs/2611.24708) · [A Matrix with Steps](https://arxiv.org/abs/2611.20230) · [CRAFT robot-agent harness](https://arxiv.org/abs/2611.19952) · [EmbodiExp](https://arxiv.org/abs/2610.39180) · [World In-Context Learning](https://arxiv.org/abs/2611.12885)
 - **奖励建模与验证:** [PROVE](https://arxiv.org/abs/2611.33733) · [Robotic reward models review](https://arxiv.org/abs/2611.20741) · [AgentRoboCritic](https://arxiv.org/abs/2611.26613) · [Rollout then Recycle](https://arxiv.org/abs/2611.03168) · [Progress through errors and recovery](https://arxiv.org/abs/2610.39125) · [Auditing imagined rewards](https://arxiv.org/abs/2611.04873) · [WAM-Sim0.1](https://arxiv.org/abs/2611.07939)
 - **评测协议:** [Success rates are not model properties](https://arxiv.org/abs/2611.38676) · [Validation loss and real-robot success](https://arxiv.org/abs/2611.00283) · [Reset dependence](https://arxiv.org/abs/2611.29518) · [Camera equalisation of illuminance](https://arxiv.org/abs/2611.13810) · [RACE](https://arxiv.org/abs/2611.05838)

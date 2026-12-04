@@ -113,7 +113,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation](https://arxiv.org/abs/2611.31173) | §3 |
 | [End-to-end Hierarchical Visual Localization with Rasterized and Vectorized HD Map](https://www.sciopen.com/article/10.26599/COMMTR.2026.9640050) | §2 |
 | [Envisioning Agentic Robotics: A New Era of Robotic Systems](https://arxiv.org/abs/2611.18359v2) | §1, §2 |
-| [ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176) | §3 |
+| [ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176v2) | §3 |
 | [Event2Reward: Learning Robotic Rewards from Progress Relations](https://arxiv.org/abs/2610.39212) | §5 |
 | [EvoAD: Self-Evolving Autonomous Driving via Latent World-Model Guided Post-hoc Reflection](https://arxiv.org/abs/2610.23886) | §3 |
 | [Evolving Together, Failing Apart: The Skill-Policy Co-evolution Trap in Self-Improving Agents](https://arxiv.org/abs/2610.20845) | Bibliography only / 仅书目 |
@@ -175,7 +175,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies](https://arxiv.org/abs/2605.00416) | §1, §2, §3, §5 |
 | [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) | §2, §4, §6 |
 | [LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline](https://arxiv.org/abs/2611.28867) | §4 |
-| [LIBERO-Plus: A Progressive Robustness Benchmark for Vision-Language-Action Models](https://arxiv.org/abs/2510.13626) | §3 |
+| [LIBERO-Plus: A Progressive Robustness Benchmark for Vision-Language-Action Models](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Vision-Language-Action_Models_CVPR_2026_paper.html) | §3 |
 | [LLM-guided Planar Loco-Manipulation for Quadruped Robots](https://arxiv.org/abs/2610.40248) | §3 |
 | [LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527) | §4, §6 |
 | [LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks](https://arxiv.org/abs/2610.40016) | §2, §3, §5, §6, §7 |
