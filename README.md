@@ -8,7 +8,7 @@
 
 📬 **Questions or suggestions?** Email Kangan Qian (<kqian10@ucsc.edu>), Zilin Huang (<zilin.huang@wisc.edu>), or Qijun Han (<qhan16@ucsc.edu>).
 
-A curated companion reading list for **A Survey of Agentic Physical AI for Embodied Systems: From Fast-Slow Control to Self-Evolution**.
+A curated companion reading list for **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution**.
 
 > **Working draft.** This repository follows the current manuscript and is intended for author review. Paper, project and citation links will be added when available. Individual bibliography links and table entries should be checked against their primary sources before release.
 
