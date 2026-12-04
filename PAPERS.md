@@ -2,9 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The current survey bibliography contains **473 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
+The current survey bibliography contains **476 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
 
-本索引收录当前综述书目的 **473 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
+本索引收录当前综述书目的 **476 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
 
 [Manuscript bibliography · 稿件书目](#bibliography) · [Further reading · 拓展阅读](#further-reading)
 
@@ -14,6 +14,13 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 
 ## Manuscript bibliography · 稿件书目
 
+### 2027 (2)
+
+| Title · 题名 | Survey section · 引用位置 |
+|---|---|
+| [A Full-Ledger Counterfactual Audit of Adaptive Reasoning](https://arxiv.org/abs/2611.22778) | §6 |
+| [Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals](https://arxiv.org/abs/2611.09130) | §6 |
+
 ### 2026 (334)
 
 | Title · 题名 | Survey section · 引用位置 |
@@ -22,7 +29,6 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [4DLidarOpen: An Open 4D FMCW Lidar Dataset for Motion-Aware Autonomous Driving](https://arxiv.org/abs/2605.18074) | §4 |
 | [A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents](https://arxiv.org/abs/2611.14256) | Bibliography only / 仅书目 |
 | [A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models](https://arxiv.org/abs/2611.34698) | §3 |
-| [A Full-Ledger Counterfactual Audit of Adaptive Reasoning](https://arxiv.org/abs/2611.22778) | §6 |
 | [A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation](https://arxiv.org/abs/2611.29338) | §3 |
 | [A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots](https://arxiv.org/abs/2611.20230) | §5 |
 | [A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence](https://openreview.net/forum?id=CTr3bovS5F) | Bibliography only / 仅书目 |
@@ -30,6 +36,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) | §3 |
 | [Action-Conditioned VLM Monitoring for Autonomous Vehicle Semantic Anomalies](https://arxiv.org/abs/2611.07540) | §6 |
 | [ActMem: From Latent Memory Reasoning to Grounded Robotic Action](https://arxiv.org/abs/2611.25461) | §2 |
+| [AdaThinkDrive: Adaptive Thinking via Reinforcement Learning for Autonomous Driving](https://arxiv.org/abs/2509.13769) | §3 |
 | [Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation](https://arxiv.org/abs/2611.30101) | §3 |
 | [Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572v1) | §1 |
 | [Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394) | §3 |
@@ -45,13 +52,12 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [ASPEN: Adaptive Semantic Reasoning via Command Persistence Prediction for Efficient Navigation VLAs](https://arxiv.org/abs/2610.36285) | §3 |
 | [Asymmetric On-Policy Distillation Learns In-Context Exploration](https://arxiv.org/abs/2610.30105) | §5 |
 | [Asynchronous Reasoning and Control for Efficient Robot Manipulation](https://arxiv.org/abs/2611.05155) | §2, §3 |
-| [Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals](https://arxiv.org/abs/2611.09130) | §6 |
-| [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610) | §6, §7 |
-| [Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation](https://arxiv.org/abs/2611.01112) | §6 |
+| [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610) | §6 |
+| [Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation](https://arxiv.org/abs/2611.01112) | §6, §7 |
 | [AutoAgent0: An Agentic Runtime for Safe Closed-Loop Driving](https://arxiv.org/abs/2610.18866) | §1, §2, §3, §4, §5, §6 |
 | [BEHAVIOR-Spatial Benchmark: Evaluating Spatial Understanding for Robotics](https://arxiv.org/abs/2610.34051) | §4, §6 |
 | [Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models](https://arxiv.org/abs/2604.01259) | §4 |
-| [Benchmarking Real-World Robotic Manipulation through Stochastic Challenges](https://arxiv.org/abs/2611.12804) | §4 |
+| [Benchmarking Real-World Robotic Manipulation through Stochastic Challenges](https://arxiv.org/abs/2611.12804) | §4, §7 |
 | [Best-of-N Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models](https://arxiv.org/abs/2611.33398) | §6 |
 | [Better Policies, Worse Verifier Audits](https://arxiv.org/abs/2610.29029) | §6 |
 | [Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents](https://arxiv.org/abs/2611.06453) | §3, §4 |
@@ -61,7 +67,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Bridging Slow Reasoning and Fast Acting: A Dual-System Survey of Vision-Language-Action Architectures](https://ssrn.com/abstract=7139866) | §1, §3 |
 | [Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution](https://arxiv.org/abs/2611.30188) | §3 |
 | [Camera equalisation of an 11.5x drop in environmental illuminance: four imitation-learning policies on an SO-101 arm](https://arxiv.org/abs/2611.13810) | §5 |
-| [Can Astra Solve RoboMME without Breaking the Bank?](https://arxiv.org/abs/2611.06184) | §2, §3 |
+| [Can Astra Solve RoboMME without Breaking the Bank?](https://arxiv.org/abs/2611.06184) | §2, §3, §6 |
 | [CATWAY: Cost-sensitive agentic three-way robot decisions with calibrated language-model confidence](https://arxiv.org/abs/2611.31694) | §6 |
 | [CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control](https://arxiv.org/abs/2611.25667) | §3 |
 | [CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529) | §2, §3, §5 |
@@ -102,7 +108,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Edit, Don't Imitate: Minimal-Edit On-Policy Distillation for Multimodal Reasoning](https://arxiv.org/abs/2610.30231) | Bibliography only / 仅书目 |
 | [Efficient World-Model Planning via Physics-Guided Search Distillation](https://arxiv.org/abs/2611.24171) | Bibliography only / 仅书目 |
 | [EgoOddball: Watching or Waiting? Auditing Early Warning in Robot Failure Detection](https://arxiv.org/abs/2611.38981) | §6 |
-| [ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation](https://arxiv.org/abs/2610.38388) | §3 |
+| [ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation](https://arxiv.org/abs/2610.38388) | §3, §6 |
 | [Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201) | §2 |
 | [Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](https://arxiv.org/abs/2611.33010) | §4 |
 | [Embodied First Exam](https://arxiv.org/abs/2611.12177) | §4 |
@@ -122,7 +128,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control](https://arxiv.org/abs/2611.13482) | §5 |
 | [Externalise the Memory: A Pre-Registered Study of Where an Embodied Agent's Experience Should Live](https://arxiv.org/abs/2610.30478) | §6 |
 | [Fail2Drive: Benchmarking Closed-Loop Driving Generalization](https://ieeexplore.ieee.org/abstract/document/11777025) | §3, §4, §7 |
-| [FASIONAD: Adaptive Uncertainty-Gated Fast-Slow Fusion Framework for Safe Autonomous Driving](https://doi.org/10.1109/ICRA57385.2026.11696634) | §3 |
+| [FASIONAD: Adaptive Uncertainty-Gated Fast–Slow Fusion Framework for Safe Autonomous Driving](https://doi.org/10.1109/ICRA57385.2026.11696634) | §3 |
 | [Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) | §3, §4 |
 | [FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies](https://arxiv.org/abs/2610.31427) | §2, §3, §7 |
 | [FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving](https://arxiv.org/abs/2611.26242) | §6 |
@@ -141,7 +147,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [GigaWorld-Policy: An Efficient Action-Centered World–Action Model](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | §2, §3 |
 | [Goodhart in the Planner: Sampling-Based Control Exploits Rewards Learned from Human Preferences](https://arxiv.org/abs/2611.09670) | §6 |
 | [Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models](https://arxiv.org/abs/2611.33621) | §6 |
-| [Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | §6 |
+| [Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | §6, §7 |
 | [GUILD: Guided Iterative Data Collection for Imitation Learning](https://arxiv.org/abs/2611.05368) | §5 |
 | [GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models](https://arxiv.org/abs/2611.40897) | §4 |
 | [Hand-in-the-Loop: Improving VLA Policies for Dexterous Manipulation via Seamless Hand-Arm Intervention](https://arxiv.org/abs/2605.15157) | §5 |
@@ -171,13 +177,13 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation](https://arxiv.org/abs/2611.20676) | §3 |
 | [Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation](https://arxiv.org/abs/2610.41320) | §3, §5 |
 | [Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models](https://arxiv.org/abs/2609.39820) | §2, §3, §6 |
-| [Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement](https://arxiv.org/abs/2611.08318) | §4 |
+| [Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement](https://arxiv.org/abs/2611.08318) | §4, §7 |
 | [Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies](https://arxiv.org/abs/2605.00416) | §1, §2, §3, §5 |
 | [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) | §2, §4, §6 |
 | [LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline](https://arxiv.org/abs/2611.28867) | §4 |
-| [LIBERO-Plus: A Progressive Robustness Benchmark for Vision-Language-Action Models](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Vision-Language-Action_Models_CVPR_2026_paper.html) | §3 |
+| [LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html) | §3 |
 | [LLM-guided Planar Loco-Manipulation for Quadruped Robots](https://arxiv.org/abs/2610.40248) | §3 |
-| [LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527) | §4, §6 |
+| [LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527) | §4, §6, §7 |
 | [LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks](https://arxiv.org/abs/2610.40016) | §2, §3, §5, §6, §7 |
 | [Look Ahead: Search-Driven Reasoning in Embodied AI](https://arxiv.org/abs/2611.10769) | §2 |
 | [ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder](https://arxiv.org/abs/2611.16374) | §4 |
@@ -212,7 +218,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation](https://arxiv.org/abs/2611.33733) | §5 |
 | [PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](https://arxiv.org/abs/2611.33144) | §3 |
 | [PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768) | §3 |
-| [Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models](https://arxiv.org/abs/2610.38661) | §6 |
+| [Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models](https://arxiv.org/abs/2610.38661) | §6, §7 |
 | [RACE: Calibrated Cumulative Scoring for Rollout-Free Robot Policy Checkpoint Selection](https://arxiv.org/abs/2611.05838) | §5 |
 | [RAFT: Reasoning-Aligned Fine-Tuning Improves Robustness of VLA Post-Training](https://arxiv.org/abs/2611.04368) | §3 |
 | [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) | §3 |
@@ -228,8 +234,8 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [REINS: A Self-Evolving Agent Harness for Real-Time Trajectory Planning](https://arxiv.org/abs/2611.10748) | §1, §2, §3, §5 |
 | [Reins: Frontier Multimodal Models Driving Real Robot Arms on Long-Horizon Tasks, Zero-Shot](https://arxiv.org/abs/2611.16632) | §2, §3 |
 | [RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models](https://arxiv.org/abs/2611.23843) | §3 |
-| [Reset Dependence Is Embodied: Training Protocol Changes Which Morphologies Appear Optimal](https://arxiv.org/abs/2611.29518) | §5 |
-| [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) | §3 |
+| [Reset Dependence Is Embodied: Training Protocol Changes Which Morphologies Appear Optimal](https://arxiv.org/abs/2611.29518) | §5, §7 |
+| [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) | §3, §7 |
 | [ReSkill: Selective Self-Improvement for Robot Manipulation](https://arxiv.org/abs/2611.10510) | §2, §3, §5, §6, §7 |
 | [Rethinking Language's Role in Efficient VLA for Autonomous Vehicles: Toward Smarter, Trustworthy Driving](https://doi.org/10.18653/2026.emnlp-main.2504) | §1 |
 | [Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution](https://arxiv.org/abs/2610.37215) | §2 |
@@ -237,16 +243,16 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design](https://arxiv.org/abs/2603.01229) | §3 |
 | [ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification](https://arxiv.org/abs/2611.33143) | §4 |
 | [Robo-MLT: Dual-System Robotic Manipulation for Long-Horizon Medical Laboratory Tasks](https://arxiv.org/abs/2611.13039) | §3 |
-| [RoboACE: Adversarial Co-Evolution for Robot Self-Improvement](https://arxiv.org/abs/2611.13034) | §2, §3, §5 |
+| [RoboACE: Adversarial Co-Evolution for Robot Self-Improvement](https://arxiv.org/abs/2611.13034) | §2, §3, §5, §7 |
 | [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) | §4 |
 | [RoboARCade: Benchmarking Agentic Robot Control](https://arxiv.org/abs/2611.08209) | §4 |
 | [RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding](https://arxiv.org/abs/2610.36533) | §3 |
-| [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) | §2 |
+| [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) | §2, §6, §7 |
 | [RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html) | §3, §4 |
 | [Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence](https://arxiv.org/abs/2611.32233) | §6 |
 | [RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution](https://arxiv.org/abs/2611.19081) | §3 |
-| [RoboColiseum: Co-evolution of Simulation, Evaluation, and Models](https://arxiv.org/abs/2611.27042) | §5 |
-| [RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild](https://arxiv.org/abs/2611.02497) | §4 |
+| [RoboColiseum: Co-evolution of Simulation, Evaluation, and Models](https://arxiv.org/abs/2611.27042) | §5, §7 |
+| [RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild](https://arxiv.org/abs/2611.02497) | §4, §7 |
 | [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) | §3 |
 | [RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434) | §2, §3, §4 |
 | [RoboDx: Repair and Diagnosis of Faults in Robot Software](https://arxiv.org/abs/2611.23816) | §6 |
@@ -262,6 +268,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Robotic Data Inoculation](https://arxiv.org/abs/2610.39054) | §5 |
 | [Robotic Reward Models in the Foundation-Model Era](https://arxiv.org/abs/2611.20741) | §5 |
 | [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://proceedings.mlr.press/v306/chen26j.html) | §3, §4, §5 |
+| [RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?](https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf) | §7 |
 | [Rollback: Experience Backtracking in World Models for Policy Improvement](https://arxiv.org/abs/2610.36068) | §2, §5 |
 | [Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks](https://arxiv.org/abs/2611.03168) | §5 |
 | [ROSE-Drive: Runtime Orchestration and System Evolution for Autonomous Driving](https://arxiv.org/abs/2611.30438) | §3 |
@@ -271,7 +278,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [SAGE-Drive: Benefit-Aware Adaptive Reasoning for Autonomous Driving Planning](https://arxiv.org/abs/2611.29947) | §6 |
 | [SAM3D-Guided Object-Centric Representation Alignment for Vision-Language-Action Models](https://arxiv.org/abs/2607.25912) | §2 |
 | [SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control](https://arxiv.org/abs/2611.30957) | §6 |
-| [ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play](https://arxiv.org/abs/2611.28411) | §4 |
+| [ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play](https://arxiv.org/abs/2611.28411) | §4, §6 |
 | [ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters](https://arxiv.org/abs/2611.21607) | §2 |
 | [Scaling Laws for Generative Reward Models](https://arxiv.org/abs/2610.30765) | §6 |
 | [Scaling VLA Serving Under Robotic Execution Constraints](https://arxiv.org/abs/2611.14969) | §6 |
@@ -296,7 +303,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750) | §3 |
 | [Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation](https://arxiv.org/abs/2611.07229) | §2 |
 | [Streaming Failure Forecasting: VLA Failure Monitors That Keep Learning After Deployment](https://arxiv.org/abs/2611.11688) | §6 |
-| [Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation](https://arxiv.org/abs/2611.38676) | §5, §6 |
+| [Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation](https://arxiv.org/abs/2611.38676) | §5, §6, §7 |
 | [SWEEP-Bench: Do Embodied Policies Act on the Speed They See?](https://arxiv.org/abs/2611.30637) | §6 |
 | [TAD: Distilling Vision-Language-Action Policies from Teacher Trajectories Alone](https://arxiv.org/abs/2610.33650) | §5 |
 | [Teaching a Tree to Recover: Online Distillation of an LLM Supervisor with Counterfactual Replay](https://arxiv.org/abs/2610.39775) | §3 |
@@ -310,7 +317,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Towards Agentic Robots: Model, Data, Environment, and Harness](https://arxiv.org/abs/2610.20442) | §1, §2 |
 | [Towards Safer Autonomous Driving in an Open World: A Dual-Process Approach](https://arxiv.org/abs/2610.04088) | §3 |
 | [Tracking Task Progress Through Errors and Recovery:A Benchmark and Recurrent Distributional Model](https://arxiv.org/abs/2610.39125) | §5 |
-| [Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation](https://arxiv.org/abs/2610.29264) | §5, §6 |
+| [Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation](https://arxiv.org/abs/2610.29264) | §5, §6, §7 |
 | [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) | §5 |
 | [Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA](https://arxiv.org/abs/2610.05025) | §2, §3 |
 | [Trusting Imagined Futures: Auditing Imagined Rewards for VLA Post-Training](https://arxiv.org/abs/2611.04873) | §5 |
@@ -337,7 +344,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [When Better Policies Leave Harder Failures: Coverage Shift in VLM Success Monitoring](https://arxiv.org/abs/2610.24801) | §6, §7 |
 | [When Coding Agents Get Arms: Safety Risks Across the Digital-Physical Boundary](https://arxiv.org/abs/2611.11438) | §6 |
 | [When Delay Meets Drift: Physical Safety of Robot Foundation Models Is a Cross-Layer Problem](https://arxiv.org/abs/2611.02101) | §6 |
-| [When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks](https://arxiv.org/abs/2610.41857) | §6 |
+| [When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks](https://arxiv.org/abs/2610.41857) | §6, §7 |
 | [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) | §3 |
 | [When to Ask for Help: A Decision-Theoretic Account and Measurement Standard for Slow-Module Scheduling in Dual-System Vision-Language-Action Models](https://arxiv.org/abs/2610.21160) | §3, §5, §6, §7 |
 | [When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies](https://arxiv.org/abs/2610.37547) | §5, §6 |
@@ -353,14 +360,13 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control](https://arxiv.org/abs/2611.29277) | §3 |
 | [π*₀.₆: a VLA That Learns From Experience](https://www.roboticsproceedings.org/rss22/p087.html) | §3 |
 
-### 2025 (51)
+### 2025 (50)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
 | [3D Diffuser Actor: Policy Diffusion with 3D Scene Representations](https://proceedings.mlr.press/v270/ke25a.html) | §2 |
 | [A Comprehensive Survey on World Models for Embodied AI](https://arxiv.org/abs/2510.16732) | Bibliography only / 仅书目 |
 | [A Survey on Vision-Language-Action Models for Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025W/WDFM-AD/html/Jiang_A_Survey_on_Vision-Language-Action_Models_for_Autonomous_Driving_ICCVW_2025_paper.html) | §1 |
-| [AdaThinkDrive: Adaptive Thinking via Reinforcement Learning for Autonomous Driving](https://arxiv.org/abs/2509.13769) | §3 |
 | [AgentThink: A Unified Framework for Tool-Augmented Chain-of-Thought Reasoning in Vision-Language Models for Autonomous Driving](https://aclanthology.org/2025.findings-emnlp.564/) | §3, §5 |
 | [AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving with Adaptive Reasoning and Reinforcement Fine-Tuning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | §1, §3, §5, §7 |
 | [CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_CoT-VLA_Visual_Chain-of-Thought_Reasoning_for_Vision-Language-Action_Models_CVPR_2025_paper.html) | Bibliography only / 仅书目 |
@@ -436,7 +442,7 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [Octo: An Open-Source Generalist Robot Policy](https://roboticsproceedings.org/rss20/p090.html) | Bibliography only / 仅书目 |
 | [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://ieeexplore.ieee.org/document/10611477) | §5 |
 | [RAG-Driver: Generalisable Driving Explanations with Retrieval-Augmented In-Context Multi-Modal Large Language Model Learning](https://roboticsproceedings.org/rss20/p075.html) | §2 |
-| [RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots](https://arxiv.org/abs/2406.02523) | §3 |
+| [RoboCasa: Large-Scale Simulation of Household Tasks for Generalist Robots](https://roboticsproceedings.org/rss20/p050.html) | §3 |
 | [RT-Trajectory: Robotic Task Generalization via Hindsight Trajectory Sketches](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c383e44d9a878d1982d9abb838bd5d8a-Abstract-Conference.html) | §2 |
 | [SPIDER: Self-Driving Planners and Intelligent Decision-Making Engines with Reusability](https://ieeexplore.ieee.org/document/10920260/) | §1 |
 | [Towards Synergistic, Generalized, and Efficient Dual-System for Robotic Manipulation](https://arxiv.org/abs/2410.08001) | §2, §3, §4 |
@@ -482,10 +488,11 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers](https://link.springer.com/chapter/10.1007/978-3-031-20077-9_1) | §2 |
 | [CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks](https://ieeexplore.ieee.org/document/9788026) | §3, §4 |
 
-### 2021 (4)
+### 2021 (5)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
+| [Dynabench: Rethinking Benchmarking in NLP](https://doi.org/10.18653/v1/2021.naacl-main.324) | §7 |
 | [Integrated Task and Motion Planning](https://www.annualreviews.org/content/journals/10.1146/annurev-control-091420-084139) | §1 |
 | [Learning Transferable Visual Models From Natural Language Supervision](https://proceedings.mlr.press/v139/radford21a.html) | Bibliography only / 仅书目 |
 | [NuPlan: A Closed-Loop ML-Based Planning Benchmark for Autonomous Vehicles](https://arxiv.org/abs/2106.11810v4) | §4 |
@@ -503,11 +510,12 @@ The current survey bibliography contains **473 works**. Section numbers show whe
 | [nuScenes: A Multimodal Dataset for Autonomous Driving](https://openaccess.thecvf.com/content_CVPR_2020/html/Caesar_nuScenes_A_Multimodal_Dataset_for_Autonomous_Driving_CVPR_2020_paper.html) | §2, §5 |
 | [PDDLStream: Integrating Symbolic Planners and Blackbox Samplers via Optimistic Adaptive Planning](https://ojs.aaai.org/index.php/ICAPS/article/view/6739) | §2 |
 
-### 2019 (1)
+### 2019 (2)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
 | [ChauffeurNet: Learning to Drive by Imitating the Best and Synthesizing the Worst](https://www.roboticsproceedings.org/rss15/p31.html) | Bibliography only / 仅书目 |
+| [HG-DAgger: Interactive Imitation Learning with Human Experts](https://doi.org/10.1109/ICRA.2019.8793698) | §5 |
 
 ### 2018 (3)
 

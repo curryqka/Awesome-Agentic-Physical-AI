@@ -1,8 +1,8 @@
-# Awesome Agentic Physical AI 🤖🚗
+# Awesome Agentic Systems in the Physical World 🤖🚗
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 740 works](PAPERS.md)
+[Full paper index · 743 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
@@ -137,7 +137,7 @@ This section lists **153 systems** across five paradigms. Each group starts with
 | [RoC](https://arxiv.org/abs/2611.26341) | Manip. · S+R | WAM · Ext-VLM | Event | Frozen |
 | [DriveVLM-Dual](https://proceedings.mlr.press/v270/tian25c.html) | AD · S+R | E2E · Ext-VLM | Fixed | Frozen |
 | [Senna](https://link.springer.com/article/10.1007/s11263-026-03002-y) | AD · Sim-OL | E2E · Ext-VLM | Unreported | Frozen |
-| [FASIONAD++](https://doi.org/10.1109/ICRA57385.2026.11696634) | AD · Sim-OL · Sim-CL | E2E · Ext-VLM | Val/Unc | Frozen |
+| [FASIONAD](https://doi.org/10.1109/ICRA57385.2026.11696634) | AD · Sim-OL · Sim-CL | E2E · Ext-VLM | Val/Unc | Frozen |
 | [SIGMA](https://arxiv.org/abs/2610.09520) | AD · Sim-CL | Rule · Ext-VLM | Val/Unc | Frozen |
 | [AutoAgent0](https://arxiv.org/abs/2610.18866) | AD · Sim-CL | E2E · Code/Tool | Event | Frozen |
 | [Dual-process planner](https://arxiv.org/abs/2610.04088) | AD · Sim-CL | E2E · Rule | Val/Unc | Frozen |

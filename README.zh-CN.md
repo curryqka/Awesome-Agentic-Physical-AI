@@ -1,8 +1,8 @@
-# 智能体物理 AI 综述资源 🤖🚗
+# 物理世界中的智能体系统综述资源 🤖🚗
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 740 条](PAPERS.md)
+[完整文献索引 · 743 条](PAPERS.md)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
@@ -135,7 +135,7 @@
 | [RoC](https://arxiv.org/abs/2611.26341) | 操作 · 仿真与实机 | WAM · 独立视觉语言模型 | 事件 | 冻结 |
 | [DriveVLM-Dual](https://proceedings.mlr.press/v270/tian25c.html) | 自动驾驶 · 仿真与实机 | E2E · 独立视觉语言模型 | 固定间隔 | 冻结 |
 | [Senna](https://link.springer.com/article/10.1007/s11263-026-03002-y) | 自动驾驶 · 开环评测 | E2E · 独立视觉语言模型 | 未报告 | 冻结 |
-| [FASIONAD++](https://doi.org/10.1109/ICRA57385.2026.11696634) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E · 独立视觉语言模型 | 价值或不确定性 | 冻结 |
+| [FASIONAD](https://doi.org/10.1109/ICRA57385.2026.11696634) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E · 独立视觉语言模型 | 价值或不确定性 | 冻结 |
 | [SIGMA](https://arxiv.org/abs/2610.09520) | 自动驾驶 · 闭环仿真 | 规则 · 独立视觉语言模型 | 价值或不确定性 | 冻结 |
 | [AutoAgent0](https://arxiv.org/abs/2610.18866) | 自动驾驶 · 闭环仿真 | E2E · 程序或工具 | 事件 | 冻结 |
 | [Dual-process planner](https://arxiv.org/abs/2610.04088) | 自动驾驶 · 闭环仿真 | E2E · 规则 | 价值或不确定性 | 冻结 |
