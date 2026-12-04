@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 744 works](PAPERS.md)
+[Full paper index · 740 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
@@ -46,7 +46,7 @@ The survey distinguishes four within-episode designs: pre-agentic baselines, pro
 
 ## Representative systems
 
-This section lists **156 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (101 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
+This section lists **153 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (98 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = no separately scheduled S2 call. **Triggers:** Setup = task start or subtask boundary; Event = execution event; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
@@ -87,7 +87,6 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [Dynamic Forcing](https://arxiv.org/abs/2611.33799) | Manipulation | A world action model keeps a few dynamic tokens and uses dense future frames only as training-time guidance. |
 | [ζ₀](https://arxiv.org/abs/2611.29277) | Humanoid control | A humanoid world action model jointly predicts the scene and the body’s response. |
 | [nanoAstra](https://arxiv.org/abs/2611.29338) | Manipulation | A 9B VLM is trained as a manipulation foundation model that acts through parameterized semantic action primitives. |
-| [OpenFlyV2](https://arxiv.org/abs/2610.39287) | Navigation | An onboard aerial VLA generates flight waypoints at 10 Hz on a Jetson Orin NX. |
 | [VLA ≈ kNN](https://arxiv.org/abs/2611.13160) | Manipulation | Retrieving demonstration action chunks without training gives a strong reference point for VLA evaluation. |
 
 ### Programmatic and tool-using agents
@@ -159,7 +158,7 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [Asynchronous Robot Policies](https://arxiv.org/abs/2611.05155) | Manipulation | A lightweight action expert reads the latest key-value memory of a semantic VLM and is trained for its staleness. |
 | [REA](https://arxiv.org/abs/2610.42053) | Manipulation | Policies are routed by success rates measured in advance, a visual judge checks each policy return, and a shared-budget ladder escalates recovery. |
 | [RoboHarness-Zero](https://arxiv.org/abs/2611.30550) | Manipulation | A frozen VLA handles continuous control while a zero-shot VLM plans, monitors and falls back to primitive code. |
-| [EmboEagle](https://arxiv.org/abs/2611.31173) | Manipulation | A stateful VLM supervises a world action model in long-horizon manipulation. |
+| [EmboEagle](https://arxiv.org/abs/2611.31173) | Manipulation | A VLM orchestrator with persistent geometric memory runs a subtask-conditioned world action model in long-horizon manipulation. |
 | [InteractVLA](https://arxiv.org/abs/2611.22584) | Manipulation | A flow-based VLA becomes a steerable tool that follows agent-specified end-effector targets. |
 | [AgenticJevNav](https://arxiv.org/abs/2611.19912) | Navigation | A navigation agent consults a judge only when it is blocked, fails or makes little progress. |
 | [LeaP-VLN](https://arxiv.org/abs/2611.20676) | Navigation | An independent progress verifier confirms subtask completion before the navigation agent advances. |
@@ -188,7 +187,7 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | Driving | A driving VLM conditions a diffusion trajectory planner, which is further trained with reinforcement learning. |
 | [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | Driving | The model learns when explicit reasoning improves a trajectory enough to use its slow mode. |
 | [RAFT](https://arxiv.org/abs/2611.04368) | Manipulation | Reasoning adapters are trained first and kept frozen while actions are fine-tuned. |
-| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A VLM and a world action model exchange a learnable plan embedding and are trained jointly. |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A VLM and a world action model exchange learnable plan latents and are trained jointly. |
 | [Bind-WAM](https://arxiv.org/abs/2611.15368) | Manipulation | A router lets a world action model imagine future frames only when language-object binding is uncertain. |
 
 ### Self-evolving agents
@@ -237,9 +236,7 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [EvoTER](https://arxiv.org/abs/2611.27797) | Manipulation | An embodied agent evolves through tool-use experience and reflection across episodes. |
 | [Agent on Guard](https://arxiv.org/abs/2611.30101) | Manipulation | A programming agent’s intervention timing, recovery skills and hand-back conditions for a frozen policy are revised over time. |
 | [NavRSI](https://arxiv.org/abs/2611.27499) | Navigation | A designer agent with privileged diagnostics revises a navigation harness. |
-| [AeroRSI](https://arxiv.org/abs/2611.24077) | Navigation | Repairs to an aerial VLA are judged by letting the failed flight continue from the repaired point. |
 | [ELEVATE](https://arxiv.org/abs/2610.38388) | Mobile manipulation | A coding agent writes rewards and curricula to train new quadruped controllers when a physical capability is missing. |
-| [TERRA](https://arxiv.org/abs/2610.38657) | Navigation | Exploration targets the model errors that affect the task, so a rover adapts in a few real trials. |
 | [Exoskeleton assistance RSI](https://arxiv.org/abs/2611.01581) | Wearable robotics | An agent rewrites exoskeleton assistance code from user feedback and muscle activity. |
 | [Compounding Physical RSI](https://arxiv.org/abs/2611.06654) | Manipulation | A failure is localized to a task stage, repaired with offline reinforcement learning and promoted after full-suite evaluation. |
 | [Weight-space programming](https://arxiv.org/abs/2611.31715) | Manipulation | An LLM agent edits a tiny fraction of a VLA’s action-expert weights to repair recurring stuck states. |

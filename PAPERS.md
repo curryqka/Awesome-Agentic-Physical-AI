@@ -2,9 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The current survey bibliography contains **477 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
+The current survey bibliography contains **473 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
 
-本索引收录当前综述书目的 **477 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
+本索引收录当前综述书目的 **473 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
 
 [Manuscript bibliography · 稿件书目](#bibliography) · [Further reading · 拓展阅读](#further-reading)
 
@@ -14,7 +14,7 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 
 ## Manuscript bibliography · 稿件书目
 
-### 2026 (335)
+### 2026 (334)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
@@ -30,7 +30,6 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) | §3 |
 | [Action-Conditioned VLM Monitoring for Autonomous Vehicle Semantic Anomalies](https://arxiv.org/abs/2611.07540) | §6 |
 | [ActMem: From Latent Memory Reasoning to Grounded Robotic Action](https://arxiv.org/abs/2611.25461) | §2 |
-| [AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077) | §3 |
 | [Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation](https://arxiv.org/abs/2611.30101) | §3 |
 | [Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572v1) | §1 |
 | [Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394) | §3 |
@@ -120,7 +119,6 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [Evolving Together, Failing Apart: The Skill-Policy Co-evolution Trap in Self-Improving Agents](https://arxiv.org/abs/2610.20845) | Bibliography only / 仅书目 |
 | [EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection](https://arxiv.org/abs/2611.27797) | §3 |
 | [Explicit Geometric Chain-of-Thought for Vision-Language-Action in Autonomous Driving](https://arxiv.org/abs/2610.10390) | §2 |
-| [Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation](https://arxiv.org/abs/2610.38657) | §3 |
 | [ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control](https://arxiv.org/abs/2611.13482) | §5 |
 | [Externalise the Memory: A Pre-Registered Study of Where an Embodied Agent's Experience Should Live](https://arxiv.org/abs/2610.30478) | §6 |
 | [Fail2Drive: Benchmarking Closed-Loop Driving Generalization](https://ieeexplore.ieee.org/abstract/document/11777025) | §3, §4, §7 |
@@ -157,6 +155,7 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation](https://arxiv.org/abs/2610.34938) | §6 |
 | [How Much of Your VLA Is kNN](https://arxiv.org/abs/2611.13160) | §3 |
 | [How Much Should a VLA Trust Its Reasoning? Step-Level Guidance as a Measured Action-Value Function](https://arxiv.org/abs/2610.40002) | §3 |
+| [HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving](https://doi.org/10.1109/TPAMI.2025.3647952) | §2 |
 | [If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs](https://arxiv.org/abs/2610.32941) | §2 |
 | [Imagine Smarter, Drive Faster: Efficient World Modeling for Decision-Aware Autonomous Driving](https://arxiv.org/abs/2611.28779) | §3 |
 | [In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use](https://arxiv.org/abs/2608.05738) | §3, §6 |
@@ -176,6 +175,7 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies](https://arxiv.org/abs/2605.00416) | §1, §2, §3, §5 |
 | [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) | §2, §4, §6 |
 | [LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline](https://arxiv.org/abs/2611.28867) | §4 |
+| [LIBERO-Plus: A Progressive Robustness Benchmark for Vision-Language-Action Models](https://arxiv.org/abs/2510.13626) | §3 |
 | [LLM-guided Planar Loco-Manipulation for Quadruped Robots](https://arxiv.org/abs/2610.40248) | §3 |
 | [LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527) | §4, §6 |
 | [LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks](https://arxiv.org/abs/2610.40016) | §2, §3, §5, §6, §7 |
@@ -198,7 +198,6 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning](https://arxiv.org/abs/2611.24273) | §5 |
 | [OmniBrain-0: A Unified Agentic Model for Embodied Intelligence](https://arxiv.org/abs/2610.36013) | §5 |
 | [OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html) | §1, §3, §7 |
-| [OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation](https://arxiv.org/abs/2610.39287) | §3 |
 | [PAD: Policy-Aware Data Valuation for Autonomous Driving](https://arxiv.org/abs/2611.25604) | §5 |
 | [Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179) | §4, §5, §6, §7 |
 | [Physical AI: A Survey of Models, Learning, Systems, and Open Challenges](https://arxiv.org/abs/2610.21171) | §1 |
@@ -354,7 +353,7 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control](https://arxiv.org/abs/2611.29277) | §3 |
 | [π*₀.₆: a VLA That Learns From Experience](https://www.roboticsproceedings.org/rss22/p087.html) | §3 |
 
-### 2025 (52)
+### 2025 (51)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
@@ -389,7 +388,6 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [Hume: Introducing System-2 Thinking in Visual-Language-Action Model](https://arxiv.org/abs/2505.21432) | §3 |
 | [Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey](https://arxiv.org/abs/2508.13073) | §3 |
 | [LEGO-Motion: Learning-Enhanced Grids with Occupancy Instance Modeling for Class-Agnostic Motion Prediction](https://ieeexplore.ieee.org/document/11246391/) | §2 |
-| [LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models](https://arxiv.org/abs/2510.13626) | §3 |
 | [LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization](https://arxiv.org/abs/2510.03827) | §3, §4, §5, §7 |
 | [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2) | Bibliography only / 仅书目 |
 | [NaVILA: Legged Robot Vision-Language-Action Model for Navigation](https://www.roboticsproceedings.org/rss21/p018.html) | §2, §3 |
@@ -411,7 +409,7 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [π₀.₅: a Vision-Language-Action Model with Open-World Generalization](https://proceedings.mlr.press/v305/black25a.html) | §4 |
 | [π₀: A Vision-Language-Action Flow Model for General Robot Control](https://www.roboticsproceedings.org/rss21/p010.html) | §2, §3 |
 
-### 2024 (32)
+### 2024 (30)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
@@ -430,11 +428,10 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [FASIONAD : FAst and Slow FusION Thinking Systems for Human-Like Autonomous Driving with Adaptive Feedback](https://arxiv.org/abs/2411.18013) | §1, §3 |
 | [FRENETIX: A High-Performance and Modular Motion Planning Framework for Autonomous Driving](https://doi.org/10.1109/ACCESS.2024.3436835) | §3 |
 | [GenAD: Generative End-to-End Autonomous Driving](https://link.springer.com/chapter/10.1007/978-3-031-73650-6_6) | §3 |
-| [HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving](https://arxiv.org/abs/2412.01718) | §2 |
 | [Hydra-MDP: End-to-end Multimodal Planning with Multi-target Hydra-Distillation](https://arxiv.org/abs/2406.06978) | §1 |
 | [Is Ego Status All You Need for Open-Loop End-to-End Autonomous Driving?](https://openaccess.thecvf.com/content/CVPR2024/html/Li_Is_Ego_Status_All_You_Need_for_Open-Loop_End-to-End_Autonomous_CVPR_2024_paper.html) | Bibliography only / 仅书目 |
 | [LMDrive: Closed-Loop End-to-End Driving with Large Language Models](https://openaccess.thecvf.com/content/CVPR2024/html/Shao_LMDrive_Closed-Loop_End-to-End_Driving_with_Large_Language_Models_CVPR_2024_paper.html) | Bibliography only / 仅书目 |
-| [MOKA: Open-World Robotic Manipulation through Mark-Based Visual Prompting](https://arxiv.org/abs/2403.03174) | §3 |
+| [MOKA: Open-World Robotic Manipulation through Mark-Based Visual Prompting](https://doi.org/10.15607/RSS.2024.XX.062) | §3 |
 | [NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking](https://proceedings.neurips.cc/paper_files/paper/2024/hash/32768f7faf1995026ef9821c696f3404-Abstract-Datasets_and_Benchmarks_Track.html) | §3, §4 |
 | [Octo: An Open-Source Generalist Robot Policy](https://roboticsproceedings.org/rss20/p090.html) | Bibliography only / 仅书目 |
 | [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://ieeexplore.ieee.org/document/10611477) | §5 |
@@ -442,7 +439,6 @@ The current survey bibliography contains **477 works**. Section numbers show whe
 | [RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots](https://arxiv.org/abs/2406.02523) | §3 |
 | [RT-Trajectory: Robotic Task Generalization via Hindsight Trajectory Sketches](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c383e44d9a878d1982d9abb838bd5d8a-Abstract-Conference.html) | §2 |
 | [SPIDER: Self-Driving Planners and Intelligent Decision-Making Engines with Reusability](https://ieeexplore.ieee.org/document/10920260/) | §1 |
-| [Towards Realistic UAV Vision-Language Navigation: Platform, Benchmark, and Methodology](https://arxiv.org/abs/2410.07087) | §3 |
 | [Towards Synergistic, Generalized, and Efficient Dual-System for Robotic Manipulation](https://arxiv.org/abs/2410.08001) | §2, §3, §4 |
 | [Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation](https://proceedings.iclr.cc/paper_files/paper/2024/hash/2c37c5bcef24b9541550261dcd63261b-Abstract-Conference.html) | Bibliography only / 仅书目 |
 | [Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability](https://proceedings.neurips.cc/paper_files/paper/2024/hash/a6a066fb44f2fe0d36cf740c873b8890-Abstract-Conference.html) | Bibliography only / 仅书目 |
