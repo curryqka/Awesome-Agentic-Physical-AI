@@ -2,9 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The current survey bibliography contains **476 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
+The current survey bibliography contains **479 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
 
-本索引收录当前综述书目的 **476 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
+本索引收录当前综述书目的 **479 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
 
 [Manuscript bibliography · 稿件书目](#bibliography) · [Further reading · 拓展阅读](#further-reading)
 
@@ -360,13 +360,14 @@ The current survey bibliography contains **476 works**. Section numbers show whe
 | [ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control](https://arxiv.org/abs/2611.29277) | §3 |
 | [π*₀.₆: a VLA That Learns From Experience](https://www.roboticsproceedings.org/rss22/p087.html) | §3 |
 
-### 2025 (50)
+### 2025 (52)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
 | [3D Diffuser Actor: Policy Diffusion with 3D Scene Representations](https://proceedings.mlr.press/v270/ke25a.html) | §2 |
 | [A Comprehensive Survey on World Models for Embodied AI](https://arxiv.org/abs/2510.16732) | Bibliography only / 仅书目 |
 | [A Survey on Vision-Language-Action Models for Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025W/WDFM-AD/html/Jiang_A_Survey_on_Vision-Language-Action_Models_for_Autonomous_Driving_ICCVW_2025_paper.html) | §1 |
+| [AdaDrive: Self-Adaptive Slow-Fast System for Language-Grounded Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_AdaDrive_Self-Adaptive_Slow-Fast_System_for_Language-Grounded_Autonomous_Driving_ICCV_2025_paper.html) | §3 |
 | [AgentThink: A Unified Framework for Tool-Augmented Chain-of-Thought Reasoning in Vision-Language Models for Autonomous Driving](https://aclanthology.org/2025.findings-emnlp.564/) | §3, §5 |
 | [AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving with Adaptive Reasoning and Reinforcement Fine-Tuning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | §1, §3, §5, §7 |
 | [CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_CoT-VLA_Visual_Chain-of-Thought_Reasoning_for_Vision-Language-Action_Models_CVPR_2025_paper.html) | Bibliography only / 仅书目 |
@@ -386,6 +387,7 @@ The current survey bibliography contains **476 works**. Section numbers show whe
 | [FAST: Efficient Action Tokenization for Vision-Language-Action Models](https://www.roboticsproceedings.org/rss21/p012.html) | §2 |
 | [Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success](https://www.roboticsproceedings.org/rss21/p017.html) | §3, §5 |
 | [FLARE: Robot Learning with Implicit World Modeling](https://proceedings.mlr.press/v305/zheng25a.html) | §3 |
+| [Galaxea Open-World Dataset and G0 Dual-System VLA Model](https://arxiv.org/abs/2509.00576) | §2 |
 | [Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer](https://arxiv.org/abs/2510.03342) | §2, §3 |
 | [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://arxiv.org/abs/2503.14734) | §2, §3 |
 | [HAMSTER: Hierarchical Action Models for Open-World Robot Manipulation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/3bfee3bc6639c36e6e7b058db909f760-Abstract-Conference.html) | §2 |
@@ -415,12 +417,13 @@ The current survey bibliography contains **476 works**. Section numbers show whe
 | [π₀.₅: a Vision-Language-Action Model with Open-World Generalization](https://proceedings.mlr.press/v305/black25a.html) | §4 |
 | [π₀: A Vision-Language-Action Flow Model for General Robot Control](https://www.roboticsproceedings.org/rss21/p010.html) | §2, §3 |
 
-### 2024 (30)
+### 2024 (31)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
 | [3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations](https://www.roboticsproceedings.org/rss20/p067.html) | §2 |
 | [A Language Agent for Autonomous Driving](https://openreview.net/forum?id=UPE6WYE8vg) | §2, §3 |
+| [Asynchronous Large Language Model Enhanced Planner for Autonomous Driving](https://link.springer.com/chapter/10.1007/978-3-031-72764-1_2) | §3 |
 | [Bench2Drive: Towards Multi-Ability Benchmarking of Closed-Loop End-To-End Autonomous Driving](https://proceedings.neurips.cc/paper_files/paper/2024/hash/017761f94a1cd66d01c041aff85492c4-Abstract-Datasets_and_Benchmarks_Track.html) | §3, §4 |
 | [Continuously Learning, Adapting, and Improving: A Dual-Process Approach to Autonomous Driving](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | §3 |
 | [DiLu: A Knowledge-Driven Approach to Autonomous Driving with Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | §2, §3 |
@@ -436,7 +439,7 @@ The current survey bibliography contains **476 works**. Section numbers show whe
 | [GenAD: Generative End-to-End Autonomous Driving](https://link.springer.com/chapter/10.1007/978-3-031-73650-6_6) | §3 |
 | [Hydra-MDP: End-to-end Multimodal Planning with Multi-target Hydra-Distillation](https://arxiv.org/abs/2406.06978) | §1 |
 | [Is Ego Status All You Need for Open-Loop End-to-End Autonomous Driving?](https://openaccess.thecvf.com/content/CVPR2024/html/Li_Is_Ego_Status_All_You_Need_for_Open-Loop_End-to-End_Autonomous_CVPR_2024_paper.html) | Bibliography only / 仅书目 |
-| [LMDrive: Closed-Loop End-to-End Driving with Large Language Models](https://openaccess.thecvf.com/content/CVPR2024/html/Shao_LMDrive_Closed-Loop_End-to-End_Driving_with_Large_Language_Models_CVPR_2024_paper.html) | Bibliography only / 仅书目 |
+| [LMDrive: Closed-Loop End-to-End Driving with Large Language Models](https://openaccess.thecvf.com/content/CVPR2024/html/Shao_LMDrive_Closed-Loop_End-to-End_Driving_with_Large_Language_Models_CVPR_2024_paper.html) | §3 |
 | [MOKA: Open-World Robotic Manipulation through Mark-Based Visual Prompting](https://doi.org/10.15607/RSS.2024.XX.062) | §3 |
 | [NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking](https://proceedings.neurips.cc/paper_files/paper/2024/hash/32768f7faf1995026ef9821c696f3404-Abstract-Datasets_and_Benchmarks_Track.html) | §3, §4 |
 | [Octo: An Open-Source Generalist Robot Policy](https://roboticsproceedings.org/rss20/p090.html) | Bibliography only / 仅书目 |

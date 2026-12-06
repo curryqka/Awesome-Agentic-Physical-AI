@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 743 works](PAPERS.md)
+[Full paper index · 746 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
@@ -48,7 +48,7 @@ The survey compares four within-episode designs. A pre-agentic baseline runs a s
 
 ## Representative systems
 
-This section lists **153 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (98 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
+This section lists **156 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (101 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = scene change or execution feedback; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
@@ -157,10 +157,13 @@ This section lists **153 systems** across five paradigms. Each group starts with
 | [HiRT](https://proceedings.mlr.press/v270/zhang25b.html) | Manipulation | The fast controller reuses the most recent vision-language representation while the slow model refreshes it. |
 | [Hi Robot](https://proceedings.mlr.press/v267/shi25d.html) | Manipulation | A high-level VLA translates an open-ended request or verbal correction into instructions for a low-level VLA. |
 | [GR00T N1](https://arxiv.org/abs/2503.14734) | Manipulation | A slower vision-language backbone conditions a fast action module for humanoid control. |
+| [Galaxea G0](https://arxiv.org/abs/2509.00576) | Mobile manipulation | A VLM plans subtask instructions that a VLA executes on a mobile bimanual robot. |
 | [ThinkAct](https://papers.neurips.cc/paper_files/paper/2025/hash/7749f9c0d5ff109231be21e910a3ced2-Abstract-Conference.html) | Manipulation | A reasoning model encodes a visual plan into a latent representation used by a separate action policy. |
 | [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | Navigation | A VLA issues spatial commands, such as a forward distance, for a learned legged-locomotion policy to execute. |
+| [AsyncDriver](https://link.springer.com/chapter/10.1007/978-3-031-72764-1_2) | Driving | An LLM supplies instruction features to a real-time planner at a fixed frame interval, so the planner keeps its rate. |
 | [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | Driving | A driving planner and a vision-language model share visual features and run on different schedules. |
 | [ETA](https://openaccess.thecvf.com/content/ICCV2025/html/Hamdan_ETA_Efficiency_through_Thinking_Ahead_A_Dual_Approach_to_Self-Driving_ICCV_2025_paper.html) | Driving | A fast driving policy uses a forecast of slow-model features while the next expensive inference is pending. |
+| [AdaDrive](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_AdaDrive_Self-Adaptive_Slow-Fast_System_for_Language-Grounded_Autonomous_Driving_ICCV_2025_paper.html) | Driving | A learned activation decides when the LLM is called and how strongly its output steers a lightweight planner. |
 | [DASH](https://arxiv.org/abs/2611.11854) | Manipulation | A humanoid VLA runs its vision-language backbone and action head as separate processes, so control keeps its rate. |
 | [Leap-VLA](https://arxiv.org/abs/2611.01011) | Manipulation | A high-rate action expert is conditioned on the age of a cached low-rate VLM state. |
 | [CauSyncVLA](https://arxiv.org/abs/2611.25667) | Manipulation | A causal latent world model predicts current perception from delayed visual anchors for asynchronous control. |

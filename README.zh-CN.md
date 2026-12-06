@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 743 条](PAPERS.md)
+[完整文献索引 · 746 条](PAPERS.md)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
@@ -46,7 +46,7 @@
 
 ## 代表系统
 
-本节按五种范式列出 **153 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 98 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
+本节按五种范式列出 **156 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 101 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
 
 架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示同一模型在部署时自行决定推理的时机、多少或影响，无需单独调度 S2；慢通路只在训练中使用的模型归入前智能体基线。“启动时”涵盖任务起点和子任务边界，场景变化或执行反馈可以触发“事件”类调用。“冻结”表示没有跨回合保留的更新。
 
@@ -155,10 +155,13 @@
 | [HiRT](https://proceedings.mlr.press/v270/zhang25b.html) | 机器人操作 | 快速控制器复用最近一次视觉语言表示，慢速模型按较低频率更新该表示。 |
 | [Hi Robot](https://proceedings.mlr.press/v267/shi25d.html) | 机器人操作 | 高层 VLA 将开放式请求或口头纠正转换为低层 VLA 可执行的指令。 |
 | [GR00T N1](https://arxiv.org/abs/2503.14734) | 机器人操作 | 以较低频率运行的视觉语言主干为快速动作模块提供条件，驱动人形机器人。 |
+| [Galaxea G0](https://arxiv.org/abs/2509.00576) | 移动操作 | 视觉语言模型规划子任务指令，由 VLA 在移动双臂机器人上执行。 |
 | [ThinkAct](https://papers.neurips.cc/paper_files/paper/2025/hash/7749f9c0d5ff109231be21e910a3ced2-Abstract-Conference.html) | 机器人操作 | 推理模型将视觉计划编码为潜在表示，再交给独立的动作策略执行。 |
 | [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | 移动导航 | VLA 给出前进距离等空间指令，由足式运动策略转换为关节动作。 |
+| [AsyncDriver](https://link.springer.com/chapter/10.1007/978-3-031-72764-1_2) | 自动驾驶 | 大语言模型按固定帧间隔向实时规划器提供指令特征，规划器保持原有频率。 |
 | [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 | 驾驶规划器与视觉语言模型共享视觉特征，并按各自的频率运行。 |
 | [ETA](https://openaccess.thecvf.com/content/ICCV2025/html/Hamdan_ETA_Efficiency_through_Thinking_Ahead_A_Dual_Approach_to_Self-Driving_ICCV_2025_paper.html) | 自动驾驶 | 快速驾驶策略利用对慢模型特征的预测，在等待下一次慢速推理时继续决策。 |
+| [AdaDrive](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_AdaDrive_Self-Adaptive_Slow-Fast_System_for_Language-Grounded_Autonomous_Driving_ICCV_2025_paper.html) | 自动驾驶 | 学习得到的激活机制决定何时调用大语言模型，以及其输出对轻量规划器的影响强度。 |
 | [DASH](https://arxiv.org/abs/2611.11854) | 机器人操作 | 人形 VLA 把视觉语言主干与动作头拆成独立进程，控制频率不受主干大小影响。 |
 | [Leap-VLA](https://arxiv.org/abs/2611.01011) | 机器人操作 | 高频动作专家以低频视觉语言模型缓存状态的时效为条件出动作。 |
 | [CauSyncVLA](https://arxiv.org/abs/2611.25667) | 机器人操作 | 因果潜世界模型从延迟的视觉锚点预测当前感知，支撑异步控制。 |
