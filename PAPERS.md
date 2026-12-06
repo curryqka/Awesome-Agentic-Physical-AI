@@ -609,11 +609,11 @@ The current survey bibliography contains **476 works**. Section numbers show whe
 
 ### From the paper-tracking pool · 来自论文追踪候选池
 
-Grouped by the survey section where each work would fit. Domain: Manip. = manipulation, Nav. = navigation, AD = autonomous driving.
+Grouped by the survey section where each work would fit, judged by the configuration that runs at deployment (models whose slow pathway serves only training are listed under §3.1; works that mainly contribute data, training or evaluation are listed under §4 or §5). Domain: Manip. = manipulation, Nav. = navigation, AD = autonomous driving.
 
-按适合的综述章节分组。领域：Manip. 为操作，Nav. 为导航，AD 为自动驾驶。
+按适合的综述章节分组，以部署时实际运行的配置为准（慢通路只在训练中使用的模型列入 §3.1；主要贡献在数据、训练或评测的工作列入 §4 或 §5）。领域：Manip. 为操作，Nav. 为导航，AD 为自动驾驶。
 
-#### §3.1 Pre-agentic baselines · 前智能体基线 (17)
+#### §3.1 Pre-agentic baselines · 前智能体基线 (23)
 
 | Paper · 论文 | Domain · 领域 |
 |---|---|
@@ -622,16 +622,22 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [Behavioral Steering of Vision-Language-Action Models in the Low-Parameter Regime](https://arxiv.org/abs/2611.00522) | Manip. |
 | [Beyond a Single Human Demonstration: Learning from Scored Trajectory Alternatives for End-to-End Driving](https://arxiv.org/abs/2611.27515) | AD |
 | [Beyond Which: Where, How, and When in Vision-Language-Action Models](https://arxiv.org/abs/2611.30291) | Manip. |
+| [ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models](https://arxiv.org/abs/2611.30308) | Manip. |
 | [Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution](https://arxiv.org/abs/2611.11089) | Manip. |
 | [Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy](https://arxiv.org/abs/2611.04006) | Manip. |
 | [DriveTTO: Understanding Search and Selection in Test-Time Trajectory Optimization for End-to-End Driving](https://arxiv.org/abs/2611.29205) | AD |
+| [Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation](https://arxiv.org/abs/2611.30963) | Manip. |
+| [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) | Manip. |
 | [Hi3R-VLA: Grounding Semantics and Actions in 3D](https://arxiv.org/abs/2611.31535) | Manip. |
+| [Hierarchical Reasoning Action Head for Tiny Vision-Language-Action Models](https://arxiv.org/abs/2611.29813) | Manip. |
 | [KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2611.32081) | Manip. |
-| [MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation](https://arxiv.org/abs/2611.19324) | Manip. |
-| [MoE-DAgger: Transition-Aware Router-Entropy Gating for Selective Human Correction in Phase-Structured Manipulation](https://arxiv.org/abs/2611.10825) | Manip. |
 | [MOVER: Planning Beyond Motion](https://arxiv.org/abs/2611.30022) | AD |
 | [M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models](https://arxiv.org/abs/2611.33710) | Manip. |
+| [NativeDrive: Native Multimodal Foundations for Autonomous Driving](https://arxiv.org/abs/2611.32216) | AD |
 | [Old-School Planners Drive (Sometimes) Better Than Learned Ones](https://arxiv.org/abs/2611.25138) | AD |
+| [RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2611.30145) | Manip. |
+| [Route-Guided CBF-QP Repair for Safe Vision-Language-Action Models](https://arxiv.org/abs/2611.01713) | Manip. |
+| [Spatially Grounded Latent Lookahead for Vision-Language-Action Models](https://arxiv.org/abs/2611.28839) | Manip. |
 | [WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models](https://arxiv.org/abs/2611.31126) | Manip. |
 | [What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation](https://arxiv.org/abs/2611.15491) | Manip. |
 
@@ -653,16 +659,16 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [TrySee: Modular Perception-Enhanced VLM Grounding for Closed-Loop Robot Task Planning in Specialized Domains](https://arxiv.org/abs/2610.35687) | Manip. |
 | [Visibility-Aware Task and Motion Planning with Task-Centric Perception](https://arxiv.org/abs/2611.16213) | Manip. |
 
-#### §3.3 Fast-slow dual-system architectures · 快慢双系统架构 (14)
+#### §3.3 Fast-slow dual-system architectures · 快慢双系统架构 (13)
 
 | Paper · 论文 | Domain · 领域 |
 |---|---|
 | [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115) | Nav. |
-| [ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519) | Manip. |
 | [AceVLN: Asynchronous Cloud Edge Deployment of VLNs via Latent Scheduling and Compensation](https://arxiv.org/abs/2611.27255) | Nav. |
 | [A²-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656) | Manip. |
 | [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) | Manip. |
 | [Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments](https://arxiv.org/abs/2611.15093) | Nav. |
+| [MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation](https://arxiv.org/abs/2611.19324) | Manip. |
 | [MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments](https://arxiv.org/abs/2611.07417) | Nav. |
 | [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) | Manip. |
 | [NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning](https://arxiv.org/abs/2611.16671) | Manip. |
@@ -670,24 +676,12 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [RoboThink: Let the Agent Think, Let the Policy Act](https://arxiv.org/abs/2611.30111) | Manip. |
 | [SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts](https://arxiv.org/abs/2611.01600) | Manip. |
 | [Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation](https://arxiv.org/abs/2611.07532) | Manip. |
-| [Verifying Test-State Identity in Paired Evaluation of Vision-Language-Action Models](https://arxiv.org/abs/2611.00896) | Manip. |
 
-#### §3.4 Unified fast-slow models · 统一快慢模型 (13)
+#### §3.4 Unified fast-slow models · 统一快慢模型 (2)
 
 | Paper · 论文 | Domain · 领域 |
 |---|---|
-| [ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models](https://arxiv.org/abs/2611.30308) | Manip. |
 | [Elastic-WAM: Adaptive Spatiotemporal Imagination for Efficient Robot Control](https://arxiv.org/abs/2611.14257) | Manip. |
-| [Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation](https://arxiv.org/abs/2611.30963) | Manip. |
-| [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) | Manip. |
-| [Hierarchical Reasoning Action Head for Tiny Vision-Language-Action Models](https://arxiv.org/abs/2611.29813) | Manip. |
-| [LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models](https://arxiv.org/abs/2611.05093) | Manip. |
-| [NativeDrive: Native Multimodal Foundations for Autonomous Driving](https://arxiv.org/abs/2611.32216) | AD |
-| [PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data](https://arxiv.org/abs/2611.05320) | Manip. |
-| [RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2611.30145) | Manip. |
-| [Route-Guided CBF-QP Repair for Safe Vision-Language-Action Models](https://arxiv.org/abs/2611.01713) | Manip. |
-| [Spatially Grounded Latent Lookahead for Vision-Language-Action Models](https://arxiv.org/abs/2611.28839) | Manip. |
-| [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](https://arxiv.org/abs/2611.16246) | Nav. |
 | [Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI](https://arxiv.org/abs/2611.19131) | Manip. |
 
 #### §3.5 Self-evolving agents · 自进化智能体 (33)
@@ -728,7 +722,7 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117) | Manip. |
 | [What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach](https://arxiv.org/abs/2611.29453) | Manip. |
 
-#### §4 Datasets and benchmarks · 数据集与基准 (55)
+#### §4 Datasets and benchmarks · 数据集与基准 (56)
 
 | Paper · 论文 | Domain · 领域 |
 |---|---|
@@ -767,6 +761,7 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [Learning to Interact in Multi-Agent Self-Play for Controllable Autonomous Driving Scenario Generation](https://arxiv.org/abs/2611.24876) | AD |
 | [Localizing and Editing the Goal Representation of a Vision-Language-Action Model](https://arxiv.org/abs/2611.08895) | Manip. |
 | [Locating and Repairing Domain Shift in VLM Trajectory Planning](https://arxiv.org/abs/2611.10720) | AD |
+| [LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models](https://arxiv.org/abs/2611.05093) | Manip. |
 | [ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation](https://arxiv.org/abs/2611.27305) | Manip. |
 | [Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27166) | Nav. |
 | [MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies](https://arxiv.org/abs/2610.41377) | Manip. |
@@ -788,7 +783,7 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [USB Gym: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching](https://arxiv.org/abs/2611.08352) | Manip. |
 | [WorldLeague: Benchmarking Physical Agency](https://arxiv.org/abs/2611.30989) | Manip. |
 
-#### §5 Training, optimization and evaluation · 训练、优化与评估 (39)
+#### §5 Training, optimization and evaluation · 训练、优化与评估 (43)
 
 | Paper · 论文 | Domain · 领域 |
 |---|---|
@@ -811,10 +806,12 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](https://arxiv.org/abs/2611.20481) | Manip. |
 | [LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts](https://arxiv.org/abs/2611.30667) | Manip. |
 | [Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation](https://arxiv.org/abs/2611.34915) | Nav. |
+| [MoE-DAgger: Transition-Aware Router-Entropy Gating for Selective Human Correction in Phase-Structured Manipulation](https://arxiv.org/abs/2611.10825) | Manip. |
 | [OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models](https://arxiv.org/abs/2611.30477) | Manip. |
 | [Policy-intrinsic Demonstration Curation](https://arxiv.org/abs/2611.30099) | Manip. |
 | [Practice Is Not Free: Measuring the Embodied Cost of Reset-Free Robot Practice](https://arxiv.org/abs/2611.19979) | Manip. |
 | [PRISM: Primitive Routing via In-context Skill Mixing for Retentive VLA Adaptation](https://arxiv.org/abs/2611.08917) | Manip. |
+| [PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data](https://arxiv.org/abs/2611.05320) | Manip. |
 | [Refinement vs. Replanning: Inference Compute Allocation in Robot Policies](https://arxiv.org/abs/2611.19034) | Manip. |
 | [RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization](https://arxiv.org/abs/2611.32622) | Manip. |
 | [Self-Refining VLA Sampling](https://arxiv.org/abs/2611.29383) | Manip. |
@@ -824,10 +821,12 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](https://arxiv.org/abs/2611.20460) | Manip. |
 | [Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform](https://arxiv.org/abs/2611.33772) | Manip. |
 | [Two-Stage Post-Training for Flow-Based Embodied Foundation Models](https://arxiv.org/abs/2611.31850) | Manip. |
+| [Verifying Test-State Identity in Paired Evaluation of Vision-Language-Action Models](https://arxiv.org/abs/2611.00896) | Manip. |
 | [VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models](https://arxiv.org/abs/2611.08698) | Manip. |
 | [VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess](https://arxiv.org/abs/2611.12676) | Manip. |
 | [VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models](https://arxiv.org/abs/2611.22453) | Manip. |
 | [WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](https://arxiv.org/abs/2611.24011) | Manip. |
+| [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](https://arxiv.org/abs/2611.16246) | Nav. |
 | [What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions](https://arxiv.org/abs/2611.32858) | Manip. |
 | [Who Taught the Robot That? Removing One User's Corrections from a Robot Policy That Learns Online](https://arxiv.org/abs/2611.10280) | Manip. |
 | [Zero-Shot VLA Adaptation with Retrieved Guidance](https://arxiv.org/abs/2611.10894) | Manip. |
@@ -842,10 +841,11 @@ Grouped by the survey section where each work would fit. Domain: Manip. = manipu
 | [JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models](https://arxiv.org/abs/2611.29096) | Manip. |
 | [When to Probe and When to Act: Clarity-Aware Risk-Adaptive Control for Interactive Driving](https://arxiv.org/abs/2611.02240) | AD |
 
-#### §2 Architecture and components · 架构与组件 (3)
+#### §2 Architecture and components · 架构与组件 (4)
 
 | Paper · 论文 | Domain · 领域 |
 |---|---|
+| [ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519) | Manip. |
 | [ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving](https://arxiv.org/abs/2611.16579) | AD |
 | [Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving](https://arxiv.org/abs/2611.24840) | AD |
 | [TRIM: Temporal Run-Time Monitoring of 3D Object Detection via Activation Statistics](https://arxiv.org/abs/2610.38613) | AD |

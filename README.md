@@ -38,17 +38,19 @@ This survey brings together work on robot manipulation, mobile navigation and au
 ## Overview
 
 - **Fast executor (S1):** produces actions or trajectories.
-- **Slow deliberator (S2):** generates task-, subgoal- or maneuver-level guidance when the system invokes it.
+- **Slow deliberator (S2):** generates task-, subgoal- or maneuver-level guidance.
 - **Runtime harness:** supplies supporting functions such as memory, tools, checks and guards during execution.
 - **System improver:** uses experience to produce updates that persist into later episodes.
 
-The survey distinguishes four within-episode designs: pre-agentic baselines, programmatic and tool-using agents, fast-slow dual-system architectures, and unified fast-slow models. **Self-evolution is a cross-episode property**, and can be combined with any of these designs. In the system list, a system appears under self-evolving agents when it retains updates; otherwise it appears under its within-episode design.
+A system counts as agentic if its deployed configuration uses S2 guidance during an episode or if its improver uses execution experience to generate and retain revisions across episodes.
+
+The survey compares four within-episode designs. A pre-agentic baseline runs a single executor, which may have a fixed inline reasoning step or a runtime guard. Programmatic and tool-using agents write code, compose skills or call tools to carry out a task. In a fast-slow dual system, a slow branch guides an action or trajectory executor during control. In a unified fast-slow model, the executor controls the timing, amount or influence of its own deliberation. **Self-evolution is a cross-episode property** that can extend any of these designs. The list groups systems with retained updates under self-evolving agents and all others by their deployed within-episode design.
 
 ## Representative systems
 
 This section lists **153 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (98 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
 
-**Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = no separately scheduled S2 call. **Triggers:** Setup = task start or subtask boundary; Event = execution event; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
+**Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = execution event; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
 ### Pre-agentic baselines
 
@@ -56,9 +58,12 @@ This section lists **153 systems** across five paradigms. Each group starts with
 |---|---|---|---|---|
 | [OpenVLA](https://proceedings.mlr.press/v270/kim25c.html) | Manip. · S+R | VLA | None | Frozen |
 | [π₀](https://www.roboticsproceedings.org/rss21/p010.html) | Manip. · Real | VLA | None | Frozen |
-| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | Manip. · Real | VLA | Fixed | Frozen |
+| [Fast-WAM](https://arxiv.org/abs/2603.16666) | Manip. · S+R | WAM | None | Frozen |
+| [GigaWorld-Policy](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | Manip. · S+R | WAM | None | Frozen |
 | [DiffusionDrive](https://openaccess.thecvf.com/content/CVPR2025/html/Liao_DiffusionDrive_Truncated_Diffusion_Model_for_End-to-End_Autonomous_Driving_CVPR_2025_paper.html) | AD · Sim-OL | E2E | None | Frozen |
 | [EMMA](https://openreview.net/forum?id=kH3t5lmOU8) | AD · Sim-OL | VLA | None | Frozen |
+| [DiMA](https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html) | AD · Sim-OL | E2E | None | Frozen |
+| [DRIFT](https://arxiv.org/abs/2611.24719) | AD · Sim-OL · Sim-CL | E2E | None | Frozen |
 | [Neuro-symbolic guard](https://arxiv.org/abs/2608.11451) | AD · Sim-CL | E2E | None | Frozen |
 
 | Additional system | Domain | How it works |
@@ -88,6 +93,10 @@ This section lists **153 systems** across five paradigms. Each group starts with
 | [ζ₀](https://arxiv.org/abs/2611.29277) | Humanoid control | A humanoid world action model jointly predicts the scene and the body’s response. |
 | [nanoAstra](https://arxiv.org/abs/2611.29338) | Manipulation | A 9B VLM is trained as a manipulation foundation model that acts through parameterized semantic action primitives. |
 | [VLA ≈ kNN](https://arxiv.org/abs/2611.13160) | Manipulation | Retrieving demonstration action chunks without training gives a strong reference point for VLA evaluation. |
+| [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | Manipulation | A diffusion policy learns to anticipate future observations in latent space while predicting actions. |
+| [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | Driving | A driving VLM conditions a diffusion trajectory planner at every step, which is further trained with reinforcement learning. |
+| [RAFT](https://arxiv.org/abs/2611.04368) | Manipulation | Reasoning adapters are trained first and kept frozen while actions are fine-tuned. |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A VLM and a world action model exchange learnable plan latents and are trained jointly; at deployment the VLM runs one forward pass per replanning step. |
 
 ### Programmatic and tool-using agents
 
@@ -172,22 +181,15 @@ This section lists **153 systems** across five paradigms. Each group starts with
 
 | System | Domain & evaluation | S1 / S2 architecture | Trigger / schedule | Update & signal |
 |---|---|---|---|---|
+| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | Manip. · Real | Unified | Fixed | Frozen |
 | [OneTwoVLA](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html) | Manip. · Real | Unified | Val/Unc | Frozen |
-| [Fast-WAM](https://arxiv.org/abs/2603.16666) | Manip. · S+R | WAM | None | Frozen |
-| [GigaWorld-Policy](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | Manip. · S+R | WAM | None | Frozen |
-| [DiMA](https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html) | AD · Sim-OL | Unified | None | Frozen |
-| [DRIFT](https://arxiv.org/abs/2611.24719) | AD · Sim-OL · Sim-CL | Unified | None | Frozen |
 | [AutoVLA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | AD · Sim-OL · Sim-CL | Unified | Val/Unc | Frozen |
 | [CoC-CFG](https://arxiv.org/abs/2610.40002) | AD · Sim-OL · Sim-CL | Unified | Val/Unc | Frozen |
 | [Scene-Adaptive VLA](https://arxiv.org/abs/2610.24590) | AD · Sim-CL | Unified | Val/Unc | Frozen |
 
 | Additional system | Domain | How it works |
 |---|---|---|
-| [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | Manipulation | A diffusion policy learns to anticipate future observations in latent space while predicting actions. |
-| [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | Driving | A driving VLM conditions a diffusion trajectory planner, which is further trained with reinforcement learning. |
 | [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | Driving | The model learns when explicit reasoning improves a trajectory enough to use its slow mode. |
-| [RAFT](https://arxiv.org/abs/2611.04368) | Manipulation | Reasoning adapters are trained first and kept frozen while actions are fine-tuned. |
-| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A VLM and a world action model exchange learnable plan latents and are trained jointly. |
 | [Bind-WAM](https://arxiv.org/abs/2611.15368) | Manipulation | A router lets a world action model imagine future frames only when language-object binding is uncertain. |
 
 ### Self-evolving agents

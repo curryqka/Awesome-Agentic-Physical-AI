@@ -36,17 +36,19 @@
 ## 系统框架
 
 - **快速执行器（S1）** 生成可执行动作或轨迹。
-- **慢速推理系统（S2）** 在被调用时提供任务、子目标或驾驶机动层面的指导。
+- **慢速推理系统（S2）** 提供任务、子目标或驾驶机动层面的指导。
 - **运行时支撑系统（runtime harness）** 在执行期间提供记忆、工具、检查和防护机制。
 - **系统改进器（system improver）** 利用已有回合的经验生成更新，并将更新保留到后续回合。
 
-综述比较四类回合内设计，包括前智能体基线、程序化与工具调用智能体、快慢双系统架构和统一快慢模型。**自进化描述的是跨回合保留更新的能力**，可与上述任一设计结合。为便于逐项对照，能跨回合保留更新的系统列入自进化一组，其余系统按回合内设计归类。
+如果系统在部署后的回合中根据 S2 的指导行动，或由改进器根据执行经验生成修改并保留到后续回合，我们就将其归为智能体系统。
+
+综述比较四种回合内设计。前智能体基线运行单一执行器，其中可以包含固定的内联推理步骤或运行时护栏。程序化与工具调用智能体通过编写程序、组合技能或调用工具来完成任务。在快慢双系统中，慢分支在控制过程中为生成动作或轨迹的执行器提供指导。在统一快慢模型中，执行器自行决定何时推理、投入多少计算，或让推理在多大程度上影响动作。**自进化描述的是跨回合保留更新的能力**，可与上述任一设计结合。系统列表将保留更新的系统归入自进化组，其余系统按部署时的回合内设计归类。
 
 ## 代表系统
 
 本节按五种范式列出 **153 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 98 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
 
-架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示执行器无需单独调度 S2。“启动时”涵盖任务起点和子任务边界，“事件”指由执行过程中的反馈触发。“冻结”表示没有跨回合保留的更新。
+架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示同一模型在部署时自行决定推理的时机、多少或影响，无需单独调度 S2；慢通路只在训练中使用的模型归入前智能体基线。“启动时”涵盖任务起点和子任务边界，“事件”指由执行过程中的反馈触发。“冻结”表示没有跨回合保留的更新。
 
 ### 前智能体基线
 
@@ -54,9 +56,12 @@
 |---|---|---|---|---|
 | [OpenVLA](https://proceedings.mlr.press/v270/kim25c.html) | 操作 · 仿真与实机 | VLA | 无 | 冻结 |
 | [π₀](https://www.roboticsproceedings.org/rss21/p010.html) | 操作 · 实机 | VLA | 无 | 冻结 |
-| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | 操作 · 实机 | VLA | 固定间隔 | 冻结 |
+| [Fast-WAM](https://arxiv.org/abs/2603.16666) | 操作 · 仿真与实机 | WAM | 无 | 冻结 |
+| [GigaWorld-Policy](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | 操作 · 仿真与实机 | WAM | 无 | 冻结 |
 | [DiffusionDrive](https://openaccess.thecvf.com/content/CVPR2025/html/Liao_DiffusionDrive_Truncated_Diffusion_Model_for_End-to-End_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 · 开环评测 | E2E | 无 | 冻结 |
 | [EMMA](https://openreview.net/forum?id=kH3t5lmOU8) | 自动驾驶 · 开环评测 | VLA | 无 | 冻结 |
+| [DiMA](https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 · 开环评测 | E2E | 无 | 冻结 |
+| [DRIFT](https://arxiv.org/abs/2611.24719) | 自动驾驶 · 开环评测 · 闭环仿真 | E2E | 无 | 冻结 |
 | [Neuro-symbolic guard](https://arxiv.org/abs/2608.11451) | 自动驾驶 · 闭环仿真 | E2E | 无 | 冻结 |
 
 | 增补系统 | 应用领域 | 系统如何工作 |
@@ -86,6 +91,10 @@
 | [ζ₀](https://arxiv.org/abs/2611.29277) | 人形机器人 | 人形世界动作模型联合预测场景变化与身体响应。 |
 | [nanoAstra](https://arxiv.org/abs/2611.29338) | 机器人操作 | 把 9B 视觉语言模型训练成操作基础模型，通过参数化语义动作原语输出动作。 |
 | [VLA ≈ kNN](https://arxiv.org/abs/2611.13160) | 机器人操作 | 不训练、只检索示范动作块，为 VLA 评测提供有力的参照基线。 |
+| [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | 机器人操作 | 扩散策略在预测动作时学习未来观测的潜在表示。 |
+| [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | 自动驾驶 | 驾驶 VLM 在每一步为扩散轨迹规划器提供条件，再用强化学习训练规划器。 |
+| [RAFT](https://arxiv.org/abs/2611.04368) | 机器人操作 | 先训练推理适配器，再在冻结适配器的条件下微调动作。 |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | 机器人操作 | 视觉语言模型与世界动作模型通过可学习的计划潜变量交换信息，并联合训练；部署时视觉语言模型每次重规划只做一次前向计算。 |
 
 ### 程序化与工具调用智能体
 
@@ -170,22 +179,15 @@
 
 | 系统 | 领域与评测 | S1 / S2 架构 | 触发与调度 | 更新对象与反馈 |
 |---|---|---|---|---|
+| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | 操作 · 实机 | 统一模型 | 固定间隔 | 冻结 |
 | [OneTwoVLA](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html) | 操作 · 实机 | 统一模型 | 价值或不确定性 | 冻结 |
-| [Fast-WAM](https://arxiv.org/abs/2603.16666) | 操作 · 仿真与实机 | WAM | 无 | 冻结 |
-| [GigaWorld-Policy](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | 操作 · 仿真与实机 | WAM | 无 | 冻结 |
-| [DiMA](https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 · 开环评测 | 统一模型 | 无 | 冻结 |
-| [DRIFT](https://arxiv.org/abs/2611.24719) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 无 | 冻结 |
 | [AutoVLA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
 | [CoC-CFG](https://arxiv.org/abs/2610.40002) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
 | [Scene-Adaptive VLA](https://arxiv.org/abs/2610.24590) | 自动驾驶 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
 
 | 增补系统 | 应用领域 | 系统如何工作 |
 |---|---|---|
-| [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | 机器人操作 | 扩散策略在预测动作时学习未来观测的潜在表示。 |
-| [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | 自动驾驶 | 驾驶 VLM 为扩散轨迹规划器提供条件，再用强化学习训练规划器。 |
 | [AdaThinkDrive](https://arxiv.org/abs/2509.13769) | 自动驾驶 | 模型学习在哪些场景下显式推理能改善轨迹，从而决定何时启用慢思考模式。 |
-| [RAFT](https://arxiv.org/abs/2611.04368) | 机器人操作 | 先训练推理适配器，再在冻结适配器的条件下微调动作。 |
-| [CoT-WAM](https://arxiv.org/abs/2611.23803) | 机器人操作 | 视觉语言模型与世界动作模型通过可学习的计划潜变量交换信息，并联合训练。 |
 | [Bind-WAM](https://arxiv.org/abs/2611.15368) | 机器人操作 | 路由器只在语言与物体的绑定不确定时，才让世界动作模型想象未来画面。 |
 
 ### 自进化智能体
