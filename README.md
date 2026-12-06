@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 746 works](PAPERS.md)
+[Full paper index · 761 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
@@ -44,19 +44,20 @@ This survey brings together work on robot manipulation, mobile navigation and au
 
 A system counts as agentic if its deployed configuration uses S2 guidance during an episode or if its improver uses execution experience to generate and retain revisions across episodes.
 
-The survey compares four within-episode designs. A pre-agentic baseline runs a single executor, which may have a fixed inline reasoning step or a runtime guard. Programmatic and tool-using agents write code, compose skills or call tools to carry out a task. In a fast-slow dual system, a slow branch guides an action or trajectory executor during control. In a unified fast-slow model, the executor controls the timing, amount or influence of its own deliberation. **Self-evolution is a cross-episode property** that can extend any of these designs. The list groups systems with retained updates under self-evolving agents and all others by their deployed within-episode design.
+The survey compares four within-episode designs. A pre-agentic baseline runs a single executor, which may include inline reasoning at every step or at a set interval, or a runtime guard. Programmatic and tool-using agents write code, compose skills or call tools to carry out a task. In a fast-slow dual system, a slow branch guides an action or trajectory executor during control. In a unified fast-slow model, the executor controls the timing, amount or influence of its own deliberation. **Self-evolution is a cross-episode property** that can extend any of these designs. The list groups systems with retained updates under self-evolving agents and all others by their deployed within-episode design.
 
 ## Representative systems
 
-This section lists **156 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (101 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers systems through late November 2026.
+This section lists **162 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (107 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers work through early December 2026.
 
-**Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = scene change or execution feedback; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
+**Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training, or whose inline reasoning follows a fixed interval, are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = scene change or execution feedback; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
 ### Pre-agentic baselines
 
 | System | Domain & evaluation | S1 / S2 architecture | Trigger / schedule | Update & signal |
 |---|---|---|---|---|
 | [OpenVLA](https://proceedings.mlr.press/v270/kim25c.html) | Manip. · S+R | VLA | None | Frozen |
+| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | Manip. · Real | VLA | Fixed | Frozen |
 | [π₀](https://www.roboticsproceedings.org/rss21/p010.html) | Manip. · Real | VLA | None | Frozen |
 | [Fast-WAM](https://arxiv.org/abs/2603.16666) | Manip. · S+R | WAM | None | Frozen |
 | [GigaWorld-Policy](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | Manip. · S+R | WAM | None | Frozen |
@@ -70,11 +71,14 @@ This section lists **156 systems** across five paradigms. Each group starts with
 |---|---|---|
 | [RT-1](https://www.roboticsproceedings.org/rss19/p025.html) | Manipulation | A transformer maps a camera history and a language instruction to discretized robot actions. |
 | [RT-2](https://proceedings.mlr.press/v229/zitkovich23a.html) | Manipulation | Robot actions are encoded as tokens so a vision-language model can learn control alongside web tasks. |
+| [π₀.₅](https://proceedings.mlr.press/v305/black25a.html) | Manipulation | A VLA co-trained on heterogeneous robot and web data infers a high-level subtask and then low-level actions with one model. |
+| [π₀.₆](https://www.roboticsproceedings.org/rss22/p087.html) | Manipulation | The base VLA of π*₀.₆, an evolution of π₀.₅, maps observations and instructions to actions. |
 | [Diffusion Policy](https://journals.sagepub.com/doi/10.1177/02783649241273668) | Manipulation | A conditional diffusion model denoises an action sequence and replans as new observations arrive. |
 | [ACT (ALOHA)](https://www.roboticsproceedings.org/rss19/p016.html) | Manipulation | A policy trained on teleoperated demonstrations predicts action chunks for coordinated two-arm manipulation. |
 | [PerAct](https://proceedings.mlr.press/v205/shridhar23a.html) | Manipulation | A language-conditioned policy selects a 3D action from a voxelized scene. |
 | [VIMA](https://arxiv.org/abs/2210.03094) | Manipulation | Interleaved text and images specify manipulation tasks, and the policy predicts actions from the prompt and interaction history. |
 | [Octo](https://roboticsproceedings.org/rss20/p090.html) | Manipulation | A generalist policy pretrained on trajectories from multiple robots can be adapted to new observations and action spaces. |
+| [GR-1](https://proceedings.iclr.cc/paper_files/paper/2024/hash/2c37c5bcef24b9541550261dcd63261b-Abstract-Conference.html) | Manipulation | After video generative pretraining, one GPT-style model predicts future frames together with robot actions. |
 | [3D Diffusion Policy (DP3)](https://www.roboticsproceedings.org/rss20/p067.html) | Manipulation | A compact point-cloud representation conditions a diffusion policy for manipulation. |
 | [DD-PPO PointGoal agent](https://openreview.net/forum?id=H1gX8C4YPr) | Navigation | Distributed reinforcement learning trains a navigation policy to reach a specified goal in unseen simulated environments. |
 | [HAMT](https://arxiv.org/abs/2110.13309) | Navigation | A navigation transformer uses the instruction and a history of panoramic observations to choose the next move. |
@@ -85,6 +89,9 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [TCP](https://arxiv.org/abs/2206.08129) | Driving | A trajectory prediction branch guides direct control prediction for end-to-end driving. |
 | [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | Driving | Tracking, mapping, motion forecasting and occupancy prediction support a shared planning objective. |
 | [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | Driving | Vectorized road geometry and agent motion constrain the planned ego trajectory. |
+| [GenAD](https://link.springer.com/chapter/10.1007/978-3-031-73650-6_6) | Driving | End-to-end driving is cast as generating future trajectories in a learned latent space. |
+| [DriveTransformer](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a7afc9957f1190223763b6ea93218f98-Abstract-Conference.html) | Driving | One transformer lets agent, map and planning queries attend to each other, to raw sensor features and to their own history. |
+| [OpenDriveVLA](https://ojs.aaai.org/index.php/AAAI/article/view/38386) | Driving | An open-source driving VLA generates trajectories from 2D and 3D instance-aware visual tokens, ego state and driver commands. |
 | [DriveAdapter](https://arxiv.org/abs/2308.00398) | Driving | An adapter aligns learned perception features with the representations expected by a trained driving planner. |
 | [Commit2Drive](https://arxiv.org/abs/2611.34614) | Driving | A driving VLA treats its language decision as a commitment that the planned trajectory must satisfy. |
 | [SilentWAM](https://arxiv.org/abs/2611.29125) | Driving | A driving world action model plans from the hidden states of masked future tokens instead of decoding future frames. |
@@ -96,7 +103,6 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | Manipulation | A diffusion policy learns to anticipate future observations in latent space while predicting actions. |
 | [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | Driving | A driving VLM conditions a diffusion trajectory planner at every step, which is further trained with reinforcement learning. |
 | [RAFT](https://arxiv.org/abs/2611.04368) | Manipulation | Reasoning adapters are trained first and kept frozen while actions are fine-tuned. |
-| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A VLM and a world action model exchange learnable plan latents and are trained jointly; at deployment the VLM runs one forward pass per replanning step. |
 
 ### Programmatic and tool-using agents
 
@@ -159,6 +165,7 @@ This section lists **156 systems** across five paradigms. Each group starts with
 | [GR00T N1](https://arxiv.org/abs/2503.14734) | Manipulation | A slower vision-language backbone conditions a fast action module for humanoid control. |
 | [Galaxea G0](https://arxiv.org/abs/2509.00576) | Mobile manipulation | A VLM plans subtask instructions that a VLA executes on a mobile bimanual robot. |
 | [ThinkAct](https://papers.neurips.cc/paper_files/paper/2025/hash/7749f9c0d5ff109231be21e910a3ced2-Abstract-Conference.html) | Manipulation | A reasoning model encodes a visual plan into a latent representation used by a separate action policy. |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | Manipulation | A jointly trained VLM computes plan latents in one forward pass at every replanning step, and a world action model predicts a goal image from them before generating actions. |
 | [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | Navigation | A VLA issues spatial commands, such as a forward distance, for a learned legged-locomotion policy to execute. |
 | [AsyncDriver](https://link.springer.com/chapter/10.1007/978-3-031-72764-1_2) | Driving | An LLM supplies instruction features to a real-time planner at a fixed frame interval, so the planner keeps its rate. |
 | [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | Driving | A driving planner and a vision-language model share visual features and run on different schedules. |
@@ -184,7 +191,6 @@ This section lists **156 systems** across five paradigms. Each group starts with
 
 | System | Domain & evaluation | S1 / S2 architecture | Trigger / schedule | Update & signal |
 |---|---|---|---|---|
-| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | Manip. · Real | Unified | Fixed | Frozen |
 | [OneTwoVLA](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html) | Manip. · Real | Unified | Val/Unc | Frozen |
 | [AutoVLA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | AD · Sim-OL · Sim-CL | Unified | Val/Unc | Frozen |
 | [CoC-CFG](https://arxiv.org/abs/2610.40002) | AD · Sim-OL · Sim-CL | Unified | Val/Unc | Frozen |
@@ -250,7 +256,7 @@ This section lists **156 systems** across five paradigms. Each group starts with
 
 ## Benchmarks and evaluations
 
-The manuscript separates general-purpose closed-loop benchmarks from targeted and diagnostic evaluations. Settings and focus refer to the specific protocol discussed in the survey; a benchmark can support additional uses.
+Table 3 lists 34 benchmarks and evaluation protocols in three groups: eight general-purpose closed-loop benchmarks, 18 targeted and diagnostic evaluations, and eight humanoid whole-body loco-manipulation benchmarks. Settings and focus refer to the specific protocol discussed in the survey; a benchmark can support additional uses.
 
 ### Tier 1: general-purpose closed-loop benchmarks
 
@@ -327,6 +333,26 @@ These evaluations appear in the manuscript text but not in Table 3. Domain abbre
 | [SayDo](https://arxiv.org/abs/2611.30957) | Manip. · safety | The same hazards from chat to closed-loop control |
 | [ArmedAgent](https://arxiv.org/abs/2611.11438) | Manip. · safety of coding agents | Robustness, misuse and indirect injection |
 | [RoboDx](https://arxiv.org/abs/2611.23816) | Nav. · software repair and diagnosis | Fault-injected repair with hidden verification |
+
+### Humanoid whole-body loco-manipulation
+
+All of these benchmarks are discussed in §4.1 of the manuscript; the first eight form the humanoid group of Table 3.
+
+| Evaluation | Domain & task | Focus |
+|---|---|---|
+| [HumanoidBench](https://roboticsproceedings.org/rss20/p061.html) | Humanoid · 15 whole-body manipulation and 12 locomotion tasks | Flat reinforcement learning versus hierarchical policies that call robust low-level skills |
+| [HUMANO](https://arxiv.org/abs/2611.41337) | Humanoid · 100 tasks in eight suites on a Unitree G1 | Multi-task competence, a conditional suite and seven controlled shifts (HUMANO-Plus) |
+| [SIMPLE](https://arxiv.org/abs/2606.08278) | Humanoid · whole-body loco-manipulation in 50 indoor scenes | Correlation between policy performance in simulation and on hardware |
+| [LocoManiLab](https://arxiv.org/abs/2610.30876) | Humanoid · 234 household tasks | Twelve policies under one whole-body controller; two VLAs across five controllers |
+| [LocoMan](https://arxiv.org/abs/2612.01678) | Humanoid · 121 tasks in six capability categories | 14,510 teleoperated demonstrations under a unified evaluation protocol |
+| [BiGym 2.0](https://arxiv.org/abs/2610.07594) | Humanoid · 20 household tasks | Learned policies and coding agents run through the same frozen whole-body controller |
+| [HumanoidArena](https://arxiv.org/abs/2606.17833) | Humanoid · seven leg-critical tasks | Whether a high-level policy transfers across whole-body trackers |
+| [HumanoidToolBench](https://arxiv.org/abs/2610.02089) | Humanoid · tool selection, stationary use and mobile use | Whether choosing a suitable tool leads to task completion |
+| [FetchMan-Bench](https://arxiv.org/abs/2608.17027) | Humanoid · walk to an object and pick it up | Grasping from a standoff scored separately from the full loco-manipulation task |
+| [HumanoidMimicGen benchmark](https://arxiv.org/abs/2605.27724) | Humanoid · nine tasks | Success that depends on base placement and whole-body coordination |
+| [SkillBench](https://arxiv.org/abs/2506.09366) | Humanoid · eight tasks on three embodiments | Task accuracy together with motion feasibility |
+| [LeVERB-Bench](https://arxiv.org/abs/2506.13751) | Humanoid · over 150 vision-language tasks | A 10 Hz vision-language model sends latent verbs to a 50 Hz whole-body controller |
+| [Humanoid Everyday](https://arxiv.org/abs/2510.08807) | Humanoid · 260 real-robot tasks | 10.3k trajectories and remote evaluation on a physical humanoid |
 
 ## Training and evaluation
 

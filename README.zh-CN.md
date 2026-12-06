@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 746 条](PAPERS.md)
+[完整文献索引 · 761 条](PAPERS.md)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
@@ -42,19 +42,20 @@
 
 如果系统在部署后的回合中根据 S2 的指导行动，或由改进器根据执行经验生成修改并保留到后续回合，我们就将其归为智能体系统。
 
-综述比较四种回合内设计。前智能体基线运行单一执行器，其中可以包含固定的内联推理步骤或运行时护栏。程序化与工具调用智能体通过编写程序、组合技能或调用工具来完成任务。在快慢双系统中，慢分支在控制过程中为生成动作或轨迹的执行器提供指导。在统一快慢模型中，执行器自行决定何时推理、投入多少计算，或让推理在多大程度上影响动作。**自进化描述的是跨回合保留更新的能力**，可与上述任一设计结合。系统列表将保留更新的系统归入自进化组，其余系统按部署时的回合内设计归类。
+综述比较四种回合内设计。前智能体基线运行单一执行器，其中可以包含每步或按固定间隔进行的内联推理，或运行时护栏。程序化与工具调用智能体通过编写程序、组合技能或调用工具来完成任务。在快慢双系统中，慢分支在控制过程中为生成动作或轨迹的执行器提供指导。在统一快慢模型中，执行器自行决定何时推理、投入多少计算，或让推理在多大程度上影响动作。**自进化描述的是跨回合保留更新的能力**，可与上述任一设计结合。系统列表将保留更新的系统归入自进化组，其余系统按部署时的回合内设计归类。
 
 ## 代表系统
 
-本节按五种范式列出 **156 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 101 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，系统文献覆盖至 2026 年 11 月下旬。
+本节按五种范式列出 **162 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 107 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，文献覆盖至 2026 年 12 月上旬。
 
-架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示同一模型在部署时自行决定推理的时机、多少或影响，无需单独调度 S2；慢通路只在训练中使用的模型归入前智能体基线。“启动时”涵盖任务起点和子任务边界，场景变化或执行反馈可以触发“事件”类调用。“冻结”表示没有跨回合保留的更新。
+架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示同一模型在部署时自行决定推理的时机、多少或影响，无需单独调度 S2；慢通路只在训练中使用、或内联推理按固定间隔进行的模型归入前智能体基线。“启动时”涵盖任务起点和子任务边界，场景变化或执行反馈可以触发“事件”类调用。“冻结”表示没有跨回合保留的更新。
 
 ### 前智能体基线
 
 | 系统 | 领域与评测 | S1 / S2 架构 | 触发与调度 | 更新对象与反馈 |
 |---|---|---|---|---|
 | [OpenVLA](https://proceedings.mlr.press/v270/kim25c.html) | 操作 · 仿真与实机 | VLA | 无 | 冻结 |
+| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | 操作 · 实机 | VLA | 固定间隔 | 冻结 |
 | [π₀](https://www.roboticsproceedings.org/rss21/p010.html) | 操作 · 实机 | VLA | 无 | 冻结 |
 | [Fast-WAM](https://arxiv.org/abs/2603.16666) | 操作 · 仿真与实机 | WAM | 无 | 冻结 |
 | [GigaWorld-Policy](https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18) | 操作 · 仿真与实机 | WAM | 无 | 冻结 |
@@ -68,11 +69,14 @@
 |---|---|---|
 | [RT-1](https://www.roboticsproceedings.org/rss19/p025.html) | 机器人操作 | Transformer 根据相机观测历史和语言指令预测离散化的机器人动作。 |
 | [RT-2](https://proceedings.mlr.press/v229/zitkovich23a.html) | 机器人操作 | 把机器人动作编码为词元，使视觉语言模型能同时学习机器人控制与网络图文任务。 |
+| [π₀.₅](https://proceedings.mlr.press/v305/black25a.html) | 机器人操作 | 在异构机器人数据与网络数据上联合训练的 VLA，用同一模型先推断高层子任务，再生成低层动作。 |
+| [π₀.₆](https://www.roboticsproceedings.org/rss22/p087.html) | 机器人操作 | π*₀.₆ 的基础 VLA，由 π₀.₅ 演进而来，把观测和指令直接映射为动作。 |
 | [Diffusion Policy](https://journals.sagepub.com/doi/10.1177/02783649241273668) | 机器人操作 | 条件扩散模型对动作序列去噪，并随新观测到来重新规划。 |
 | [ACT (ALOHA)](https://www.roboticsproceedings.org/rss19/p016.html) | 机器人操作 | 策略从遥操作示范中学习成段预测动作，协调双臂完成精细操作。 |
 | [PerAct](https://proceedings.mlr.press/v205/shridhar23a.html) | 机器人操作 | 策略根据语言指令，从体素化场景中选择三维操作动作。 |
 | [VIMA](https://arxiv.org/abs/2210.03094) | 机器人操作 | 用交错排列的文字和图像指定操作任务，策略结合提示与交互历史预测动作。 |
 | [Octo](https://roboticsproceedings.org/rss20/p090.html) | 机器人操作 | 通用策略在多种机器人的轨迹上预训练，再适配新的观测类型和动作空间。 |
+| [GR-1](https://proceedings.iclr.cc/paper_files/paper/2024/hash/2c37c5bcef24b9541550261dcd63261b-Abstract-Conference.html) | 机器人操作 | 经过视频生成式预训练后，一个 GPT 式模型同时预测未来画面与机器人动作。 |
 | [3D Diffusion Policy (DP3)](https://www.roboticsproceedings.org/rss20/p067.html) | 机器人操作 | 从点云中提取紧凑的三维表示，用它引导扩散策略生成操作动作。 |
 | [DD-PPO PointGoal agent](https://openreview.net/forum?id=H1gX8C4YPr) | 移动导航 | 用分布式强化学习训练导航策略，在未见过的仿真环境中到达指定目标点。 |
 | [HAMT](https://arxiv.org/abs/2110.13309) | 移动导航 | 导航模型结合语言指令与历史全景观测，选择下一步移动方向。 |
@@ -83,6 +87,9 @@
 | [TCP](https://arxiv.org/abs/2206.08129) | 自动驾驶 | 利用轨迹预测分支引导控制量预测，实现端到端驾驶。 |
 | [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | 自动驾驶 | 将跟踪、建图、运动预测和占用预测连接到自车规划目标。 |
 | [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | 自动驾驶 | 用向量表示道路几何和交通参与者运动，约束自车轨迹规划。 |
+| [GenAD](https://link.springer.com/chapter/10.1007/978-3-031-73650-6_6) | 自动驾驶 | 把端到端驾驶写成在学习得到的隐空间中生成未来轨迹。 |
+| [DriveTransformer](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a7afc9957f1190223763b6ea93218f98-Abstract-Conference.html) | 自动驾驶 | 一个 Transformer 让智能体、地图与规划查询彼此交互，并直接读取原始传感器特征和自身历史。 |
+| [OpenDriveVLA](https://ojs.aaai.org/index.php/AAAI/article/view/38386) | 自动驾驶 | 开源驾驶 VLA，依据二维与三维实例级视觉 token、自车状态和驾驶指令生成轨迹。 |
 | [DriveAdapter](https://arxiv.org/abs/2308.00398) | 自动驾驶 | 用适配器将感知特征对齐到已训练驾驶规划器所需的表示。 |
 | [Commit2Drive](https://arxiv.org/abs/2611.34614) | 自动驾驶 | 驾驶 VLA 把语言决策当作规划轨迹必须满足的承诺，使决策与轨迹保持一致。 |
 | [SilentWAM](https://arxiv.org/abs/2611.29125) | 自动驾驶 | 驾驶世界动作模型直接从被掩码未来词元的隐状态做规划，不解码未来画面。 |
@@ -94,7 +101,6 @@
 | [FLARE](https://proceedings.mlr.press/v305/zheng25a.html) | 机器人操作 | 扩散策略在预测动作时学习未来观测的潜在表示。 |
 | [ReCogDrive](https://iclr.cc/virtual/2026/poster/10010169) | 自动驾驶 | 驾驶 VLM 在每一步为扩散轨迹规划器提供条件，再用强化学习训练规划器。 |
 | [RAFT](https://arxiv.org/abs/2611.04368) | 机器人操作 | 先训练推理适配器，再在冻结适配器的条件下微调动作。 |
-| [CoT-WAM](https://arxiv.org/abs/2611.23803) | 机器人操作 | 视觉语言模型与世界动作模型通过可学习的计划潜变量交换信息，并联合训练；部署时视觉语言模型每次重规划只做一次前向计算。 |
 
 ### 程序化与工具调用智能体
 
@@ -157,6 +163,7 @@
 | [GR00T N1](https://arxiv.org/abs/2503.14734) | 机器人操作 | 以较低频率运行的视觉语言主干为快速动作模块提供条件，驱动人形机器人。 |
 | [Galaxea G0](https://arxiv.org/abs/2509.00576) | 移动操作 | 视觉语言模型规划子任务指令，由 VLA 在移动双臂机器人上执行。 |
 | [ThinkAct](https://papers.neurips.cc/paper_files/paper/2025/hash/7749f9c0d5ff109231be21e910a3ced2-Abstract-Conference.html) | 机器人操作 | 推理模型将视觉计划编码为潜在表示，再交给独立的动作策略执行。 |
+| [CoT-WAM](https://arxiv.org/abs/2611.23803) | 机器人操作 | 联合训练的视觉语言模型在每个重规划步做一次前向计算，得到计划潜变量；世界动作模型据此先预测目标图像，再生成动作。 |
 | [NaVILA](https://www.roboticsproceedings.org/rss21/p018.html) | 移动导航 | VLA 给出前进距离等空间指令，由足式运动策略转换为关节动作。 |
 | [AsyncDriver](https://link.springer.com/chapter/10.1007/978-3-031-72764-1_2) | 自动驾驶 | 大语言模型按固定帧间隔向实时规划器提供指令特征，规划器保持原有频率。 |
 | [SOLVE](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_SOLVE_Synergy_of_Language-Vision_and_End-to-End_Networks_for_Autonomous_Driving_CVPR_2025_paper.html) | 自动驾驶 | 驾驶规划器与视觉语言模型共享视觉特征，并按各自的频率运行。 |
@@ -182,7 +189,6 @@
 
 | 系统 | 领域与评测 | S1 / S2 架构 | 触发与调度 | 更新对象与反馈 |
 |---|---|---|---|---|
-| [ECoT](https://proceedings.mlr.press/v270/zawalski25a.html) | 操作 · 实机 | 统一模型 | 固定间隔 | 冻结 |
 | [OneTwoVLA](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html) | 操作 · 实机 | 统一模型 | 价值或不确定性 | 冻结 |
 | [AutoVLA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
 | [CoC-CFG](https://arxiv.org/abs/2610.40002) | 自动驾驶 · 开环评测 · 闭环仿真 | 统一模型 | 价值或不确定性 | 冻结 |
@@ -248,7 +254,7 @@
 
 ## 基准与评测
 
-论文表 3 收录 26 个基准与评测协议。“跨回合协议”列标出持续学习或修订机制，横线表示所列协议未包含这项机制。
+论文表 3 收录 34 个基准与评测协议，其中有 8 个通用闭环基准、18 个专项与诊断性评测，以及 8 个人形机器人全身移动操作基准。“跨回合协议”列标出持续学习或修订机制，横线表示所列协议未包含这项机制。
 
 ### 第一层：通用闭环基准
 
@@ -325,6 +331,26 @@
 | [SayDo](https://arxiv.org/abs/2611.30957) | 操作 · 安全 | 同一隐患从对话到闭环控制 |
 | [ArmedAgent](https://arxiv.org/abs/2611.11438) | 操作 · 编码智能体安全 | 鲁棒性、滥用与间接注入 |
 | [RoboDx](https://arxiv.org/abs/2611.23816) | 导航 · 软件修复与诊断 | 注入故障的修复与隐藏验证 |
+
+### 人形机器人全身移动操作
+
+以下基准均在正文 §4.1 中讨论，其中前八个构成论文表 3 的人形机器人分组。
+
+| 评测 | 领域与任务 | 评测重点 |
+|---|---|---|
+| [HumanoidBench](https://roboticsproceedings.org/rss20/p061.html) | 人形 · 15 个全身操作任务与 12 个移动任务 | 扁平强化学习与调用稳健低层技能的分层策略之间的差距 |
+| [HUMANO](https://arxiv.org/abs/2611.41337) | 人形 · Unitree G1 上八个能力套件共 100 个任务 | 多任务能力、条件决策套件与七类受控分布偏移（HUMANO-Plus） |
+| [SIMPLE](https://arxiv.org/abs/2606.08278) | 人形 · 50 个室内场景中的全身移动操作 | 仿真与实机中策略表现的相关性 |
+| [LocoManiLab](https://arxiv.org/abs/2610.30876) | 人形 · 234 个家庭任务 | 同一全身控制器下比较十二种策略；两种 VLA 跨五种控制器 |
+| [LocoMan](https://arxiv.org/abs/2612.01678) | 人形 · 六类能力共 121 个任务 | 统一评测协议下的 14,510 条遥操作示范 |
+| [BiGym 2.0](https://arxiv.org/abs/2610.07594) | 人形 · 20 个家务任务 | 学习策略与编程智能体经同一冻结的全身控制器执行 |
+| [HumanoidArena](https://arxiv.org/abs/2606.17833) | 人形 · 七个依赖腿部的任务 | 高层策略能否跨全身跟踪器迁移 |
+| [HumanoidToolBench](https://arxiv.org/abs/2610.02089) | 人形 · 工具选择、原地使用与移动使用 | 选对工具是否带来任务完成 |
+| [FetchMan-Bench](https://arxiv.org/abs/2608.17027) | 人形 · 走到物体前并拾起 | 从抓取起始位开始的抓取与完整移动操作分开计分 |
+| [HumanoidMimicGen 基准](https://arxiv.org/abs/2605.27724) | 人形 · 九个任务 | 成功取决于底盘落位与全身协调 |
+| [SkillBench](https://arxiv.org/abs/2506.09366) | 人形 · 三种本体上的八个任务 | 同时评估任务精度与动作可行性 |
+| [LeVERB-Bench](https://arxiv.org/abs/2506.13751) | 人形 · 150 多个视觉语言任务 | 10 Hz 视觉语言模型向 50 Hz 全身控制器发送潜在动词 |
+| [Humanoid Everyday](https://arxiv.org/abs/2510.08807) | 人形 · 260 个实机任务 | 10.3k 条轨迹与实体人形机器人上的远程评测 |
 
 ## 训练与评估
 
