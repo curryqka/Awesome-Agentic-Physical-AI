@@ -39,7 +39,8 @@ This survey brings together work on robot manipulation, mobile navigation and au
 
 - **Fast executor (S1):** produces actions or trajectories.
 - **Slow deliberator (S2):** generates task-, subgoal- or maneuver-level guidance.
-- **Runtime harness:** supplies supporting functions such as memory, tools, checks and guards during execution.
+- **Scheduler:** decides when S2 runs, with fixed, event, or value and uncertainty triggers; in a unified model the model itself takes this role.
+- **Runtime harness:** supplies memory, tools, verifiers and guards during execution.
 - **System improver:** uses experience to produce updates that persist into later episodes.
 
 A system counts as agentic if its deployed configuration uses S2 guidance during an episode or if its improver uses execution experience to generate and retain revisions across episodes.
@@ -48,7 +49,7 @@ The survey compares four within-episode designs. A pre-agentic baseline runs a s
 
 ## Representative systems
 
-This section lists **167 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (112 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers work through early December 2026.
+This section lists **167 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 3 (55 systems in total), followed by additional systems in the companion guide (112 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 3 reports the specific settings reviewed in the manuscript, which covers work through early December 2026.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training, or whose inline reasoning follows a fixed interval, are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = scene change or execution feedback; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
@@ -261,7 +262,7 @@ This section lists **167 systems** across five paradigms. Each group starts with
 
 ## Benchmarks and evaluations
 
-Table 3 lists 34 benchmarks and evaluation protocols in three groups: eight general-purpose closed-loop benchmarks, 18 targeted and diagnostic evaluations, and eight humanoid whole-body loco-manipulation benchmarks. Settings and focus refer to the specific protocol discussed in the survey; a benchmark can support additional uses.
+Table 4 lists 34 benchmarks and evaluation protocols in three groups: eight general-purpose closed-loop benchmarks, 18 targeted and diagnostic evaluations, and eight humanoid whole-body loco-manipulation benchmarks. Settings and focus refer to the specific protocol discussed in the survey; a benchmark can support additional uses.
 
 ### Tier 1: general-purpose closed-loop benchmarks
 
@@ -301,7 +302,7 @@ Table 3 lists 34 benchmarks and evaluation protocols in three groups: eight gene
 
 ### More evaluations discussed in the text
 
-These evaluations appear in the manuscript text but not in Table 3. Domain abbreviations follow the tables above.
+These evaluations appear in the manuscript text but not in Table 4. Domain abbreviations follow the tables above.
 
 | Evaluation | Domain & task | Focus |
 |---|---|---|
@@ -341,7 +342,7 @@ These evaluations appear in the manuscript text but not in Table 3. Domain abbre
 
 ### Humanoid whole-body loco-manipulation
 
-All of these benchmarks are discussed in §4.1 of the manuscript; the first eight form the humanoid group of Table 3.
+All of these benchmarks are discussed in §4.1 of the manuscript; the first eight form the humanoid group of Table 4.
 
 | Evaluation | Domain & task | Focus |
 |---|---|---|
