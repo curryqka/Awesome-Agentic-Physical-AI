@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 761 条](PAPERS.md)
+[完整文献索引 · 773 条](PAPERS.md)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
@@ -46,7 +46,7 @@
 
 ## 代表系统
 
-本节按五种范式列出 **162 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 107 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，文献覆盖至 2026 年 12 月上旬。
+本节按五种范式列出 **167 个系统**。每组先列论文表 2 的对照条目（共 55 项），再列配套仓库增补的系统（共 112 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 2 的评测设置对应稿件讨论的具体实验，文献覆盖至 2026 年 12 月上旬。
 
 架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示同一模型在部署时自行决定推理的时机、多少或影响，无需单独调度 S2；慢通路只在训练中使用、或内联推理按固定间隔进行的模型归入前智能体基线。“启动时”涵盖任务起点和子任务边界，场景变化或执行反馈可以触发“事件”类调用。“冻结”表示没有跨回合保留的更新。
 
@@ -88,12 +88,16 @@
 | [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | 自动驾驶 | 将跟踪、建图、运动预测和占用预测连接到自车规划目标。 |
 | [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | 自动驾驶 | 用向量表示道路几何和交通参与者运动，约束自车轨迹规划。 |
 | [GenAD](https://link.springer.com/chapter/10.1007/978-3-031-73650-6_6) | 自动驾驶 | 把端到端驾驶写成在学习得到的隐空间中生成未来轨迹。 |
+| [Hierarchical end-to-end DRL](https://arxiv.org/abs/2409.17659) | 自动驾驶 | 深度强化学习驾驶策略以环视相机的 BEV 语义分割特征为输入，使特征提取与感知环节直接对应。 |
 | [DriveTransformer](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a7afc9957f1190223763b6ea93218f98-Abstract-Conference.html) | 自动驾驶 | 一个 Transformer 让智能体、地图与规划查询彼此交互，并直接读取原始传感器特征和自身历史。 |
+| [Diffusion Planner](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5c0cd43063f087eb32e572d040a19cd2-Abstract-Conference.html) | 自动驾驶 | 扩散 Transformer 将自车规划与周边车辆的未来运动一并去噪，推理时用分类器引导调整驾驶行为。 |
 | [OpenDriveVLA](https://ojs.aaai.org/index.php/AAAI/article/view/38386) | 自动驾驶 | 开源驾驶 VLA，依据二维与三维实例级视觉 token、自车状态和驾驶指令生成轨迹。 |
 | [DriveAdapter](https://arxiv.org/abs/2308.00398) | 自动驾驶 | 用适配器将感知特征对齐到已训练驾驶规划器所需的表示。 |
 | [Commit2Drive](https://arxiv.org/abs/2611.34614) | 自动驾驶 | 驾驶 VLA 把语言决策当作规划轨迹必须满足的承诺，使决策与轨迹保持一致。 |
 | [SilentWAM](https://arxiv.org/abs/2611.29125) | 自动驾驶 | 驾驶世界动作模型直接从被掩码未来词元的隐状态做规划，不解码未来画面。 |
 | [FastWorld](https://arxiv.org/abs/2611.28779) | 自动驾驶 | 面向决策的高效驾驶世界模型，规划速度达到每秒 132 帧。 |
+| [CausalPlanner](https://doi.org/10.1109/LRA.2026.3671558) | 自动驾驶 | 通过反事实推理与因果干预找出对自车规划影响最大的交通要素，缓解模仿学习规划器的因果混淆。 |
+| [iDriveVLA](https://arxiv.org/abs/2609.30818) | 自动驾驶 | 视觉语言模型按场景设定安全感知评分器的准则权重，再由评分器从多模态规划器的候选轨迹中选出一条。 |
 | [Dynamic Forcing](https://arxiv.org/abs/2611.33799) | 机器人操作 | 世界动作模型只保留少量动态词元，稠密未来画面只在训练时作为引导。 |
 | [ζ₀](https://arxiv.org/abs/2611.29277) | 人形机器人 | 人形世界动作模型联合预测场景变化与身体响应。 |
 | [nanoAstra](https://arxiv.org/abs/2611.29338) | 机器人操作 | 把 9B 视觉语言模型训练成操作基础模型，通过参数化语义动作原语输出动作。 |
@@ -229,6 +233,7 @@
 | [π*₀.₆ (RECAP)](https://www.roboticsproceedings.org/rss22/p087.html) | 机器人操作 | 利用真实机器人的执行轨迹与专家纠正，通过优势条件化训练更新策略。 |
 | [DiLu](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | 自动驾驶 | 驾驶智能体复盘决策，将所得经验存入记忆，并在后续场景中检索。 |
 | [LeapAD](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | 自动驾驶 | 慢速分析过程将经验写入记忆库，为后续驾驶决策提供指导。 |
+| [DTCCL](https://arxiv.org/abs/2512.18988) | 自动驾驶 | 自动驾驶公交线路上的每次接管都会触发云端增强以扰动周边交通参与者，再由对比持续学习在云边闭环中更新规划器。 |
 | [Teaching a Tree to Recover](https://arxiv.org/abs/2610.39775) | 移动导航 | 把大语言模型监督者在线蒸馏成决策树，并用反事实回放淘汰不需要的规则。 |
 | [XMind](https://arxiv.org/abs/2611.32209) | 自动驾驶 | 大语言模型驾驶智能体在经反事实验证的风险记忆与初判冲突时改判。 |
 | [Ask to Evolve](https://arxiv.org/abs/2610.39446) | 移动导航 | 导航运行时支撑系统结合主动求助与持久空间记忆，表现随保留的经验提升。 |

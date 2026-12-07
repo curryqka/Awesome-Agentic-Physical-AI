@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 761 works](PAPERS.md)
+[Full paper index · 773 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
@@ -48,7 +48,7 @@ The survey compares four within-episode designs. A pre-agentic baseline runs a s
 
 ## Representative systems
 
-This section lists **162 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (107 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers work through early December 2026.
+This section lists **167 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 2 (55 systems in total), followed by additional systems in the companion guide (112 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 2 reports the specific settings reviewed in the manuscript, which covers work through early December 2026.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training, or whose inline reasoning follows a fixed interval, are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = scene change or execution feedback; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 
@@ -90,12 +90,16 @@ This section lists **162 systems** across five paradigms. Each group starts with
 | [UniAD](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html) | Driving | Tracking, mapping, motion forecasting and occupancy prediction support a shared planning objective. |
 | [VAD](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html) | Driving | Vectorized road geometry and agent motion constrain the planned ego trajectory. |
 | [GenAD](https://link.springer.com/chapter/10.1007/978-3-031-73650-6_6) | Driving | End-to-end driving is cast as generating future trajectories in a learned latent space. |
+| [Hierarchical end-to-end DRL](https://arxiv.org/abs/2409.17659) | Driving | A deep reinforcement learning driving policy reads features from a BEV semantic segmentation of the surround-view cameras, so its feature extractor maps onto perception. |
 | [DriveTransformer](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a7afc9957f1190223763b6ea93218f98-Abstract-Conference.html) | Driving | One transformer lets agent, map and planning queries attend to each other, to raw sensor features and to their own history. |
+| [Diffusion Planner](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5c0cd43063f087eb32e572d040a19cd2-Abstract-Conference.html) | Driving | A diffusion transformer denoises the ego plan together with the future motion of nearby vehicles, and classifier guidance adjusts driving behavior at inference time. |
 | [OpenDriveVLA](https://ojs.aaai.org/index.php/AAAI/article/view/38386) | Driving | An open-source driving VLA generates trajectories from 2D and 3D instance-aware visual tokens, ego state and driver commands. |
 | [DriveAdapter](https://arxiv.org/abs/2308.00398) | Driving | An adapter aligns learned perception features with the representations expected by a trained driving planner. |
 | [Commit2Drive](https://arxiv.org/abs/2611.34614) | Driving | A driving VLA treats its language decision as a commitment that the planned trajectory must satisfy. |
 | [SilentWAM](https://arxiv.org/abs/2611.29125) | Driving | A driving world action model plans from the hidden states of masked future tokens instead of decoding future frames. |
 | [FastWorld](https://arxiv.org/abs/2611.28779) | Driving | A decision-aware driving world model supports planning at 132 frames per second. |
+| [CausalPlanner](https://doi.org/10.1109/LRA.2026.3671558) | Driving | Counterfactual reasoning and causal intervention pick out the traffic elements that most affect the ego plan, which counters the causal confusion of imitation-learned planners. |
+| [iDriveVLA](https://arxiv.org/abs/2609.30818) | Driving | A VLM sets scene-specific criterion weights for a safety-aware scorer, which selects one trajectory from the candidates of a multi-modal planner. |
 | [Dynamic Forcing](https://arxiv.org/abs/2611.33799) | Manipulation | A world action model keeps a few dynamic tokens and uses dense future frames only as training-time guidance. |
 | [ζ₀](https://arxiv.org/abs/2611.29277) | Humanoid control | A humanoid world action model jointly predicts the scene and the body’s response. |
 | [nanoAstra](https://arxiv.org/abs/2611.29338) | Manipulation | A 9B VLM is trained as a manipulation foundation model that acts through parameterized semantic action primitives. |
@@ -231,6 +235,7 @@ This section lists **162 systems** across five paradigms. Each group starts with
 | [π*₀.₆ (RECAP)](https://www.roboticsproceedings.org/rss22/p087.html) | Manipulation | Real robot rollouts and expert corrections supply experience for advantage-conditioned policy updates. |
 | [DiLu](https://proceedings.iclr.cc/paper_files/paper/2024/hash/93c936b9e492def9c00782cab79dbc6d-Abstract-Conference.html) | Driving | The driving agent reflects on its decisions, stores the resulting experience and retrieves it in later scenarios. |
 | [LeapAD](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | Driving | A slower analytical process contributes experience to a memory bank that guides later driving decisions. |
+| [DTCCL](https://arxiv.org/abs/2512.18988) | Driving | Each disengagement on an autonomous bus route triggers cloud-side augmentation that perturbs the surrounding agents, and contrastive continual learning then updates the planner in a cloud–edge loop. |
 | [Teaching a Tree to Recover](https://arxiv.org/abs/2610.39775) | Navigation | An LLM supervisor is distilled online into a decision tree whose unneeded rules counterfactual replay retires. |
 | [XMind](https://arxiv.org/abs/2611.32209) | Driving | An LLM driving agent revises its decision when counterfactually verified risk memories conflict with it. |
 | [Ask to Evolve](https://arxiv.org/abs/2610.39446) | Navigation | A navigation harness combines help-seeking with persistent spatial memory that improves with retained experience. |
