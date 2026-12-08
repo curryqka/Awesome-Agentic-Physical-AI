@@ -408,7 +408,7 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
   .topbar { flex-wrap: wrap; gap: 12px; padding-block: 12px; }
   .brand, .header-link { font-size: .8rem; }
   .brand { gap: 7px; }
-  .nav { flex: 0 0 100%; order: 1; gap: 24px; padding-block: 2px; }
+  .nav { flex: 0 0 100%; flex-wrap: wrap; order: 1; gap: 8px 24px; padding-block: 2px; }
   .hero-grid { padding-top: 38px; }
   .hero-art { aspect-ratio: 1.13; padding-inline: 6px; padding-top: 6px; border-radius: 13px; }
   .scenes { border-radius: 8px; height: calc(100% - 37px); }
