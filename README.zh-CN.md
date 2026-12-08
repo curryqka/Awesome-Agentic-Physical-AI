@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[项目展示页 · Agentic Physical AI Survey](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [预印本 PDF](docs/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md)
+[项目展示页 · Agentic Physical AI Survey](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
