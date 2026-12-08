@@ -88,7 +88,7 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 }
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.01fr 1fr;
+  grid-template-columns: minmax(0, 1.07fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(32px, 5vw, 76px);
   padding-top: clamp(50px, 7vw, 96px);
@@ -115,11 +115,12 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 .eyebrow b { color: #807d88; }
 h1 {
   margin-top: 20px;
-  max-width: 13ch;
-  font-size: clamp(3rem, 5.15vw, 4.88rem);
-  line-height: .99;
-  letter-spacing: -.076em;
-  font-weight: 720;
+  max-width: 17ch;
+  font-size: clamp(2.75rem, 4.65vw, 4.45rem);
+  line-height: 1.09;
+  letter-spacing: -.026em;
+  word-spacing: .025em;
+  font-weight: 690;
   text-wrap: balance;
 }
 .subtitle {
@@ -127,8 +128,8 @@ h1 {
   color: var(--lime);
   font-size: clamp(1.03rem, 1.8vw, 1.46rem);
   font-weight: 680;
-  letter-spacing: -.028em;
-  line-height: 1.3;
+  letter-spacing: -.008em;
+  line-height: 1.38;
 }
 .lede { max-width: 49ch; margin-top: 16px; color: var(--muted); font-size: clamp(.98rem, 1.5vw, 1.09rem); line-height: 1.65; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -210,26 +211,35 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
 .headline-stats div { display: flex; flex-direction: column; gap: 8px; min-width: 93px; padding: 0 13px; border-left: 1px solid var(--line); }
 .headline-stats dd { order: -1; font: 600 clamp(1.4rem, 3vw, 2rem)/1 var(--mono); color: var(--lime); }
 .headline-stats dt { color: var(--muted); font-size: .69rem; white-space: nowrap; }
-.institutions { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; padding-bottom: 27px; }
+.affiliation-band { margin-bottom: 30px; }
+.institutions {
+  display: grid;
+  grid-template-columns: minmax(318px, 1.4fr) repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 23px 14px 19px;
+  border-radius: 15px;
+  background: #fff;
+  color: #262736;
+}
 .institution {
   min-width: 0;
-  min-height: 62px;
-  display: flex;
+  display: grid;
+  justify-items: center;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 12px;
-  border: 1px solid #393842;
-  border-radius: 10px;
-  background: #1a191ed9;
-  font-size: .82rem;
-  font-weight: 650;
-  text-align: center;
+  grid-template-rows: minmax(66px, auto) auto;
+  gap: 14px;
+  padding: 4px 8px;
+  border-radius: 7px;
   text-decoration: none;
-  line-height: 1.35;
 }
-.institution:hover { border-color: var(--lime); color: var(--lime); }
-.institution img { max-height: 28px; width: auto; max-width: calc(100% - 15px); object-fit: contain; }
+.institution:focus-visible { outline-color: #425e17; }
+.institution span { color: #5c5b68; font: 600 .7rem/1 var(--mono); }
+.institution:hover span { text-decoration: underline; }
+.institution img { width: min(100%, 145px); height: auto; }
+.institution-ucsc img { width: min(100%, 293px); }
+.institution-uw img { width: min(100%, 158px); }
+.institution-nus img { width: min(100%, 150px); }
+.institution-kaist img { width: min(100%, 110px); }
 
 .section { padding-block: clamp(62px, 8vw, 106px); }
 .section-heading {
@@ -240,7 +250,7 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
   row-gap: 16px;
   margin-bottom: 29px;
 }
-.section-heading h2 { font-size: clamp(2.15rem, 5vw, 3.65rem); line-height: 1; letter-spacing: -.069em; font-weight: 710; }
+.section-heading h2 { font-size: clamp(2.15rem, 5vw, 3.65rem); line-height: 1.08; letter-spacing: -.036em; font-weight: 710; }
 .section-heading p, .loop-content p { color: var(--muted); font-size: 1rem; line-height: 1.62; }
 .section-heading p { max-width: 53ch; }
 
@@ -361,6 +371,11 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
 .footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 .footer a { color: var(--text); }
 
+@media (max-width: 1080px) {
+  .institutions { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .institution { grid-column: span 2; }
+  .institution-ucsc, .institution-uw { grid-column: span 3; }
+}
 @media (max-width: 1030px) {
   .hero-grid { gap: 34px; }
   .container { width: calc(100% - 64px); }
@@ -371,12 +386,17 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
   .container { width: calc(100% - 44px); }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; padding-block: 55px 32px; }
   .hero-art { aspect-ratio: 1.25; }
-  h1 { max-width: 16ch; font-size: clamp(2.8rem, 10vw, 4.45rem); }
+  h1 { max-width: 18ch; font-size: clamp(2.65rem, 9.5vw, 4.3rem); }
   .research-meta { grid-template-columns: 1fr; gap: 21px; }
   .headline-stats div { min-width: 110px; }
   .headline-stats div:first-child { padding-left: 0; border-left: 0; }
   .section-heading { grid-template-columns: 1fr; }
   .loop-content { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .institutions { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px 6px; padding: 16px 8px; }
+  .institution { grid-column: auto; grid-template-rows: minmax(58px, auto) auto; }
+  .institution-ucsc { grid-column: 1 / -1; }
 }
 @media (max-width: 535px) {
   .container { width: calc(100% - 34px); }
@@ -391,7 +411,6 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
   .hero-caption { min-height: 37px; }
   .headline-stats div { flex: 1; min-width: 0; }
   .headline-stats dt { white-space: normal; }
-  .institutions { grid-template-columns: repeat(2, 1fr); }
   .section { padding-block: 55px; }
   .switcher-control button { min-height: 40px; padding: 6px 9px; font-size: .77rem; }
   .loop-content { padding: 17px 13px; }
@@ -399,6 +418,11 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
   .flow li span { font-size: .62rem; }
   .atlas figcaption { flex-wrap: wrap; padding: 11px 5px 4px; }
   .resource-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 350px) {
+  .affiliation-band { width: calc(100% - 12px); }
+  .institutions { padding-inline: 4px; column-gap: 0; }
+  .institution { padding-inline: 3px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
