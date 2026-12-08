@@ -18,6 +18,7 @@
 - [代表系统](#代表系统)
 - [基准与评测](#基准与评测)
 - [训练与评估](#训练与评估)
+- [未来方向](#未来方向)
 - [参与贡献](#参与贡献)
 - [引用](#引用)
 
@@ -372,6 +373,10 @@
 - **安全与人工监督:** [PhysVLMM](https://arxiv.org/abs/2610.40539) · [CATWAY](https://arxiv.org/abs/2611.31694) · [WAtcher](https://arxiv.org/abs/2611.34124) · [EVOLVE guardrail tools](https://arxiv.org/abs/2611.02516) · [Recoverability policy editing](https://arxiv.org/abs/2611.34403) · [AlpaSafe](https://arxiv.org/abs/2611.28509)
 
 [完整文献索引](PAPERS.md) 另列作者论文追踪候选池中属于综述范围的 254 篇拓展阅读。
+
+## 未来方向
+
+- **面向自动驾驶的空间世界模型。** [VGGT-VLA-World](https://arxiv.org/abs/2610.11161v2)（也称 VGGTWorld-VLA）将驾驶语义和给定的自车动作作为条件，预测未来三维场景几何。论文在 NAVSIM 上评估几何预测。后续可以在相同推理预算下检验，这类预测能否改善闭环规划中的轨迹选择。
 
 ## 参与贡献
 

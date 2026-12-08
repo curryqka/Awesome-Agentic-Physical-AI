@@ -20,6 +20,7 @@ This survey brings together work on robot manipulation, mobile navigation and au
 - [Representative systems](#representative-systems)
 - [Benchmarks and evaluations](#benchmarks-and-evaluations)
 - [Training and evaluation](#training-and-evaluation)
+- [Future directions](#future-directions)
 - [Contributing](#contributing)
 - [Citation](#citation)
 
@@ -374,6 +375,10 @@ The survey covers imitation learning, reinforcement learning, on-policy distilla
 - **Safety and human oversight:** [PhysVLMM](https://arxiv.org/abs/2610.40539) · [CATWAY](https://arxiv.org/abs/2611.31694) · [WAtcher](https://arxiv.org/abs/2611.34124) · [EVOLVE guardrail tools](https://arxiv.org/abs/2611.02516) · [Recoverability policy editing](https://arxiv.org/abs/2611.34403) · [AlpaSafe](https://arxiv.org/abs/2611.28509)
 
 The [full paper index](PAPERS.md) adds 254 further in-scope works from the authors’ paper-tracking pool.
+
+## Future directions
+
+- **Spatial world models for driving.** [VGGT-VLA-World](https://arxiv.org/abs/2610.11161v2), also called VGGTWorld-VLA, predicts future 3D scene geometry from driving semantics and supplied ego actions. The paper evaluates geometry prediction on NAVSIM. A next step is to test whether these forecasts improve closed-loop trajectory selection under matched inference budgets.
 
 ## Contributing
 
