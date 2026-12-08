@@ -241,6 +241,11 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
 .institution-nus img { width: min(100%, 150px); }
 .institution-kaist img { width: min(100%, 110px); }
 
+.paper-abstract { padding-top: clamp(38px, 5vw, 64px); }
+.paper-abstract h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); letter-spacing: -.025em; }
+.paper-abstract p { max-width: 76ch; margin-top: 14px; color: var(--muted); line-height: 1.65; }
+.paper-abstract a { overflow-wrap: anywhere; }
+
 .section { padding-block: clamp(62px, 8vw, 106px); }
 .section-heading {
   display: grid;

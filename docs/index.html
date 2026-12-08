@@ -33,7 +33,7 @@
   <meta name="citation_pdf_url" content="https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf">
   <title>Agentic4PAI | Awesome-Agentic-Physical-AI</title>
   <link rel="canonical" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/">
-  <link rel="stylesheet" href="styles.css?v=20261208">
+  <link rel="stylesheet" href="styles.css?v=20261208-abstract">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -42,6 +42,7 @@
     <div class="container topbar">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Agentic4PAI</a>
       <nav class="nav" aria-label="Main navigation">
+        <a href="#abstract">Abstract</a>
         <a href="#framework">Framework</a>
         <a href="#figures">Figures</a>
         <a href="#citation">Citation</a>
@@ -118,6 +119,12 @@
           <a class="institution institution-kaist" href="https://www.kaist.ac.kr/en/" aria-label="5. Korea Advanced Institute of Science and Technology"><img src="assets/kaist-logo.png" alt="KAIST" width="396" height="110"><span>5</span></a>
         </nav>
       </div>
+    </section>
+
+    <section class="container paper-abstract" id="abstract" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>We survey agentic systems in the physical world that produce actions for robotic manipulation, mobile navigation and autonomous driving, leaving aside static question answering and purely low-level motion control. From classical planners to vision-language-action (VLA) models, these systems face control deadlines, partial observability and costly physical trials. We organize the literature around two timescales. Within an episode, fast-slow control concerns where slow reasoning (S2) runs relative to fast execution (S1) and what triggers deliberation. Across episodes, self-evolution uses execution experience to produce revisions that persist in the acting system.</p>
+      <p>We focus on developments from 2024 through early December 2026 and compare 55 representative action-producing systems across five paradigms by architecture, scheduling and retained updates. We review physical benchmarks, training and optimization methods, and evaluation protocols. We cast the open challenges in execution, scheduling, verification and safety as gaps between what is easy to measure and what a deployment needs, and propose six testable directions, led by separating decision from execution and rolling adversarial benchmarks. The companion repository is at <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI">https://github.com/curryqka/Awesome-Agentic-Physical-AI</a>.</p>
     </section>
 
     <section class="section container" id="framework" aria-labelledby="framework-title">
@@ -198,7 +205,7 @@
     <section class="section container" id="resources" aria-labelledby="resources-title">
       <div class="section-heading">
         <h2 id="resources-title">Read and explore.</h2>
-        <p>The author preprint is shared ahead of peer review. The companion repository contains the reading list and system index.</p>
+        <p>The author preprint is shared ahead of peer review. The <a href="llms.txt">plain-text resource guide</a> links to the paper, citation, and GitHub files.</p>
       </div>
       <div class="resource-grid">
         <a class="resource-card" href="assets/agentic-systems-survey.pdf" download>

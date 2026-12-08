@@ -1,0 +1,16 @@
+# Agentic4PAI
+
+> Agentic4PAI is the companion project for A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution by Kangan Qian and coauthors. The author preprint covers robot manipulation, mobile navigation, and autonomous driving.
+
+## Paper
+
+- [Project homepage](https://curryqka.github.io/Awesome-Agentic-Physical-AI/): Paper title, authors, figures, and citation information.
+- [Abstract](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#abstract): The preprint abstract in HTML.
+- [Author preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf): Searchable full text with figures and references.
+- [BibTeX](https://curryqka.github.io/Awesome-Agentic-Physical-AI/citation.bib): Citation for the author preprint.
+
+## Companion repository
+
+- [Awesome-Agentic-Physical-AI](https://github.com/curryqka/Awesome-Agentic-Physical-AI): Public GitHub repository and reading list.
+- [README source](https://raw.githubusercontent.com/curryqka/Awesome-Agentic-Physical-AI/main/README.md): Project overview and representative systems in Markdown.
+- [Paper index source](https://raw.githubusercontent.com/curryqka/Awesome-Agentic-Physical-AI/main/PAPERS.md): Full bibliography of the companion reading list in Markdown.
