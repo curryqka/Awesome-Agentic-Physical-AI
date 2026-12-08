@@ -18,7 +18,6 @@
 - [代表系统](#代表系统)
 - [基准与评测](#基准与评测)
 - [训练与评估](#训练与评估)
-- [未来方向](#未来方向)
 - [参与贡献](#参与贡献)
 - [引用](#引用)
 
@@ -321,6 +320,7 @@
 | [GWMDriveVLA](https://arxiv.org/abs/2611.40897) | 自动驾驶 · 驾驶 VLA | 十类 VLA 在图像退化下的统一评测 |
 | [DriveOddsBench](https://arxiv.org/abs/2611.29275) | 自动驾驶 · 世界模型校准 | 世界模型生成的未来是否符合真实概率 |
 | [Plan response of driving world models](https://arxiv.org/abs/2611.15260) | 自动驾驶 · 世界模型 | 对未执行规划的场景响应 |
+| [VGGT-VLA-World](https://arxiv.org/abs/2610.11161v2)（VGGTWorld-VLA） | 自动驾驶 · 世界模型 | 在 NAVSIM 上改变自车动作输入，检验未来三维场景预测是否随之变化 |
 | [CriticalScenes](https://arxiv.org/abs/2611.33255) | 自动驾驶 · 场景生成 | 用于闭环适应的照片级危险交互 |
 | [RoboColosseum](https://arxiv.org/abs/2611.02497) | 操作 · 真实场景实机 | 124 个站点的成对比较 |
 | [ScaleEvals](https://arxiv.org/abs/2611.28411) | 操作 · 实机评测 | 免重置自主游玩并由视觉语言模型评分 |
@@ -373,10 +373,6 @@
 - **安全与人工监督:** [PhysVLMM](https://arxiv.org/abs/2610.40539) · [CATWAY](https://arxiv.org/abs/2611.31694) · [WAtcher](https://arxiv.org/abs/2611.34124) · [EVOLVE guardrail tools](https://arxiv.org/abs/2611.02516) · [Recoverability policy editing](https://arxiv.org/abs/2611.34403) · [AlpaSafe](https://arxiv.org/abs/2611.28509)
 
 [完整文献索引](PAPERS.md) 另列作者论文追踪候选池中属于综述范围的 254 篇拓展阅读。
-
-## 未来方向
-
-- **面向自动驾驶的空间世界模型。** [VGGT-VLA-World](https://arxiv.org/abs/2610.11161v2)（也称 VGGTWorld-VLA）将驾驶语义和给定的自车动作作为条件，预测未来三维场景几何。论文在 NAVSIM 上评估几何预测。后续可以在相同推理预算下检验，这类预测能否改善闭环规划中的轨迹选择。
 
 ## 参与贡献
 
