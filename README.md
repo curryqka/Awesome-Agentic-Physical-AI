@@ -1,8 +1,8 @@
-# Awesome Agentic Physical AI 🤖🚗
+# Awesome-Agentic-Physical-AI 🤖🚗
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Agentic Physical AI Survey project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md)
+[Awesome-Agentic-Physical-AI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
