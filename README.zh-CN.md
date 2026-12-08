@@ -2,15 +2,13 @@
 
 [English](README.md) | **简体中文**
 
-[完整文献索引 · 773 条](PAPERS.md)
+[项目展示页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [综述 PDF](docs/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
 📬 **有问题或建议？** 欢迎邮件联系 Kangan Qian（<kqian10@ucsc.edu>）、Zilin Huang（<zilin.huang@wisc.edu>）或 Qijun Han（<qhan16@ucsc.edu>）。
 
 本仓库是《物理世界中的智能体系统综述：从快慢控制到自进化》的配套阅读清单。综述覆盖机器人操作、移动导航和自动驾驶，讨论系统如何在单个回合中协调快速执行与慢速推理，以及如何利用执行经验保留对后续回合有效的更新。
-
-> **作者审阅稿。** 本页随当前稿件更新。论文公开后将补充论文链接与引用信息。文献链接取自稿件书目，发布前仍需对照原文核实。
 
 ## 目录
 
@@ -381,4 +379,4 @@
 
 ## 引用
 
-论文公开后将补充正式引用信息。
+查看[项目页的引用信息](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#citation)，或下载 [BibTeX 条目](docs/citation.bib)。

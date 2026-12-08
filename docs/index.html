@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101013">
+  <meta name="description" content="A research survey of fast-slow control and self-evolution across robotic manipulation, mobile navigation, and autonomous driving.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Survey of Agentic Systems in the Physical World">
+  <meta property="og:description" content="From fast-slow control to self-evolution. Read the survey and explore 55 representative systems.">
+  <meta property="og:url" content="https://curryqka.github.io/Awesome-Agentic-Physical-AI/">
+  <meta property="og:image" content="https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/overview.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution">
+  <meta name="citation_author" content="Qian, Kangan">
+  <meta name="citation_author" content="Huang, Zilin">
+  <meta name="citation_author" content="Han, Qijun">
+  <meta name="citation_author" content="Jiao, Siwen">
+  <meta name="citation_author" content="Jiang, Sicong">
+  <meta name="citation_author" content="Pu, Shu">
+  <meta name="citation_author" content="Song, Selena">
+  <meta name="citation_author" content="Cho, Youngseo">
+  <meta name="citation_author" content="Liu, Yanqing">
+  <meta name="citation_author" content="Wang, Zijun">
+  <meta name="citation_author" content="Zhang, Letian">
+  <meta name="citation_author" content="Tu, Haoqin">
+  <meta name="citation_author" content="Wu, Juncheng">
+  <meta name="citation_author" content="Huang, Xiaoke">
+  <meta name="citation_author" content="Qi, Tianhao">
+  <meta name="citation_author" content="Zhou, Yuyin">
+  <meta name="citation_author" content="Xie, Cihang">
+  <meta name="citation_publication_date" content="2026/12">
+  <meta name="citation_pdf_url" content="https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf">
+  <title>A Survey of Agentic Systems in the Physical World</title>
+  <link rel="canonical" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container topbar">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Agentic Systems Survey</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#framework">Framework</a>
+        <a href="#figures">Figures</a>
+        <a href="#citation">Citation</a>
+      </nav>
+      <a class="header-link" href="https://github.com/curryqka/Awesome-Agentic-Physical-AI">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="paper-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Research survey <b>·</b> December 2026</p>
+          <h1 id="paper-title">A Survey of Agentic Systems in the Physical World<span class="sr-only">:</span></h1>
+          <p class="subtitle">From Fast-Slow Control to Self-Evolution</p>
+          <p class="lede">A systems view of how robots and autonomous vehicles decide when to think, how to act, and what to keep from experience.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="assets/agentic-systems-survey.pdf">Read the paper <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://github.com/curryqka/Awesome-Agentic-Physical-AI">Explore GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <div class="scenes">
+            <div class="scene scene-robot">
+              <img src="assets/hero-robot.webp" width="1200" height="593" alt="Illustration of a mobile robotic arm placing a cup in a kitchen cabinet." fetchpriority="high">
+              <span class="scene-label"><i></i> Robot manipulation</span>
+            </div>
+            <div class="scene scene-drive">
+              <img src="assets/hero-driving.webp" width="1200" height="593" alt="Illustration of a vehicle approaching a pedestrian at a crosswalk.">
+              <span class="scene-label"><i></i> Autonomous driving</span>
+            </div>
+          </div>
+          <figcaption class="hero-caption">
+            <span>Illustrative scenes from Figure 1</span>
+            <a href="assets/overview.webp">View the full figure <span aria-hidden="true">↗</span></a>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="container research-meta">
+        <div class="byline">
+          <ul class="authors" aria-label="Authors">
+            <li><strong>Kangan Qian</strong><sup>1</sup></li>
+            <li>Zilin Huang<sup>2</sup></li>
+            <li>Qijun Han<sup>1</sup></li>
+            <li>Siwen Jiao<sup>3</sup></li>
+            <li>Sicong Jiang<sup>4</sup></li>
+            <li>Shu Pu<sup>1</sup></li>
+            <li>Selena Song<sup>1</sup></li>
+            <li>Youngseo Cho<sup>1,5</sup></li>
+            <li>Yanqing Liu<sup>1</sup></li>
+            <li>Zijun Wang<sup>1</sup></li>
+            <li>Letian Zhang<sup>1</sup></li>
+            <li>Haoqin Tu<sup>1</sup></li>
+            <li>Juncheng Wu<sup>1</sup></li>
+            <li>Xiaoke Huang<sup>1</sup></li>
+            <li>Tianhao Qi<sup>1</sup></li>
+            <li>Yuyin Zhou<sup>1</sup></li>
+            <li>Cihang Xie<sup>1,†</sup></li>
+          </ul>
+          <p class="affiliations"><sup>†</sup> Corresponding author</p>
+        </div>
+        <dl class="headline-stats">
+          <div><dt>Compared systems</dt><dd>55</dd></div>
+          <div><dt>Paradigms</dt><dd>5</dd></div>
+          <div><dt>Physical domains</dt><dd>3</dd></div>
+        </dl>
+      </div>
+      <nav class="container institutions" aria-label="Author affiliations">
+        <a class="institution" href="https://www.ucsc.edu/"><sup>1</sup> UC Santa Cruz</a>
+        <a class="institution" href="https://www.wisc.edu/"><sup>2</sup> University of Wisconsin–Madison</a>
+        <a class="institution" href="https://www.nus.edu.sg/"><sup>3</sup> National University of Singapore</a>
+        <a class="institution" href="https://www.mcgill.ca/"><sup>4</sup> McGill University</a>
+        <a class="institution" href="https://www.kaist.ac.kr/en/" aria-label="5. Korea Advanced Institute of Science and Technology"><sup>5</sup> <img src="assets/kaist-logo.png" alt="KAIST" width="396" height="110"></a>
+      </nav>
+    </section>
+
+    <section class="section container" id="framework" aria-labelledby="framework-title">
+      <div class="section-heading">
+        <h2 id="framework-title">Two timescales of agency.</h2>
+        <p>Across manipulation, navigation, and driving, we compare where slow reasoning runs, what triggers it, and which updates persist. We also review benchmarks for measuring task success alongside the cost of deliberation.</p>
+      </div>
+      <div class="loop-card" data-switcher>
+        <div class="switcher-control" role="group" aria-label="System timescale">
+          <button type="button" aria-controls="loop-execution" aria-pressed="true"><span class="signal signal-lime"></span> Within an episode</button>
+          <button type="button" aria-controls="loop-improvement" aria-pressed="false"><span class="signal signal-violet"></span> Across episodes</button>
+        </div>
+        <div class="loop-content" id="loop-execution" data-switch-panel>
+          <div>
+            <h3>Fast-slow control</h3>
+            <p>The fast executor produces actions at control time. A scheduler calls the slow reasoning system when a fixed schedule, a new event, or uncertainty warrants more deliberation.</p>
+            <a href="assets/architecture.webp" class="text-link">See the architecture <span aria-hidden="true">↗</span></a>
+          </div>
+          <ol class="flow flow-execution" aria-label="Schematic control sequence when slow reasoning is called">
+            <li><span>Environment</span><strong>Observe</strong></li>
+            <li><span>Scheduler + S2</span><strong>Deliberate</strong></li>
+            <li><span>S1</span><strong>Execute</strong></li>
+          </ol>
+        </div>
+        <div class="loop-content" id="loop-improvement" data-switch-panel>
+          <div>
+            <h3>Self-evolution</h3>
+            <p>The improver reviews execution experience, tests candidate changes, and retains updates that pass its checks for use in later episodes.</p>
+            <a href="assets/training.webp" class="text-link">See training and evaluation <span aria-hidden="true">↗</span></a>
+          </div>
+          <ol class="flow flow-improvement" aria-label="Schematic improvement sequence">
+            <li><span>Prior episodes</span><strong>Collect</strong></li>
+            <li><span>System improver</span><strong>Test</strong></li>
+            <li><span>Later episodes</span><strong>Retain</strong></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section figure-section" id="figures" aria-labelledby="figures-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="figures-title">Inside the survey.</h2>
+          <p>Explore the original figures, from the system architecture to the comparison framework and evaluation protocols.</p>
+        </div>
+        <div class="atlas" data-switcher>
+          <div class="switcher-control figure-control" role="group" aria-label="Survey figures">
+            <button type="button" aria-controls="figure-architecture" aria-pressed="true">Architecture</button>
+            <button type="button" aria-controls="figure-paradigms" aria-pressed="false">Paradigms</button>
+            <button type="button" aria-controls="figure-timeline" aria-pressed="false">Timeline</button>
+            <button type="button" aria-controls="figure-training" aria-pressed="false">Training</button>
+            <button type="button" aria-controls="figure-challenges" aria-pressed="false">Challenges</button>
+          </div>
+          <figure id="figure-architecture" data-switch-panel>
+            <a href="assets/architecture.webp" aria-label="Open the full-size system architecture figure"><img src="assets/architecture.webp" width="1880" height="881" alt="System architecture diagram connecting scene representation, fast execution, slow reasoning, scheduling, runtime checks, and improvement." loading="lazy"></a>
+            <figcaption><span><strong>System architecture</strong> · Within-episode control and cross-episode improvement</span><a href="assets/architecture.webp">Open full size ↗</a></figcaption>
+          </figure>
+          <figure id="figure-paradigms" data-switch-panel>
+            <a href="assets/paradigms.webp" aria-label="Open the full-size comparison of paradigms"><img src="assets/paradigms.webp" width="1880" height="795" alt="Comparison of baseline, tool-using, dual-system, unified, and self-evolving agent designs." loading="lazy"></a>
+            <figcaption><span><strong>System paradigms</strong> · Compare S2 placement, scheduling, and retained updates</span><a href="assets/paradigms.webp">Open full size ↗</a></figcaption>
+          </figure>
+          <figure id="figure-timeline" data-switch-panel>
+            <a href="assets/timeline.webp" aria-label="Open the full-size research timeline"><img src="assets/timeline.webp" width="2080" height="942" alt="Timeline of selected robotics and autonomous driving systems discussed in the survey." loading="lazy"></a>
+            <figcaption><span><strong>Research timeline</strong> · Selected systems across robotics and autonomous driving</span><a href="assets/timeline.webp">Open full size ↗</a></figcaption>
+          </figure>
+          <figure id="figure-training" data-switch-panel>
+            <a href="assets/training.webp" aria-label="Open the full-size training and evaluation figure"><img src="assets/training.webp" width="1880" height="602" alt="Training and evaluation diagram showing optimization, failure diagnosis, and checks for retaining updates." loading="lazy"></a>
+            <figcaption><span><strong>Training and evaluation</strong> · How candidate changes are developed and tested</span><a href="assets/training.webp">Open full size ↗</a></figcaption>
+          </figure>
+          <figure id="figure-challenges" data-switch-panel>
+            <a href="assets/challenges.webp" aria-label="Open the full-size challenges figure"><img src="assets/challenges.webp" width="1880" height="806" alt="Overview of open challenges and research directions for agentic systems in the physical world." loading="lazy"></a>
+            <figcaption><span><strong>Challenges and directions</strong> · From execution reliability to evaluation protocols</span><a href="assets/challenges.webp">Open full size ↗</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="resources" aria-labelledby="resources-title">
+      <div class="section-heading">
+        <h2 id="resources-title">Read and explore.</h2>
+        <p>The full manuscript and its companion reading list are available directly.</p>
+      </div>
+      <div class="resource-grid">
+        <a class="resource-card" href="assets/agentic-systems-survey.pdf" download>
+          <span class="resource-type">Author manuscript · PDF · 54 pages</span><strong>Download the survey</strong>
+          <span class="resource-arrow" aria-hidden="true">↓</span>
+        </a>
+        <a class="resource-card" href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/blob/main/PAPERS.md">
+          <span class="resource-type">GitHub</span><strong>Browse the paper index</strong>
+          <span class="resource-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="citation" id="citation">
+        <div class="citation-header">
+          <h3>Citation</h3>
+          <a href="citation.bib" download>Download BibTeX</a>
+        </div>
+        <pre><code>@misc{qian2026agenticsystems,
+  title = {A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution},
+  author = {Qian, Kangan and Huang, Zilin and Han, Qijun and Jiao, Siwen and
+            Jiang, Sicong and Pu, Shu and Song, Selena and Cho, Youngseo and
+            Liu, Yanqing and Wang, Zijun and Zhang, Letian and Tu, Haoqin and
+            Wu, Juncheng and Huang, Xiaoke and Qi, Tianhao and Zhou, Yuyin and Xie, Cihang},
+  year = {2026},
+  url = {https://curryqka.github.io/Awesome-Agentic-Physical-AI/}
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><span>Agentic Systems in the Physical World</span><a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI">Companion repository <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

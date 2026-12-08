@@ -2,15 +2,13 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Full paper index · 773 works](PAPERS.md)
+[Project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Survey PDF](docs/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
 📬 **Questions or suggestions?** Email Kangan Qian (<kqian10@ucsc.edu>), Zilin Huang (<zilin.huang@wisc.edu>), or Qijun Han (<qhan16@ucsc.edu>).
 
 A curated companion reading list for **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution**.
-
-> **Working draft.** This repository follows the current manuscript and is intended for author review. Paper, project and citation links will be added when available. Individual bibliography links and table entries should be checked against their primary sources before release.
 
 This survey brings together work on robot manipulation, mobile navigation and autonomous driving. It examines how systems coordinate fast execution with deliberation within an episode, and how an improver uses experience to retain changes across episodes.
 
@@ -383,4 +381,4 @@ Suggestions and corrections are welcome. Please include the original paper or pr
 
 ## Citation
 
-Citation details will be added when the survey is publicly available.
+See the [citation on the project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#citation) or download the [BibTeX entry](docs/citation.bib).
