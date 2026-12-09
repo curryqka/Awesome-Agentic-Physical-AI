@@ -6,6 +6,7 @@
 
 - [Project homepage](https://curryqka.github.io/Awesome-Agentic-Physical-AI/): Paper title, authors, figures, and citation information.
 - [Abstract](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#abstract): The preprint abstract in HTML.
+- [Zenodo preprint](https://zenodo.org/records/25022311): Publication record and DOI.
 - [Author preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf): Searchable full text with figures and references.
 - [BibTeX](https://curryqka.github.io/Awesome-Agentic-Physical-AI/citation.bib): Citation for the author preprint.
 

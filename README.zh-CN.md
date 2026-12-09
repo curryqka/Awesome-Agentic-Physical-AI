@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Zenodo 预印本](https://zenodo.org/records/25022311) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
