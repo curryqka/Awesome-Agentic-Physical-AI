@@ -1,8 +1,15 @@
-# Agentic4PAI · Awesome-Agentic-Physical-AI 🤖🚗
+<h1 align="center">Agentic4PAI · Awesome-Agentic-Physical-AI 🤖🚗</h1>
+
+<p align="center">
+  <a href="https://zenodo.org/records/25022311"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25022311-1682D4?logo=zenodo&amp;logoColor=white" alt="Zenodo preprint DOI 10.5281/zenodo.25022311"></a>
+  <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/stargazers"><img src="https://img.shields.io/github/stars/curryqka/Awesome-Agentic-Physical-AI?style=social" alt="GitHub stars"></a>
+  <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/forks"><img src="https://img.shields.io/github/forks/curryqka/Awesome-Agentic-Physical-AI?style=social" alt="GitHub forks"></a>
+  <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues"><img src="https://img.shields.io/github/issues/curryqka/Awesome-Agentic-Physical-AI" alt="Open GitHub issues"></a>
+</p>
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Zenodo preprint](https://zenodo.org/records/25022311) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 

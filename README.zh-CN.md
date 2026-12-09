@@ -1,8 +1,15 @@
-# Agentic4PAI · 物理世界中的智能体系统综述资源 🤖🚗
+<h1 align="center">Agentic4PAI · 物理世界中的智能体系统综述资源 🤖🚗</h1>
+
+<p align="center">
+  <a href="https://zenodo.org/records/25022311"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25022311-1682D4?logo=zenodo&amp;logoColor=white" alt="Zenodo 预印本 DOI 10.5281/zenodo.25022311"></a>
+  <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/stargazers"><img src="https://img.shields.io/github/stars/curryqka/Awesome-Agentic-Physical-AI?style=social" alt="GitHub 星标数"></a>
+  <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/forks"><img src="https://img.shields.io/github/forks/curryqka/Awesome-Agentic-Physical-AI?style=social" alt="GitHub Fork 数"></a>
+  <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues"><img src="https://img.shields.io/github/issues/curryqka/Awesome-Agentic-Physical-AI" alt="GitHub 开放议题"></a>
+</p>
 
 [English](README.md) | **简体中文**
 
-[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Zenodo 预印本](https://zenodo.org/records/25022311) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 
