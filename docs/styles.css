@@ -124,6 +124,7 @@ h1 {
   text-wrap: balance;
 }
 .subtitle {
+  display: block;
   margin-top: 20px;
   color: var(--lime);
   font-size: clamp(1.03rem, 1.8vw, 1.46rem);

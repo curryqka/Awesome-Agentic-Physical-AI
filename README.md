@@ -1,4 +1,4 @@
-<h1 align="center">Agentic4PAI · Awesome-Agentic-Physical-AI 🤖🚗</h1>
+<h1 align="center">Agentic4PAI · Agentic Systems in the Physical World 🤖🚗</h1>
 
 <p align="center">
   <a href="https://zenodo.org/records/25022311"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25022311-1682D4?logo=zenodo&amp;logoColor=white" alt="Zenodo preprint DOI 10.5281/zenodo.25022311"></a>
@@ -11,13 +11,13 @@
 
 [Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
+**[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** is the companion reading list for **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution** by Kangan Qian et al. [Zenodo preprint](https://zenodo.org/records/25022311) · [DOI 10.5281/zenodo.25022311](https://doi.org/10.5281/zenodo.25022311)
+
+This survey brings together work on robot manipulation, mobile navigation and autonomous driving. It examines how systems coordinate fast execution with deliberation within an episode, and how an improver uses experience to retain changes across episodes.
+
 🤝 **Contributions welcome!** Know a paper, dataset, benchmark, or tool we should include? [Open an issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) or [submit a pull request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare). Corrections to existing entries are welcome too.
 
 📬 **Questions or suggestions?** Email Kangan Qian (<kqian10@ucsc.edu>), Zilin Huang (<zilin.huang@wisc.edu>), or Qijun Han (<qhan16@ucsc.edu>).
-
-A curated companion reading list for **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution**.
-
-This survey brings together work on robot manipulation, mobile navigation and autonomous driving. It examines how systems coordinate fast execution with deliberation within an episode, and how an improver uses experience to retain changes across episodes.
 
 ## Contents
 
