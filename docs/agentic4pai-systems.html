@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic4PAI | Compare 55 robot and autonomous driving systems</title>
+  <meta name="description" content="Explore Table 3 of the Agentic Physical AI survey by Kangan Qian et al. Compare 55 systems by reasoning schedule, architecture, evaluation and retained updates.">
+  <link rel="canonical" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html">
+  <link rel="alternate" type="application/json" href="agentic4pai-systems.json" title="Agentic4PAI system data">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="systems.css">
+  <script src="systems.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#comparison">Skip to comparison</a>
+  <header class="header">
+    <div class="container topbar">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Agentic4PAI</a>
+      <a class="header-link" href="./">← Survey home</a>
+    </div>
+  </header>
+  <main class="container">
+    <p class="eyebrow"><span></span> Table 3 <b>·</b> December 2026</p>
+    <h1>Agentic4PAI system comparison</h1>
+    <p class="intro">When does a system call on slower reasoning, and what changes after a trial? Explore 55 systems from the <a href="./">Agentic Physical AI survey</a> by Kangan Qian et al. Each row describes the configuration studied in the paper. Select a system to open its source.</p>
+    <nav class="sources" aria-label="Sources">
+      <a href="assets/agentic-systems-survey.pdf">Preprint PDF ↗</a>
+      <a href="https://doi.org/10.5281/zenodo.25022311">DOI record ↗</a>
+      <a href="agentic4pai-systems.json" download>Download JSON ↓</a>
+    </nav>
+    <form id="filters" role="search" hidden>
+      <label>Search systems<input type="search" placeholder="Name, architecture, trigger…" autocomplete="off"></label>
+      <label>Domain<select><option value="">All domains</option><option>Robot manipulation</option><option>Mobile navigation</option><option>Autonomous driving</option></select></label>
+      <button type="reset">Reset</button>
+      <output aria-live="polite">55 of 55 systems</output>
+    </form>
+    <div id="comparison" role="region" aria-label="System comparison, scroll horizontally for all columns" tabindex="0">
+      <table>
+      <caption class="sr-only">Agentic4PAI comparison of 55 systems across five paradigms</caption>
+      <thead><tr><th scope="col">System</th><th scope="col">Domain</th><th scope="col">Evaluation</th><th scope="col">Architecture</th><th scope="col">Schedule</th><th scope="col">Update &amp; signal</th></tr></thead>
+      <tbody>
+        <tr class="group"><th colspan="6" scope="rowgroup">Pre-agentic baselines <span>(10)</span></th></tr>
+          <tr><th scope="row"><a href="https://proceedings.mlr.press/v270/kim25c.html">OpenVLA</a></th><td>Robot manipulation</td><td>S+R</td><td>VLA</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://proceedings.mlr.press/v270/zawalski25a.html">ECoT</a></th><td>Robot manipulation</td><td>Real</td><td>VLA</td><td>Fixed</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://www.roboticsproceedings.org/rss21/p010.html">π₀</a></th><td>Robot manipulation</td><td>Real</td><td>VLA</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2603.16666">Fast-WAM</a></th><td>Robot manipulation</td><td>S+R</td><td>WAM</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18">GigaWorld-Policy</a></th><td>Robot manipulation</td><td>S+R</td><td>WAM</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liao_DiffusionDrive_Truncated_Diffusion_Model_for_End-to-End_Autonomous_Driving_CVPR_2025_paper.html">DiffusionDrive</a></th><td>Autonomous driving</td><td>Sim-OL</td><td>E2E</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://openreview.net/forum?id=kH3t5lmOU8">EMMA</a></th><td>Autonomous driving</td><td>Sim-OL</td><td>VLA</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html">DiMA</a></th><td>Autonomous driving</td><td>Sim-OL</td><td>E2E</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.24719">DRIFT</a></th><td>Autonomous driving</td><td>Sim-OL · Sim-CL</td><td>E2E</td><td>None</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2608.11451">Neuro-symbolic guard</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>E2E</td><td>None</td><td>Frozen</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th colspan="6" scope="rowgroup">Programmatic and tool-using agents <span>(8)</span></th></tr>
+          <tr><th scope="row"><a href="https://ieeexplore.ieee.org/document/10160591">Code as Policies</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Setup</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.36420">SO-101 agent</a></th><td>Robot manipulation</td><td>S+R</td><td>VLA · Code/Tool</td><td>Setup</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.16632">Reins arm harness</a></th><td>Robot manipulation</td><td>Real</td><td>Rule · Code/Tool</td><td>Setup</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.08039">HITCH</a></th><td>Robot manipulation</td><td>S+R</td><td>E2E · Code/Tool</td><td>Setup</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.21099">ForceHarness</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Setup</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.35817">ZAP</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.30997">Robo-MOPD</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>VLA · Code/Tool</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://doi.org/10.1109/ICRA57385.2026.11697309">MTRDrive</a></th><td>Autonomous driving</td><td>Sim-OL</td><td>VLA · Code/Tool</td><td>Setup</td><td>Frozen</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th colspan="6" scope="rowgroup">Fast-slow dual-system architectures <span>(14)</span></th></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2505.03912">OpenHelix</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>E2E · Ext-VLM</td><td>Fixed</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/8cf3760422b9d4505589a97c8f9569e7-Abstract-Conference.html">Fast-in-Slow</a></th><td>Robot manipulation</td><td>S+R</td><td>VLA · Shared</td><td>Fixed</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.06184">Astra on RoboMME</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>VLA · Ext-VLM</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.05025">TUD</a></th><td>Robot manipulation</td><td>S+R</td><td>VLA · Ext-VLM</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.36285">ASPEN</a></th><td>Mobile navigation</td><td>Sim-CL</td><td>Rule · Ext-VLM</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.40016">LOGIV</a></th><td>Robot manipulation</td><td>S+R</td><td>VLA · Rule</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.23843">RePlan-VLA</a></th><td>Robot manipulation</td><td>S+R</td><td>WAM · Ext-VLM</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.26341">RoC</a></th><td>Robot manipulation</td><td>S+R</td><td>WAM · Ext-VLM</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://proceedings.mlr.press/v270/tian25c.html">DriveVLM-Dual</a></th><td>Autonomous driving</td><td>S+R</td><td>E2E · Ext-VLM</td><td>Fixed</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://link.springer.com/article/10.1007/s11263-026-03002-y">Senna</a></th><td>Autonomous driving</td><td>Sim-OL</td><td>E2E · Ext-VLM</td><td>Unreported</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://doi.org/10.1109/ICRA57385.2026.11696634">FASIONAD</a></th><td>Autonomous driving</td><td>Sim-OL · Sim-CL</td><td>E2E · Ext-VLM</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.09520">SIGMA</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>Rule · Ext-VLM</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.18866">AutoAgent0</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>E2E · Code/Tool</td><td>Event</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.04088">Dual-process planner</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>E2E · Rule</td><td>Val/Unc</td><td>Frozen</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th colspan="6" scope="rowgroup">Unified fast-slow models <span>(4)</span></th></tr>
+          <tr><th scope="row"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html">OneTwoVLA</a></th><td>Robot manipulation</td><td>Real</td><td>Unified</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html">AutoVLA</a></th><td>Autonomous driving</td><td>Sim-OL · Sim-CL</td><td>Unified</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.40002">CoC-CFG</a></th><td>Autonomous driving</td><td>Sim-OL · Sim-CL</td><td>Unified</td><td>Val/Unc</td><td>Frozen</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.24590">Scene-Adaptive VLA</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>Unified</td><td>Val/Unc</td><td>Frozen</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th colspan="6" scope="rowgroup">Self-evolving agents <span>(19)</span></th></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2605.00416">LWD</a></th><td>Robot manipulation</td><td>Real</td><td>VLA</td><td>Cross-Ep</td><td>Weights · Human</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.06442">TwinBridge</a></th><td>Robot manipulation</td><td>S+R</td><td>E2E</td><td>Cross-Ep</td><td>Weights · Sim-Priv · Human</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2609.39820">FailBank</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>VLA</td><td>Cross-Ep</td><td>Weights · Rule Verif.</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.25529">CoachSI</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>WAM</td><td>Cross-Ep</td><td>Weights · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.06768">PyRUA-REAL</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Cross-Ep</td><td>Skill · Rule Verif.</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.16872">ACE-CaP-0</a></th><td>Robot manipulation</td><td>Real</td><td>Rule · Code/Tool</td><td>Cross-Ep</td><td>Skill · Human · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.10510">ReSkill</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Cross-Ep</td><td>Skill · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.41320">LEXP</a></th><td>Robot manipulation</td><td>Real</td><td>Rule · Ext-VLM</td><td>Cross-Ep</td><td>Mem/Rule · Judge</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.13034">RoboACE</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>VLA · Ext-VLM</td><td>Cross-Ep</td><td>Harness · Frozen Snap.</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.31427">FastHarness</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>VLA · Ext-VLM</td><td>Val/Unc · Cross-Ep</td><td>Harness · Judge</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.34750">SOLVE (keyposes)</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Event · Cross-Ep</td><td>Mem/Rule · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.18176v2">ESI</a></th><td>Robot manipulation</td><td>Sim-CL</td><td>VLA · Ext-VLM</td><td>Setup · Cross-Ep</td><td>Weights · Judge</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.34675">RoboEvo²</a></th><td>Robot manipulation</td><td>S+R</td><td>VLA · Code/Tool</td><td>Cross-Ep</td><td>Weights · Skill · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.41216">TinyAstral</a></th><td>Robot manipulation</td><td>S+R</td><td>Rule · Code/Tool</td><td>Cross-Ep</td><td>Harness · Weights · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.30188">JiL</a></th><td>Robot manipulation</td><td>S+R</td><td>WAM · Ext-VLM</td><td>Val/Unc · Cross-Ep</td><td>Weights · Sim-Priv</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.10748">REINS</a></th><td>Autonomous driving</td><td>Sim-CL · Sim-OL</td><td>Rule · Ext-VLM</td><td>Event · Cross-Ep</td><td>Mem/Rule · Rule Verif.</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2610.23886">EvoAD</a></th><td>Autonomous driving</td><td>Sim-OL · Sim-CL</td><td>E2E · WAM</td><td>Cross-Ep</td><td>Mem/Rule · Judge</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.30438">ROSE-Drive</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>E2E · Ext-VLM</td><td>Fixed · Cross-Ep</td><td>Skill · Harness · Rule Verif.</td></tr>
+          <tr><th scope="row"><a href="https://arxiv.org/abs/2611.30389">AgentMoT</a></th><td>Autonomous driving</td><td>Sim-CL</td><td>MoT · Shared</td><td>Event · Val/Unc · Cross-Ep</td><td>Weights · Skill · Rule Verif.</td></tr>
+      </tbody>
+      </table>
+    </div>
+    <p id="empty" hidden>No systems match these filters. Clear the search or try another domain.</p>
+    <div class="notes">
+      <h2>Reading the comparison</h2>
+      <p><strong>Evaluation.</strong> Sim-OL covers open-loop or logged-scene scoring. Sim-CL denotes closed-loop simulation, Real denotes hardware trials, and S+R includes both simulation and hardware.</p>
+      <p><strong>Schedule.</strong> Setup, Event and Fixed refer to task boundaries, execution events and fixed intervals. Val/Unc indicates a value or uncertainty trigger. Cross-Ep marks computation across episodes.</p>
+      <p><strong>Updates.</strong> Frozen means the system retains no update between episodes. The self-evolving group includes changes to weights, skills, memory, rules or the runtime harness. See the <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI#representative-systems">full legend and extended reading list</a>.</p>
+      <p>Source: <a href="./#abstract">A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution</a>, Table 3. These representative cases do not estimate the prevalence of any design in the field.</p>
+    </div>
+  </main>
+</body>
+</html>

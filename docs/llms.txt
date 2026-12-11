@@ -1,6 +1,8 @@
-# Agentic4PAI
+# Agentic4PAI — Agentic Physical AI Survey
 
-> Agentic4PAI is the companion project for A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution by Kangan Qian and coauthors. The author preprint covers robot manipulation, mobile navigation, and autonomous driving.
+> Agentic4PAI is the companion project for A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution by Kangan Qian and coauthors. The author preprint (Zenodo, 9 December 2026, DOI 10.5281/zenodo.25022311) compares fast-slow control within episodes and self-evolution across episodes in robot manipulation, mobile navigation, and autonomous driving.
+
+Table 3 compares 55 systems across five paradigms. The GitHub guide expands this to 167 systems. Its 773-work index includes 506 bibliography entries and 267 additional readings.
 
 ## Paper
 
@@ -10,8 +12,14 @@
 - [Author preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf): Searchable full text with figures and references.
 - [BibTeX](https://curryqka.github.io/Awesome-Agentic-Physical-AI/citation.bib): Citation for the author preprint.
 
+## System comparison
+
+- [Agentic4PAI system comparison](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html): All 55 Table 3 entries, grouped by paradigm, with evaluation settings, reasoning schedules, retained updates and primary sources.
+- [System data (JSON)](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.json): The same comparison for programmatic use.
+
 ## Companion repository
 
 - [Awesome-Agentic-Physical-AI](https://github.com/curryqka/Awesome-Agentic-Physical-AI): Public GitHub repository and reading list.
+- [中文导读](https://github.com/curryqka/Awesome-Agentic-Physical-AI/blob/main/README.zh-CN.md): 机器人操作、移动导航与自动驾驶中的快慢控制和自进化。
 - [README source](https://raw.githubusercontent.com/curryqka/Awesome-Agentic-Physical-AI/main/README.md): Project overview and representative systems in Markdown.
 - [Paper index source](https://raw.githubusercontent.com/curryqka/Awesome-Agentic-Physical-AI/main/PAPERS.md): Full bibliography of the companion reading list in Markdown.

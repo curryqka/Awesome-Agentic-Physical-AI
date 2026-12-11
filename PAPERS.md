@@ -1,4 +1,6 @@
-# Paper index · 完整文献索引
+# Agentic4PAI · Paper index · 完整文献索引
+
+[Agentic Physical AI survey · 综述主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [55 systems · 系统对比](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [Preprint · 预印本](https://doi.org/10.5281/zenodo.25022311)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 

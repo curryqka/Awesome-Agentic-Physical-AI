@@ -1,4 +1,4 @@
-<h1 align="center">Agentic4PAI · 物理世界中的智能体系统综述资源 🤖🚗</h1>
+<h1 align="center">Agentic4PAI · Agentic Physical AI 综述与论文索引 🤖🚗</h1>
 
 <p align="center">
   <a href="https://zenodo.org/records/25022311"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25022311-1682D4?logo=zenodo&amp;logoColor=white" alt="Zenodo 预印本 DOI 10.5281/zenodo.25022311"></a>
@@ -9,13 +9,13 @@
 
 [English](README.md) | **简体中文**
 
-[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [对比 55 个系统](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 **[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** 是 Kangan Qian 等人撰写的《物理世界中的智能体系统综述：从快慢控制到自进化》的配套阅读清单。
 
 **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution** · [Zenodo 预印本](https://zenodo.org/records/25022311) · [DOI 10.5281/zenodo.25022311](https://doi.org/10.5281/zenodo.25022311)
 
-综述覆盖机器人操作、移动导航和自动驾驶，讨论系统如何在单个回合中协调快速执行与慢速推理，以及如何利用执行经验保留对后续回合有效的更新。
+这篇具身智能与自动驾驶综述比较了机器人操作、移动导航和自动驾驶中的 55 个系统。**快慢控制**关注执行过程中何时需要慢速推理，**自进化**关注系统如何把执行经验转化为下次任务仍然有效的改变。
 
 🤝 **欢迎一起完善这份清单！** 如果你想推荐论文、数据集、评测基准或工具，或发现已有条目需要更正，欢迎[提交 Issue](https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues/new) 或[发起 Pull Request](https://github.com/curryqka/Awesome-Agentic-Physical-AI/compare)。
 

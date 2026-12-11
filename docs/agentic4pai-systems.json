@@ -1,0 +1,558 @@
+{
+  "project": "Agentic4PAI",
+  "doi": "10.5281/zenodo.25022311",
+  "table": 3,
+  "url": "https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html",
+  "systems": [
+    {
+      "system": "OpenVLA",
+      "source": "https://proceedings.mlr.press/v270/kim25c.html",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "VLA",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "ECoT",
+      "source": "https://proceedings.mlr.press/v270/zawalski25a.html",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "VLA",
+      "schedule": "Fixed",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "π₀",
+      "source": "https://www.roboticsproceedings.org/rss21/p010.html",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "VLA",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Fast-WAM",
+      "source": "https://arxiv.org/abs/2603.16666",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "WAM",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "GigaWorld-Policy",
+      "source": "https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "WAM",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "DiffusionDrive",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/html/Liao_DiffusionDrive_Truncated_Diffusion_Model_for_End-to-End_Autonomous_Driving_CVPR_2025_paper.html",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL",
+      "architecture": "E2E",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "EMMA",
+      "source": "https://openreview.net/forum?id=kH3t5lmOU8",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL",
+      "architecture": "VLA",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "DiMA",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL",
+      "architecture": "E2E",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "DRIFT",
+      "source": "https://arxiv.org/abs/2611.24719",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL · Sim-CL",
+      "architecture": "E2E",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Neuro-symbolic guard",
+      "source": "https://arxiv.org/abs/2608.11451",
+      "paradigm": "Pre-agentic baselines",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "E2E",
+      "schedule": "None",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Code as Policies",
+      "source": "https://ieeexplore.ieee.org/document/10160591",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Setup",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "SO-101 agent",
+      "source": "https://arxiv.org/abs/2610.36420",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "VLA · Code/Tool",
+      "schedule": "Setup",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Reins arm harness",
+      "source": "https://arxiv.org/abs/2611.16632",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Setup",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "HITCH",
+      "source": "https://arxiv.org/abs/2611.08039",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "E2E · Code/Tool",
+      "schedule": "Setup",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "ForceHarness",
+      "source": "https://arxiv.org/abs/2611.21099",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Setup",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "ZAP",
+      "source": "https://arxiv.org/abs/2610.35817",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Robo-MOPD",
+      "source": "https://arxiv.org/abs/2611.30997",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "VLA · Code/Tool",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "MTRDrive",
+      "source": "https://doi.org/10.1109/ICRA57385.2026.11697309",
+      "paradigm": "Programmatic and tool-using agents",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL",
+      "architecture": "VLA · Code/Tool",
+      "schedule": "Setup",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "OpenHelix",
+      "source": "https://arxiv.org/abs/2505.03912",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "E2E · Ext-VLM",
+      "schedule": "Fixed",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Fast-in-Slow",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8cf3760422b9d4505589a97c8f9569e7-Abstract-Conference.html",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "VLA · Shared",
+      "schedule": "Fixed",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Astra on RoboMME",
+      "source": "https://arxiv.org/abs/2611.06184",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "VLA · Ext-VLM",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "TUD",
+      "source": "https://arxiv.org/abs/2610.05025",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "VLA · Ext-VLM",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "ASPEN",
+      "source": "https://arxiv.org/abs/2610.36285",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Mobile navigation",
+      "evaluation": "Sim-CL",
+      "architecture": "Rule · Ext-VLM",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "LOGIV",
+      "source": "https://arxiv.org/abs/2610.40016",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "VLA · Rule",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "RePlan-VLA",
+      "source": "https://arxiv.org/abs/2611.23843",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "WAM · Ext-VLM",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "RoC",
+      "source": "https://arxiv.org/abs/2611.26341",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "WAM · Ext-VLM",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "DriveVLM-Dual",
+      "source": "https://proceedings.mlr.press/v270/tian25c.html",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Autonomous driving",
+      "evaluation": "S+R",
+      "architecture": "E2E · Ext-VLM",
+      "schedule": "Fixed",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Senna",
+      "source": "https://link.springer.com/article/10.1007/s11263-026-03002-y",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL",
+      "architecture": "E2E · Ext-VLM",
+      "schedule": "Unreported",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "FASIONAD",
+      "source": "https://doi.org/10.1109/ICRA57385.2026.11696634",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL · Sim-CL",
+      "architecture": "E2E · Ext-VLM",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "SIGMA",
+      "source": "https://arxiv.org/abs/2610.09520",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "Rule · Ext-VLM",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "AutoAgent0",
+      "source": "https://arxiv.org/abs/2610.18866",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "E2E · Code/Tool",
+      "schedule": "Event",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Dual-process planner",
+      "source": "https://arxiv.org/abs/2610.04088",
+      "paradigm": "Fast-slow dual-system architectures",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "E2E · Rule",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "OneTwoVLA",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html",
+      "paradigm": "Unified fast-slow models",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "Unified",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "AutoVLA",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html",
+      "paradigm": "Unified fast-slow models",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL · Sim-CL",
+      "architecture": "Unified",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "CoC-CFG",
+      "source": "https://arxiv.org/abs/2610.40002",
+      "paradigm": "Unified fast-slow models",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL · Sim-CL",
+      "architecture": "Unified",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "Scene-Adaptive VLA",
+      "source": "https://arxiv.org/abs/2610.24590",
+      "paradigm": "Unified fast-slow models",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "Unified",
+      "schedule": "Val/Unc",
+      "update_and_signal": "Frozen"
+    },
+    {
+      "system": "LWD",
+      "source": "https://arxiv.org/abs/2605.00416",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "VLA",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Weights · Human"
+    },
+    {
+      "system": "TwinBridge",
+      "source": "https://arxiv.org/abs/2611.06442",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "E2E",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Weights · Sim-Priv · Human"
+    },
+    {
+      "system": "FailBank",
+      "source": "https://arxiv.org/abs/2609.39820",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "VLA",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Weights · Rule Verif."
+    },
+    {
+      "system": "CoachSI",
+      "source": "https://arxiv.org/abs/2611.25529",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "WAM",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Weights · Sim-Priv"
+    },
+    {
+      "system": "PyRUA-REAL",
+      "source": "https://arxiv.org/abs/2611.06768",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Skill · Rule Verif."
+    },
+    {
+      "system": "ACE-CaP-0",
+      "source": "https://arxiv.org/abs/2611.16872",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Skill · Human · Sim-Priv"
+    },
+    {
+      "system": "ReSkill",
+      "source": "https://arxiv.org/abs/2611.10510",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Skill · Sim-Priv"
+    },
+    {
+      "system": "LEXP",
+      "source": "https://arxiv.org/abs/2610.41320",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Real",
+      "architecture": "Rule · Ext-VLM",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Mem/Rule · Judge"
+    },
+    {
+      "system": "RoboACE",
+      "source": "https://arxiv.org/abs/2611.13034",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "VLA · Ext-VLM",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Harness · Frozen Snap."
+    },
+    {
+      "system": "FastHarness",
+      "source": "https://arxiv.org/abs/2610.31427",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "VLA · Ext-VLM",
+      "schedule": "Val/Unc · Cross-Ep",
+      "update_and_signal": "Harness · Judge"
+    },
+    {
+      "system": "SOLVE (keyposes)",
+      "source": "https://arxiv.org/abs/2611.34750",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Event · Cross-Ep",
+      "update_and_signal": "Mem/Rule · Sim-Priv"
+    },
+    {
+      "system": "ESI",
+      "source": "https://arxiv.org/abs/2611.18176v2",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "Sim-CL",
+      "architecture": "VLA · Ext-VLM",
+      "schedule": "Setup · Cross-Ep",
+      "update_and_signal": "Weights · Judge"
+    },
+    {
+      "system": "RoboEvo²",
+      "source": "https://arxiv.org/abs/2611.34675",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "VLA · Code/Tool",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Weights · Skill · Sim-Priv"
+    },
+    {
+      "system": "TinyAstral",
+      "source": "https://arxiv.org/abs/2610.41216",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "Rule · Code/Tool",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Harness · Weights · Sim-Priv"
+    },
+    {
+      "system": "JiL",
+      "source": "https://arxiv.org/abs/2611.30188",
+      "paradigm": "Self-evolving agents",
+      "domain": "Robot manipulation",
+      "evaluation": "S+R",
+      "architecture": "WAM · Ext-VLM",
+      "schedule": "Val/Unc · Cross-Ep",
+      "update_and_signal": "Weights · Sim-Priv"
+    },
+    {
+      "system": "REINS",
+      "source": "https://arxiv.org/abs/2611.10748",
+      "paradigm": "Self-evolving agents",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL · Sim-OL",
+      "architecture": "Rule · Ext-VLM",
+      "schedule": "Event · Cross-Ep",
+      "update_and_signal": "Mem/Rule · Rule Verif."
+    },
+    {
+      "system": "EvoAD",
+      "source": "https://arxiv.org/abs/2610.23886",
+      "paradigm": "Self-evolving agents",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-OL · Sim-CL",
+      "architecture": "E2E · WAM",
+      "schedule": "Cross-Ep",
+      "update_and_signal": "Mem/Rule · Judge"
+    },
+    {
+      "system": "ROSE-Drive",
+      "source": "https://arxiv.org/abs/2611.30438",
+      "paradigm": "Self-evolving agents",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "E2E · Ext-VLM",
+      "schedule": "Fixed · Cross-Ep",
+      "update_and_signal": "Skill · Harness · Rule Verif."
+    },
+    {
+      "system": "AgentMoT",
+      "source": "https://arxiv.org/abs/2611.30389",
+      "paradigm": "Self-evolving agents",
+      "domain": "Autonomous driving",
+      "evaluation": "Sim-CL",
+      "architecture": "MoT · Shared",
+      "schedule": "Event · Val/Unc · Cross-Ep",
+      "update_and_signal": "Weights · Skill · Rule Verif."
+    }
+  ]
+}

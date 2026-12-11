@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic4PAI | Compare 55 robot and autonomous driving systems</title>
+  <meta name="description" content="Explore Table 3 of the Agentic Physical AI survey by Kangan Qian et al. Compare 55 systems by reasoning schedule, architecture, evaluation and retained updates.">
+  <link rel="canonical" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html">
+  <link rel="alternate" type="application/json" href="agentic4pai-systems.json" title="Agentic4PAI system data">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="systems.css">
+  <script src="systems.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#comparison">Skip to comparison</a>
+  <header class="header">
+    <div class="container topbar">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Agentic4PAI</a>
+      <a class="header-link" href="./">← Survey home</a>
+    </div>
+  </header>
+  <main class="container">
+    <p class="eyebrow"><span></span> Table 3 <b>·</b> December 2026</p>
+    <h1>Agentic4PAI system comparison</h1>
+    <p class="intro">When does a system call on slower reasoning, and what changes after a trial? Explore 55 systems from the <a href="./">Agentic Physical AI survey</a> by Kangan Qian et al. Each row describes the configuration studied in the paper. Select a system to open its source.</p>
+    <nav class="sources" aria-label="Sources">
+      <a href="assets/agentic-systems-survey.pdf">Preprint PDF ↗</a>
+      <a href="https://doi.org/10.5281/zenodo.25022311">DOI record ↗</a>
+      <a href="agentic4pai-systems.json" download>Download JSON ↓</a>
+    </nav>
+    <form id="filters" role="search" hidden>
+      <label>Search systems<input type="search" placeholder="Name, architecture, trigger…" autocomplete="off"></label>
+      <label>Domain<select><option value="">All domains</option><option>Robot manipulation</option><option>Mobile navigation</option><option>Autonomous driving</option></select></label>
+      <button type="reset">Reset</button>
+      <output aria-live="polite">55 of 55 systems</output>
+    </form>
+    <div id="comparison" role="region" aria-label="System comparison, scroll horizontally for all columns" tabindex="0">
+      <table>
+      <caption class="sr-only">Agentic4PAI comparison of 55 systems across five paradigms</caption>
+      <thead><tr><th scope="col">System</th><th scope="col">Domain</th><th scope="col">Evaluation</th><th scope="col">Architecture</th><th scope="col">Schedule</th><th scope="col">Update &amp; signal</th></tr></thead>
+<!-- SYSTEMS -->
+      </table>
+    </div>
+    <p id="empty" hidden>No systems match these filters. Clear the search or try another domain.</p>
+    <div class="notes">
+      <h2>Reading the comparison</h2>
+      <p><strong>Evaluation.</strong> Sim-OL covers open-loop or logged-scene scoring. Sim-CL denotes closed-loop simulation, Real denotes hardware trials, and S+R includes both simulation and hardware.</p>
+      <p><strong>Schedule.</strong> Setup, Event and Fixed refer to task boundaries, execution events and fixed intervals. Val/Unc indicates a value or uncertainty trigger. Cross-Ep marks computation across episodes.</p>
+      <p><strong>Updates.</strong> Frozen means the system retains no update between episodes. The self-evolving group includes changes to weights, skills, memory, rules or the runtime harness. See the <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI#representative-systems">full legend and extended reading list</a>.</p>
+      <p>Source: <a href="./#abstract">A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution</a>, Table 3. These representative cases do not estimate the prevalence of any design in the field.</p>
+    </div>
+  </main>
+</body>
+</html>
