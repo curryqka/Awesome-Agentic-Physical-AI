@@ -20,6 +20,7 @@ Table 3 compares 55 systems across five paradigms. The GitHub guide expands this
 ## Companion repository
 
 - [Awesome-Agentic-Physical-AI](https://github.com/curryqka/Awesome-Agentic-Physical-AI): Public GitHub repository and reading list.
-- [中文导读](https://github.com/curryqka/Awesome-Agentic-Physical-AI/blob/main/README.zh-CN.md): 机器人操作、移动导航与自动驾驶中的快慢控制和自进化。
+- [Agentic4PAI 中文导读](https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/): 物理世界中的智能体系统综述，从快慢控制到自进化。含案例、论文原文与 DOI。
+- [GitHub 中文阅读清单](https://github.com/curryqka/Awesome-Agentic-Physical-AI/blob/main/README.zh-CN.md): 代表系统、基准和更多文献。
 - [README source](https://raw.githubusercontent.com/curryqka/Awesome-Agentic-Physical-AI/main/README.md): Project overview and representative systems in Markdown.
 - [Paper index source](https://raw.githubusercontent.com/curryqka/Awesome-Agentic-Physical-AI/main/PAPERS.md): Full bibliography of the companion reading list in Markdown.

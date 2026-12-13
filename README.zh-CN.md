@@ -9,7 +9,7 @@
 
 [English](README.md) | **简体中文**
 
-[Agentic4PAI 项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [对比 55 个系统](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI 中文导读](https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/) · [英文项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [对比 55 个系统](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 773 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 **[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** 是 Kangan Qian 等人撰写的《物理世界中的智能体系统综述：从快慢控制到自进化》的配套阅读清单。
 

@@ -433,3 +433,14 @@ sup { margin-left: .19em; font-size: .67em; color: var(--violet); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+.zh-guide { max-width: 880px; padding-block: clamp(36px, 6vw, 76px); }
+.zh-guide h1 { max-width: none; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.22; }
+.zh-guide .subtitle { margin-top: .5rem; }
+.zh-guide .lede { max-width: none; color: var(--text); }
+.zh-guide p, .zh-guide figcaption { margin-top: .8rem; color: var(--muted); line-height: 1.85; }
+.zh-guide figure, .zh-guide section { margin-top: clamp(28px, 4vw, 48px); }
+.zh-guide figure img { border-radius: 8px; }
+.zh-guide figcaption { font-size: .87rem; }
+.zh-guide h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); }
+.zh-guide section a { color: var(--lime); overflow-wrap: anywhere; }

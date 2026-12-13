@@ -7,7 +7,7 @@
   <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/issues"><img src="https://img.shields.io/github/issues/curryqka/Awesome-Agentic-Physical-AI" alt="Open GitHub issues"></a>
 </p>
 
-**English** | [简体中文](README.zh-CN.md)
+**English** | [简体中文](README.zh-CN.md) · [中文论文导读](https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/)
 
 [Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Compare 55 systems](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 773 works](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 

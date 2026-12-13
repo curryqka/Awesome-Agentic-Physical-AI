@@ -1,3 +1,4 @@
 https://curryqka.github.io/Awesome-Agentic-Physical-AI/
+https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/
 https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html
 https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf

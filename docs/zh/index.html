@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic4PAI｜物理世界中的智能体系统综述：从快慢控制到自进化</title>
+  <meta name="description" content="Agentic4PAI 中文导读。Kangan Qian 等人比较机器人操作、移动导航和自动驾驶中的 55 个系统，梳理单回合内的快慢控制与跨回合的自进化。附论文原文、DOI 和系统对照表。">
+  <link rel="canonical" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/">
+  <link rel="alternate" hreflang="en" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/">
+  <link rel="alternate" hreflang="zh-CN" href="https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="Agentic4PAI">
+  <meta property="og:title" content="Agentic4PAI｜物理世界中的智能体系统综述：从快慢控制到自进化">
+  <meta property="og:description" content="机器人什么时候需要慢下来推理？一次抓取或让行的经验，怎样改变下一次行动？从 55 个系统看物理世界中的智能体。">
+  <meta property="og:url" content="https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/">
+  <meta property="og:image" content="https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/overview.webp">
+  <meta property="og:image:alt" content="机器人放杯与车辆让行中的快慢控制和跨回合更新">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css?v=20261213-zh">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/",
+    "name": "Agentic4PAI｜物理世界中的智能体系统综述：从快慢控制到自进化",
+    "inLanguage": "zh-CN",
+    "about": {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.25022311",
+      "name": "A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution",
+      "url": "https://zenodo.org/records/25022311"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="header">
+    <div class="container topbar">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Agentic4PAI</a>
+      <a class="header-link" href="../" hreflang="en" lang="en">English ↗</a>
+    </div>
+  </header>
+  <main id="main" class="container zh-guide">
+    <article>
+      <header>
+        <h1>物理世界中的智能体系统综述<span class="subtitle">从快慢控制到自进化</span></h1>
+        <p class="lede">机器人放杯子时，要不断调整夹爪，却未必需要每一步都重新规划。杯子滑落后，这次经验又能否改善下一次抓取？Agentic4PAI 用这两个问题串起机器人操作、移动导航和自动驾驶中的 55 个代表系统。</p>
+        <p>Kangan Qian 等 · <time datetime="2026-12-09">2026 年 12 月 9 日</time>发布预印本</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://zenodo.org/records/25022311">阅读 Zenodo 预印本 ↗</a>
+          <a class="button secondary" href="../agentic4pai-systems.html">查看 55 个系统对照表 ↗</a>
+        </div>
+      </header>
+      <figure>
+        <a href="../assets/overview.webp"><img src="../assets/overview.webp" width="2080" height="667" alt="同一套框架用于机器人放杯与车辆在人行横道前让行。每列的大图表示当前回合，紫色插图表示下一回合。"></a>
+        <figcaption>论文图 1。左边的机器人在下一回合改为握住杯身，右边的车辆则更早减速。两个场景都展示了回合内控制与跨回合更新。</figcaption>
+      </figure>
+      <section>
+        <h2>什么样的系统算智能体？</h2>
+        <p>综述给出两条判断标准，满足其中一条即可。第一，系统在执行任务时用慢速推理指导动作。例如行人进入人行横道时，慢速系统选择让行，快速执行器在每个控制周期完成动作。第二，系统根据执行经验生成修改，并把通过验证的修改保留到后续回合。前者关心何时调用推理，后者关心什么经验真正改变了下一次行动。</p>
+      </section>
+      <section>
+        <h2>为什么要分开评估决策与执行？</h2>
+        <p>找到杯子和拿稳杯子是两种能力。综述第 7.2 节引用的 RoboWild 模拟实验统计了 188 次失败，其中 42.6% 属于抓取失败，6.9% 属于目标选择错误。把两类错误合并成一个任务成功率，很难判断该改进目标识别还是抓取控制。论文还讨论了如何衡量推理延迟、核验结果是否可靠，以及成功完成任务时付出了多少安全和人工干预成本。</p>
+        <p><a href="../assets/agentic-systems-survey.pdf#page=33">阅读论文第 7.2 节（PDF 第 33 页）↗</a></p>
+      </section>
+      <section>
+        <h2>原文与引用</h2>
+        <p lang="en"><cite>A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution</cite></p>
+        <p>DOI <a href="https://doi.org/10.5281/zenodo.25022311">10.5281/zenodo.25022311</a> · <a href="../citation.bib">BibTeX 引用</a> · <a href="https://github.com/curryqka/Awesome-Agentic-Physical-AI/blob/main/README.zh-CN.md">GitHub 中文阅读清单</a></p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
