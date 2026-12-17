@@ -1,0 +1,56 @@
+system,source,paradigm,domain,evaluation,architecture,schedule,update_and_signal,cite_key
+OpenVLA,https://proceedings.mlr.press/v270/kim25c.html,Pre-agentic baselines,Robot manipulation,S+R,VLA,None,Frozen,openvla
+ECoT,https://proceedings.mlr.press/v270/zawalski25a.html,Pre-agentic baselines,Robot manipulation,Real,VLA,Fixed,Frozen,ecot
+π₀,https://www.roboticsproceedings.org/rss21/p010.html,Pre-agentic baselines,Robot manipulation,Real,VLA,None,Frozen,pi0
+Fast-WAM,https://arxiv.org/abs/2603.16666,Pre-agentic baselines,Robot manipulation,S+R,WAM,None,Frozen,fastwam
+GigaWorld-Policy,https://link.springer.com/chapter/10.1007/978-3-032-37553-7_18,Pre-agentic baselines,Robot manipulation,S+R,WAM,None,Frozen,gigaworldpolicy
+DiffusionDrive,https://openaccess.thecvf.com/content/CVPR2025/html/Liao_DiffusionDrive_Truncated_Diffusion_Model_for_End-to-End_Autonomous_Driving_CVPR_2025_paper.html,Pre-agentic baselines,Autonomous driving,Sim-OL,E2E,None,Frozen,diffusiondrive
+EMMA,https://openreview.net/forum?id=kH3t5lmOU8,Pre-agentic baselines,Autonomous driving,Sim-OL,VLA,None,Frozen,emma
+DiMA,https://openaccess.thecvf.com/content/CVPR2025/html/Hegde_Distilling_Multi-modal_Large_Language_Models_for_Autonomous_Driving_CVPR_2025_paper.html,Pre-agentic baselines,Autonomous driving,Sim-OL,E2E,None,Frozen,dima
+DRIFT,https://arxiv.org/abs/2611.24719,Pre-agentic baselines,Autonomous driving,Sim-OL · Sim-CL,E2E,None,Frozen,drift
+Neuro-symbolic guard,https://arxiv.org/abs/2608.11451,Pre-agentic baselines,Autonomous driving,Sim-CL,E2E,None,Frozen,neurosymguard
+Code as Policies,https://ieeexplore.ieee.org/document/10160591,Programmatic and tool-using agents,Robot manipulation,S+R,Rule · Code/Tool,Setup,Frozen,codeaspolicies
+SO-101 agent,https://arxiv.org/abs/2610.36420,Programmatic and tool-using agents,Robot manipulation,S+R,VLA · Code/Tool,Setup,Frozen,so101
+Reins arm harness,https://arxiv.org/abs/2611.16632,Programmatic and tool-using agents,Robot manipulation,Real,Rule · Code/Tool,Setup,Frozen,reinssys
+HITCH,https://arxiv.org/abs/2611.08039,Programmatic and tool-using agents,Robot manipulation,S+R,E2E · Code/Tool,Setup,Frozen,hitch
+ForceHarness,https://arxiv.org/abs/2611.21099,Programmatic and tool-using agents,Robot manipulation,S+R,Rule · Code/Tool,Setup,Frozen,forceharness
+ZAP,https://arxiv.org/abs/2610.35817,Programmatic and tool-using agents,Robot manipulation,S+R,Rule · Code/Tool,Event,Frozen,zap
+Robo-MOPD,https://arxiv.org/abs/2611.30997,Programmatic and tool-using agents,Robot manipulation,Sim-CL,VLA · Code/Tool,Event,Frozen,robomopd
+MTRDrive,https://doi.org/10.1109/ICRA57385.2026.11697309,Programmatic and tool-using agents,Autonomous driving,Sim-OL,VLA · Code/Tool,Setup,Frozen,mtrdrive
+OpenHelix,https://arxiv.org/abs/2505.03912,Fast-slow dual-system architectures,Robot manipulation,Sim-CL,E2E · Ext-VLM,Fixed,Frozen,openhelix
+Fast-in-Slow,https://proceedings.neurips.cc/paper_files/paper/2025/hash/8cf3760422b9d4505589a97c8f9569e7-Abstract-Conference.html,Fast-slow dual-system architectures,Robot manipulation,S+R,VLA · Shared,Fixed,Frozen,fis
+Astra on RoboMME,https://arxiv.org/abs/2611.06184,Fast-slow dual-system architectures,Robot manipulation,Sim-CL,VLA · Ext-VLM,Event,Frozen,astra
+TUD,https://arxiv.org/abs/2610.05025,Fast-slow dual-system architectures,Robot manipulation,S+R,VLA · Ext-VLM,Val/Unc,Frozen,tud
+ASPEN,https://arxiv.org/abs/2610.36285,Fast-slow dual-system architectures,Mobile navigation,Sim-CL,Rule · Ext-VLM,Val/Unc,Frozen,aspen
+LOGIV,https://arxiv.org/abs/2610.40016,Fast-slow dual-system architectures,Robot manipulation,S+R,VLA · Rule,Event,Frozen,logiv
+RePlan-VLA,https://arxiv.org/abs/2611.23843,Fast-slow dual-system architectures,Robot manipulation,S+R,WAM · Ext-VLM,Event,Frozen,replanvla
+RoC,https://arxiv.org/abs/2611.26341,Fast-slow dual-system architectures,Robot manipulation,S+R,WAM · Ext-VLM,Event,Frozen,roc
+DriveVLM-Dual,https://proceedings.mlr.press/v270/tian25c.html,Fast-slow dual-system architectures,Autonomous driving,S+R,E2E · Ext-VLM,Fixed,Frozen,drivevlm
+Senna,https://link.springer.com/article/10.1007/s11263-026-03002-y,Fast-slow dual-system architectures,Autonomous driving,Sim-OL,E2E · Ext-VLM,Unreported,Frozen,senna
+FASIONAD,https://doi.org/10.1109/ICRA57385.2026.11696634,Fast-slow dual-system architectures,Autonomous driving,Sim-OL · Sim-CL,E2E · Ext-VLM,Val/Unc,Frozen,fasionadpp
+SIGMA,https://arxiv.org/abs/2610.09520,Fast-slow dual-system architectures,Autonomous driving,Sim-CL,Rule · Ext-VLM,Val/Unc,Frozen,sigma
+AutoAgent0,https://arxiv.org/abs/2610.18866,Fast-slow dual-system architectures,Autonomous driving,Sim-CL,E2E · Code/Tool,Event,Frozen,autoagent0
+Dual-process planner,https://arxiv.org/abs/2610.04088,Fast-slow dual-system architectures,Autonomous driving,Sim-CL,E2E · Rule,Val/Unc,Frozen,dualprocsafe
+OneTwoVLA,https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html,Unified fast-slow models,Robot manipulation,Real,Unified,Val/Unc,Frozen,onetwovla
+AutoVLA,https://proceedings.neurips.cc/paper_files/paper/2025/hash/2843fccca5bedd369a4764848b9bd546-Abstract-Conference.html,Unified fast-slow models,Autonomous driving,Sim-OL · Sim-CL,Unified,Val/Unc,Frozen,autovla
+CoC-CFG,https://arxiv.org/abs/2610.40002,Unified fast-slow models,Autonomous driving,Sim-OL · Sim-CL,Unified,Val/Unc,Frozen,cocfg
+Scene-Adaptive VLA,https://arxiv.org/abs/2610.24590,Unified fast-slow models,Autonomous driving,Sim-CL,Unified,Val/Unc,Frozen,sceneadaptive
+LWD,https://arxiv.org/abs/2605.00416,Self-evolving agents,Robot manipulation,Real,VLA,Cross-Ep,Weights · Human,lwd
+TwinBridge,https://arxiv.org/abs/2611.06442,Self-evolving agents,Robot manipulation,S+R,E2E,Cross-Ep,Weights · Sim-Priv · Human,twinbridge
+FailBank,https://arxiv.org/abs/2609.39820,Self-evolving agents,Robot manipulation,Sim-CL,VLA,Cross-Ep,Weights · Rule Verif.,failbank
+CoachSI,https://arxiv.org/abs/2611.25529,Self-evolving agents,Robot manipulation,Sim-CL,WAM,Cross-Ep,Weights · Sim-Priv,coachsi
+PyRUA-REAL,https://arxiv.org/abs/2611.06768,Self-evolving agents,Robot manipulation,S+R,Rule · Code/Tool,Cross-Ep,Skill · Rule Verif.,pyrua
+ACE-CaP-0,https://arxiv.org/abs/2611.16872,Self-evolving agents,Robot manipulation,Real,Rule · Code/Tool,Cross-Ep,Skill · Human · Sim-Priv,acecap
+ReSkill,https://arxiv.org/abs/2611.10510,Self-evolving agents,Robot manipulation,S+R,Rule · Code/Tool,Cross-Ep,Skill · Sim-Priv,reskill
+LEXP,https://arxiv.org/abs/2610.41320,Self-evolving agents,Robot manipulation,Real,Rule · Ext-VLM,Cross-Ep,Mem/Rule · Judge,lexp
+RoboACE,https://arxiv.org/abs/2611.13034,Self-evolving agents,Robot manipulation,Sim-CL,VLA · Ext-VLM,Cross-Ep,Harness · Frozen Snap.,roboace
+FastHarness,https://arxiv.org/abs/2610.31427,Self-evolving agents,Robot manipulation,Sim-CL,VLA · Ext-VLM,Val/Unc · Cross-Ep,Harness · Judge,fastharness
+SOLVE (keyposes),https://arxiv.org/abs/2611.34750,Self-evolving agents,Robot manipulation,S+R,Rule · Code/Tool,Event · Cross-Ep,Mem/Rule · Sim-Priv,solvekp
+ESI,https://arxiv.org/abs/2611.18176v2,Self-evolving agents,Robot manipulation,Sim-CL,VLA · Ext-VLM,Setup · Cross-Ep,Weights · Judge,esi
+RoboEvo²,https://arxiv.org/abs/2611.34675,Self-evolving agents,Robot manipulation,S+R,VLA · Code/Tool,Cross-Ep,Weights · Skill · Sim-Priv,roboevo2
+TinyAstral,https://arxiv.org/abs/2610.41216,Self-evolving agents,Robot manipulation,S+R,Rule · Code/Tool,Cross-Ep,Harness · Weights · Sim-Priv,tinyastral
+JiL,https://arxiv.org/abs/2611.30188,Self-evolving agents,Robot manipulation,S+R,WAM · Ext-VLM,Val/Unc · Cross-Ep,Weights · Sim-Priv,jil
+REINS,https://arxiv.org/abs/2611.10748,Self-evolving agents,Autonomous driving,Sim-CL · Sim-OL,Rule · Ext-VLM,Event · Cross-Ep,Mem/Rule · Rule Verif.,reins
+EvoAD,https://arxiv.org/abs/2610.23886,Self-evolving agents,Autonomous driving,Sim-OL · Sim-CL,E2E · WAM,Cross-Ep,Mem/Rule · Judge,evoad
+ROSE-Drive,https://arxiv.org/abs/2611.30438,Self-evolving agents,Autonomous driving,Sim-CL,E2E · Ext-VLM,Fixed · Cross-Ep,Skill · Harness · Rule Verif.,rosedrive
+AgentMoT,https://arxiv.org/abs/2611.30389,Self-evolving agents,Autonomous driving,Sim-CL,MoT · Shared,Event · Val/Unc · Cross-Ep,Weights · Skill · Rule Verif.,agentmot

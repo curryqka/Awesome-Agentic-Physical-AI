@@ -1,0 +1,248 @@
+{
+  "all_systems": {
+    "n": 55,
+    "hardware": 28,
+    "resource": 19,
+    "both": 10
+  },
+  "agentic": {
+    "n": 45,
+    "hardware": 23,
+    "resource": 15,
+    "both": 7
+  },
+  "paradigms": {
+    "Pre-agentic": {
+      "n": 10,
+      "hardware": 5,
+      "resource": 4,
+      "both": 3,
+      "robotics": {
+        "n": 5,
+        "hardware": 5,
+        "resource": 3,
+        "both": 3
+      },
+      "driving": {
+        "n": 5,
+        "hardware": 0,
+        "resource": 1,
+        "both": 0
+      },
+      "gap_pp": 100.0
+    },
+    "Programmatic": {
+      "n": 8,
+      "hardware": 6,
+      "resource": 1,
+      "both": 1,
+      "robotics": {
+        "n": 7,
+        "hardware": 6,
+        "resource": 1,
+        "both": 1
+      },
+      "driving": {
+        "n": 1,
+        "hardware": 0,
+        "resource": 0,
+        "both": 0
+      },
+      "gap_pp": 85.71
+    },
+    "Dual-system": {
+      "n": 14,
+      "hardware": 6,
+      "resource": 7,
+      "both": 4,
+      "robotics": {
+        "n": 8,
+        "hardware": 5,
+        "resource": 5,
+        "both": 3
+      },
+      "driving": {
+        "n": 6,
+        "hardware": 1,
+        "resource": 2,
+        "both": 1
+      },
+      "gap_pp": 45.83
+    },
+    "Unified": {
+      "n": 4,
+      "hardware": 1,
+      "resource": 1,
+      "both": 0,
+      "robotics": {
+        "n": 1,
+        "hardware": 1,
+        "resource": 0,
+        "both": 0
+      },
+      "driving": {
+        "n": 3,
+        "hardware": 0,
+        "resource": 1,
+        "both": 0
+      },
+      "gap_pp": 100.0
+    },
+    "Self-evolving": {
+      "n": 19,
+      "hardware": 10,
+      "resource": 6,
+      "both": 2,
+      "robotics": {
+        "n": 15,
+        "hardware": 10,
+        "resource": 3,
+        "both": 2
+      },
+      "driving": {
+        "n": 4,
+        "hardware": 0,
+        "resource": 3,
+        "both": 0
+      },
+      "gap_pp": 66.67
+    }
+  },
+  "sensitivity": {
+    "All systems": {
+      "robotics": {
+        "n": 36,
+        "hardware": 27,
+        "resource": 12,
+        "both": 9
+      },
+      "driving": {
+        "n": 19,
+        "hardware": 1,
+        "resource": 7,
+        "both": 1
+      },
+      "gap_pp": 69.74
+    },
+    "Agentic only": {
+      "robotics": {
+        "n": 31,
+        "hardware": 22,
+        "resource": 9,
+        "both": 6
+      },
+      "driving": {
+        "n": 14,
+        "hardware": 1,
+        "resource": 6,
+        "both": 1
+      },
+      "gap_pp": 63.82
+    },
+    "Agentic, excluding open-loop-only systems": {
+      "robotics": {
+        "n": 31,
+        "hardware": 22,
+        "resource": 9,
+        "both": 6
+      },
+      "driving": {
+        "n": 12,
+        "hardware": 1,
+        "resource": 6,
+        "both": 1
+      },
+      "gap_pp": 62.63
+    },
+    "Agentic minus Programmatic": {
+      "robotics": {
+        "n": 24,
+        "hardware": 16,
+        "resource": 8,
+        "both": 5
+      },
+      "driving": {
+        "n": 13,
+        "hardware": 1,
+        "resource": 6,
+        "both": 1
+      },
+      "gap_pp": 58.97
+    },
+    "Agentic minus Dual-system": {
+      "robotics": {
+        "n": 23,
+        "hardware": 17,
+        "resource": 4,
+        "both": 3
+      },
+      "driving": {
+        "n": 8,
+        "hardware": 0,
+        "resource": 4,
+        "both": 0
+      },
+      "gap_pp": 73.91
+    },
+    "Agentic minus Unified": {
+      "robotics": {
+        "n": 30,
+        "hardware": 21,
+        "resource": 9,
+        "both": 6
+      },
+      "driving": {
+        "n": 11,
+        "hardware": 1,
+        "resource": 5,
+        "both": 1
+      },
+      "gap_pp": 60.91
+    },
+    "Agentic minus Self-evolving": {
+      "robotics": {
+        "n": 16,
+        "hardware": 12,
+        "resource": 6,
+        "both": 4
+      },
+      "driving": {
+        "n": 10,
+        "hardware": 1,
+        "resource": 3,
+        "both": 1
+      },
+      "gap_pp": 65.0
+    }
+  },
+  "resource_types": {
+    "calls": 5,
+    "compute": 3,
+    "money": 1,
+    "none": 36,
+    "rate": 3,
+    "time": 5,
+    "tokens": 2
+  },
+  "matched_improver": {
+    "na": 36,
+    "no": 19
+  },
+  "benchmarks": {
+    "n": 34,
+    "groups": {
+      "general": 8,
+      "humanoid": 8,
+      "targeted": 18
+    },
+    "hardware": 12,
+    "continual_or_revision": 4,
+    "protocols": {
+      "LIBERO": "Continual",
+      "RoboCasa365": "Continual",
+      "EmbodiedCLBench": "Continual",
+      "VABAR": "Revision"
+    },
+    "both": 0
+  }
+}

@@ -2,7 +2,7 @@
 
 > Agentic4PAI is the companion project for A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution by Kangan Qian and coauthors. The author preprint (Zenodo, 9 December 2026, DOI 10.5281/zenodo.25022311) compares fast-slow control within episodes and self-evolution across episodes in robot manipulation, mobile navigation, and autonomous driving.
 
-Table 3 compares 55 systems across five paradigms. The GitHub guide expands this to 167 systems. Its 773-work index includes 506 bibliography entries and 267 additional readings.
+Table 3 compares 55 systems across five paradigms. The GitHub guide expands this to 167 systems. Its 775-work index includes 508 V2 bibliography entries and 267 additional readings.
 
 ## Paper
 
@@ -16,6 +16,10 @@ Table 3 compares 55 systems across five paradigms. The GitHub guide expands this
 
 - [Agentic4PAI system comparison](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html): All 55 Table 3 entries, grouped by paradigm, with evaluation settings, reasoning schedules, retained updates and primary sources.
 - [System data (JSON)](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.json): The same comparison for programmatic use.
+
+## V2 deployment evidence
+
+The [analysis and replication code](https://github.com/curryqka/Awesome-Agentic-Physical-AI/tree/main/analysis) use the 55 systems and 34 protocols in the original author preprint. Among 45 agentic entries, 22 of 31 robotics systems and one of 14 driving systems report hardware trials. These are sample counts. The Zenodo record above describes the December 9 preprint.
 
 ## Companion repository
 

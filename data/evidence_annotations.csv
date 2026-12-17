@@ -1,0 +1,56 @@
+system,key_result,resource,matched_improver,reported_comparison,note
+OpenVLA,Open 7B VLA; 16.5 points higher success than RT-2-X on 29 tasks,none,na,,
+ECoT,"Main single-instance setting with five-step reuse, +28 points over OpenVLA",none,na,,"Reuse interval, excluded from resource count"
+π₀,Flow-matching action expert; control at up to 50 Hz,rate,na,,
+Fast-WAM,Real towel folding: 190 ms per inference vs 810 ms for Fast-WAM-IDM,time,na,,
+GigaWorld-Policy,360 vs 3231 ms per step on A100; real success 83% vs Motus 76%,time,na,,
+DiffusionDrive,Two denoising steps; 88.1 PDMS on NAVSIM at 45 FPS,rate,na,,
+EMMA,Camera video plus text; CoT planning variant; compute is a deployment concern,none,na,,
+DiMA,"nuScenes, VAD-Base without ego status: mean L2 1.08 to 0.71 m, collisions 0.34% to 0.05%",none,na,,
+DRIFT,"Bench2Drive driving score 95.97 with the language model bypassed, 97.03 with periodic language-model calls",none,na,,
+Neuro-symbolic guard,"Runtime guard on TFv6, Fail2Drive generalization: success 70.7% to 81.3%; critical collisions down up to 53%",none,na,,
+Code as Policies,Language-model-written policy code over perception and control APIs,none,na,,
+SO-101 agent,"Twin macro score 83.2 vs about 61 for top learned policies; real 29/45 vs 24/45, McNemar p = 0.30",none,na,,
+Reins arm harness,GPT-6.1 Sol: 88% of real episodes across five tasks,none,na,,
+HITCH,"SIMPLE sim: 51% with zero, 95% with five target-task trajectories",none,na,,
+ForceHarness,"GPT-6 Astra, six real-arm tasks: 2/60 no-force vs 54/60 with harness",none,na,,
+ZAP,"Real 29/30, as GPT-6 Astra in the same harness; 6.2 vs 19.0 s per turn",time,na,,
+Robo-MOPD,One 9B planner: 72.9% on LIBERO-PRO and 44.8% on RoboCasa365,none,na,,
+MTRDrive,"88.3 PDMS in non-reactive NAVSIM, without CoT",none,na,,
+OpenHelix,CALVIN ABC-D mean chain length 3.45 vs 3.44 at 10- vs 60-step inference delay,none,na,,"Delay imposed by the experiment, excluded from primary count"
+Fast-in-Slow,"Theoretical 117.7 Hz with chunks of eight; +8 sim points, about +11 real",rate,na,,Theoretical rate
+Astra on RoboMME,"79.13% success, 3.63 Astra calls per episode. Sim pauses during planning",calls,na,,
+TUD,"75% fewer generalist calls than best fixed interval, higher real success",calls,na,,
+ASPEN,9.5% fewer NaVILA calls; baseline actions kept in 92.1% of episodes,calls,na,,
+LOGIV,"Real 17/30 vs 12/30 on the same π₀.₅, ten trials per task, no significance test",none,na,,
+RePlan-VLA,RoboCasa365 62.5% vs 40.6% for its executor alone,none,na,,Hardware test reported without success rate
+RoC,RMBench 99.6% vs 75.6% with 65.3% fewer tokens; real 22/30,tokens,na,,
+DriveVLM-Dual,VLM 410 ms on OrinX beside high-frequency E2E; vehicle-tested,time,na,,"Vehicle test and VLM latency, distinct observations"
+Senna,"nuScenes vs no DriveX pretraining: planning error down 35.59%, collision rate down 38.89%",none,na,,
+FASIONAD,"nuScenes vs GenAD without ego: L2 down 6.7%, collision rate down 28.1%",none,na,,
+SIGMA,50% fewer unnecessary cloud calls; navigation success up over 6%,calls,na,,
+AutoAgent0,"Vs standalone SparseDriveV2: success 63.4% to 83.4%, collisions/route 0.445 to 0.145",none,na,,
+Dual-process planner,CARLA red-light scenarios: 89% fewer collisions vs neural-only,none,na,,
+OneTwoVLA,"Reasons at critical moments, otherwise acts on latest reasoning",none,na,,
+AutoVLA,Fast and slow modes; GRPO cuts needless reasoning,none,na,,
+CoC-CFG,AlpaSim: 262/300 scenes vs 252/300 for base policy,none,na,,
+Scene-Adaptive VLA,SimLingo on Bench2Drive: 53.5% fewer estimated FLOPs per decision,compute,na,,Estimated FLOPs
+LWD,"16 dual-arm robots, 0.95 mean score across eight real tasks",none,no,Performance after fleet learning,
+TwinBridge,98% on five lab tasks with at most 25 min real interaction each,none,no,Performance with limited real interaction,"Interaction time, excluded from resource count"
+FailBank,"Success over AEGIS: +25.4 points for π₀.₅, +9.5 for π₀",none,no,Policy gains over a baseline,
+CoachSI,Unassisted: 47.4% pretrained; 56.8% and 59.3% after fine-tuning on image- and state-coach data,none,no,Fine-tuning with different coaching inputs,
+PyRUA-REAL,91.1% on eight real development tasks. Frozen programs score 84.4% on RoboDojo,none,no,Development and frozen program scores,
+ACE-CaP-0,Frozen programs succeed in 221/240 real trials,none,no,Frozen program trials,
+ReSkill,Development-set success 30.0% to 86.2%; 62/80 real trials,none,no,Development gains and hardware trials,
+LEXP,"Real 23/36 vs 19/36 memory only and 2/36 vanilla, three trials per task, no significance test",none,no,Memory configurations and vanilla policy,
+RoboACE,"74.0% on LIBERO-PRO, 15.0 points over initial deployment",none,no,Deployment before and after harness revision,
+FastHarness,97.19% vs prior 80% on four RoboDojo tasks; reviewer tokens down 57.2%,tokens,no,Task scores and reviewer tokens,
+SOLVE (keyposes),RoboDojo 74.5%; RoboLab 79.8% to 84.5%; Astra $1.7 per episode across both,money,no,Scores on two suites and episode cost,
+ESI,RoboDojo 29.68% to 49.41% with fixed prompt and skill catalog,none,no,Policy gains under fixed prompt and catalog,
+RoboEvo²,LIBERO-PRO policy alone 11.0% to 84.1%; G1-D hybrid 38/40,none,no,Standalone and hybrid policy outcomes,
+TinyAstral,RoboTwin-50 33.4% to 63.6%; 4B student 62.8% at about 1/5 the accelerator time,compute,no,System gains and student accelerator time,Hardware test reported without success rate
+JiL,RoboTwin 2.0: 39.8%; 74.5% with takeover; 63.4% distilled alone,none,no,Assisted and distilled policy outcomes,
+REINS,"1.9–4.6 ms for synchronous action selection, 1.59 s mean rule-miss cycle on Highway",time,no,Action selection and rule-miss timing,
+EvoAD,Reflection gains on NAVSIM and reactive NavHard with frozen base planner,none,no,Planner performance after reflection,
+ROSE-Drive,Longest6 driving score 25 to 52 for AutoMoT and 22 to 47 for SimLingo; new driving-model calls on under 29% of steps,calls,no,Driving scores and model call frequency,
+AgentMoT,Bench2Drive v0.0.3 driving score 94.48; estimated compute per tick 209.25 to 103.57 ms,compute,no,Driving score and estimated compute,Estimated compute time

@@ -4,9 +4,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The current survey bibliography contains **506 works**. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
+The V2 bibliography contains **508 works**, including two additional December surveys. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
 
-本索引收录当前综述书目的 **506 条文献**。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
+本索引收录 V2 书目的 **508 条文献**，含两篇新增的 12 月综述。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
 
 [Manuscript bibliography · 稿件书目](#bibliography) · [Further reading · 拓展阅读](#further-reading)
 
@@ -23,7 +23,7 @@ The current survey bibliography contains **506 works**. Section numbers show whe
 | [A Full-Ledger Counterfactual Audit of Adaptive Reasoning](https://arxiv.org/abs/2611.22778) | §6 |
 | [Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals](https://arxiv.org/abs/2611.09130) | §6 |
 
-### 2026 (349)
+### 2026 (351)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
@@ -160,6 +160,7 @@ The current survey bibliography contains **506 works**. Section numbers show whe
 | [Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses](https://arxiv.org/abs/2611.22299) | Bibliography only / 仅书目 |
 | [HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation](https://arxiv.org/abs/2611.02660) | §2 |
 | [Herding End-to-End Autonomous Driving via Neuro-Symbolic Safety Guards](https://arxiv.org/abs/2608.11451) | §1, §2, §3, §4, §6 |
+| [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999) | §2 |
 | [HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface](https://arxiv.org/abs/2609.20659) | §5 |
 | [Hindsight Self-Distillation: Teaching Robots to Act from the Present](https://arxiv.org/abs/2611.25777) | §5 |
 | [HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness](https://arxiv.org/abs/2611.08039) | §2, §3 |
@@ -242,6 +243,7 @@ The current survey bibliography contains **506 works**. Section numbers show whe
 | [ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving](https://iclr.cc/virtual/2026/poster/10010169) | §3 |
 | [Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction](https://arxiv.org/abs/2611.15651) | §5 |
 | [Recoverability policy editing for closed-loop safety in autonomous driving](https://arxiv.org/abs/2611.34403) | §6 |
+| [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775) | §3 |
 | [Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation](https://arxiv.org/abs/2610.38266) | §1, §2, §3, §5, §6, §7 |
 | [Recursive Self-Improvement of Exoskeleton Assistance Policies through Human-in-the-Loop Feedback](https://arxiv.org/abs/2611.01581) | §3 |
 | [Reflex: Fast Robot Policy Serving by Reusing and Correcting Past Actions](https://arxiv.org/abs/2611.00524) | §2 |
