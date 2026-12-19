@@ -11,7 +11,9 @@
 
 [Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Compare 55 systems](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 783 entries](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
-**[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** is the companion reading list for **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution** by Kangan Qian et al. [Zenodo preprint](https://zenodo.org/records/25022311) · [DOI 10.5281/zenodo.25022311](https://doi.org/10.5281/zenodo.25022311)
+**[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** is the companion reading list and data repository for the survey by Kangan Qian et al.
+
+**Original preprint** · Qian, K., et al. (2026). *A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution* [Preprint]. [Zenodo](https://zenodo.org/records/25022311). https://doi.org/10.5281/zenodo.25022311 · [BibTeX](docs/citation.bib)
 
 The Agentic Physical AI survey compares 55 systems for robot manipulation, mobile navigation and autonomous driving. **Fast-slow control** asks when slow reasoning should guide a fast executor. **Self-evolution** asks which changes from experience survive into the next episode.
 
@@ -402,4 +404,4 @@ Suggestions and corrections are welcome. Please include the original paper or pr
 
 ## Citation
 
-See the [citation on the project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#citation) or download the [BibTeX entry](docs/citation.bib).
+See the [citation on the project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#citation) or select **Cite this repository** on GitHub for the [preferred citation](CITATION.cff).

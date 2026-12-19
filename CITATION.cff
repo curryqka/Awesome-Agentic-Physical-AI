@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this reading list or its data, please cite the original survey preprint on Zenodo."
+type: dataset
+title: "Agentic4PAI: Reading list and survey data"
+authors:
+  - name: Agentic4PAI contributors
+repository-code: https://github.com/curryqka/Awesome-Agentic-Physical-AI
+url: https://curryqka.github.io/Awesome-Agentic-Physical-AI/
+preferred-citation:
+  type: generic
+  title: "A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution"
+  authors:
+    - family-names: Qian
+      given-names: Kangan
+    - family-names: Huang
+      given-names: Zilin
+    - family-names: Han
+      given-names: Qijun
+    - family-names: Jiao
+      given-names: Siwen
+    - family-names: Jiang
+      given-names: Sicong
+    - family-names: Pu
+      given-names: Shu
+    - family-names: Song
+      given-names: Selena
+    - family-names: Cho
+      given-names: Youngseo
+    - family-names: Liu
+      given-names: Yanqing
+    - family-names: Wang
+      given-names: Zijun
+    - family-names: Zhang
+      given-names: Letian
+    - family-names: Tu
+      given-names: Haoqin
+    - family-names: Wu
+      given-names: Juncheng
+    - family-names: Huang
+      given-names: Xiaoke
+    - family-names: Qi
+      given-names: Tianhao
+    - family-names: Zhou
+      given-names: Yuyin
+    - family-names: Xie
+      given-names: Cihang
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25022311"
+  url: https://zenodo.org/records/25022311
