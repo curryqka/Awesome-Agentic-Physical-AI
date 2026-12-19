@@ -4,9 +4,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-The V2 bibliography contains **508 works**, including two additional December surveys. Section numbers show where each work is cited in the manuscript, including tables. Entries present only in the bibliography are marked “Bibliography only”. Years follow the bibliography. The index also includes 267 further readings: 13 selected for this repository and 254 in-scope works from the authors' paper-tracking pool that the manuscript does not cite. Pool entries carry titles and dates from DataCite records of their arXiv versions; their topic labels are preliminary.
+The V2 bibliography lists **516 sources**, with selected work through December 17, 2026. Section numbers identify the 470 sources cited in the text or tables. The other 46 are marked “Bibliography only”. Years follow the bibliography. The [streaming control guide](README.md#streaming-control) introduces the new sources for §6.2. There are 267 further readings, including 13 selected for this repository and 254 in-scope papers from the authors’ tracking pool. Pool entries use the titles and dates of arXiv versions recorded by DataCite. Their topic labels are preliminary.
 
-本索引收录 V2 书目的 **508 条文献**，含两篇新增的 12 月综述。章节号涵盖正文和表格中的引用，“仅书目”表示该条目只出现在书目文件中。年份沿用书目记录。另列 267 篇拓展阅读：13 篇为本仓库精选，254 篇来自作者论文追踪候选池中属于综述范围、但稿件未引用的工作。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
+V2 书目共 **516 条**，选录至 2026 年 12 月 17 日。正文或表格引用的 470 条标明了引用章节，其余 46 条标为“仅书目”。年份沿用书目记录。第 6.2 节的新增工作见[流式控制导读](README.zh-CN.md#流式控制)。另列 267 篇拓展阅读，其中 13 篇为本仓库精选，254 篇来自作者跟踪的候选池。候选池条目的题名与日期取自 arXiv 版本的 DataCite 记录，主题标注为初步归类。
 
 [Manuscript bibliography · 稿件书目](#bibliography) · [Further reading · 拓展阅读](#further-reading)
 
@@ -23,7 +23,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [A Full-Ledger Counterfactual Audit of Adaptive Reasoning](https://arxiv.org/abs/2611.22778) | §6 |
 | [Auditing Grasp Feasibility Predictors with Planner-Verified Counterfactuals](https://arxiv.org/abs/2611.09130) | §6 |
 
-### 2026 (351)
+### 2026 (358)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
@@ -108,6 +108,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [DrivingAgent: Design and Scheduling Agents for Autonomous Driving Systems](https://arxiv.org/abs/2606.12236) | §3 |
 | [Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models](https://arxiv.org/abs/2611.33799) | §3 |
 | [Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538) | §4 |
+| [DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation](https://arxiv.org/abs/2601.22153) | §6 |
 | [E0.5: Scalable World-Action Modeling on 3D Foundation Models through Future Geometry Prediction and Backbone Mixtures](https://arxiv.org/abs/2610.36011) | §2 |
 | [Edit, Don't Imitate: Minimal-Edit On-Policy Distillation for Multimodal Reasoning](https://arxiv.org/abs/2610.30231) | Bibliography only / 仅书目 |
 | [Efficient World-Model Planning via Physics-Guided Search Distillation](https://arxiv.org/abs/2611.24171) | Bibliography only / 仅书目 |
@@ -203,6 +204,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [Masked Erosion: How Acceptance Gates Lose Redundant Safeguards in Self-Improving Agents](https://arxiv.org/abs/2610.38392) | §6, §7 |
 | [MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment](https://arxiv.org/abs/2610.38248) | §3 |
 | [Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?](https://arxiv.org/abs/2611.24076) | §6 |
+| [Meet Skydive](https://openai.com/index/meet-skydive/) | §6 · Interface documentation / 接口说明 |
 | [MemVLN: Streaming Episodic Memory for Vision-Language Navigation](https://arxiv.org/abs/2610.35066) | §2 |
 | [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444) | §4 |
 | [MTRDrive: Memory-Tool Synergistic Reasoning for Robust Autonomous Driving in Corner Cases](https://doi.org/10.1109/ICRA57385.2026.11697309) | §1, §2, §3, §4 |
@@ -219,6 +221,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [OmniBrain-0: A Unified Agentic Model for Embodied Intelligence](https://arxiv.org/abs/2610.36013) | §5 |
 | [OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ebfabf372037aaa4a8d92c9b457ece3e-Abstract-Conference.html) | §1, §3, §7 |
 | [OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model](https://ojs.aaai.org/index.php/AAAI/article/view/38386) | §3 |
+| [PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations](https://arxiv.org/abs/2610.28019) | §6 |
 | [PAD: Policy-Aware Data Valuation for Autonomous Driving](https://arxiv.org/abs/2611.25604) | §5 |
 | [Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179) | §4, §5, §6, §7 |
 | [Physical AI: A Survey of Models, Learning, Systems, and Open Challenges](https://arxiv.org/abs/2610.21171) | §1 |
@@ -292,6 +295,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning](https://arxiv.org/abs/2606.17011) | §5 |
 | [RoXDrive: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving via Action-Faithful Rollouts](https://arxiv.org/abs/2609.36851) | §3, §5 |
 | [RSKD: Grounding Semantic Consistency in Driving VLMs via Distillation](https://arxiv.org/abs/2610.34689) | §5 |
+| [RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287) | §6 |
 | [SAGE-Drive: Benefit-Aware Adaptive Reasoning for Autonomous Driving Planning](https://arxiv.org/abs/2611.29947) | §6 |
 | [SAM3D-Guided Object-Centric Representation Alignment for Vision-Language-Action Models](https://arxiv.org/abs/2607.25912) | §2 |
 | [SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control](https://arxiv.org/abs/2611.30957) | §6 |
@@ -321,12 +325,15 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750) | §3 |
 | [Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation](https://arxiv.org/abs/2611.07229) | §2 |
 | [Streaming Failure Forecasting: VLA Failure Monitors That Keep Learning After Deployment](https://arxiv.org/abs/2611.11688) | §6 |
+| [StreamRUA: Full-Duplex Streaming Robot-Use Agents](https://arxiv.org/abs/2612.26902) | §6 |
 | [Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation](https://arxiv.org/abs/2611.38676) | §5, §6, §7 |
+| [SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](https://arxiv.org/abs/2612.28275) | §6 |
 | [SWEEP-Bench: Do Embodied Policies Act on the Speed They See?](https://arxiv.org/abs/2611.30637) | §6 |
 | [TAD: Distilling Vision-Language-Action Policies from Teacher Trajectories Alone](https://arxiv.org/abs/2610.33650) | §5 |
 | [Teaching a Tree to Recover: Online Distillation of an LLM Supervisor with Counterfactual Replay](https://arxiv.org/abs/2610.39775) | §3 |
 | [The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement](https://arxiv.org/abs/2609.11873) | Bibliography only / 仅书目 |
 | [The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](https://arxiv.org/abs/2611.23068) | §6 |
+| [The safety and scalability trade-off over 20 years of autonomous driving](https://doi.org/10.1038/s41586-026-11374-x) | §6 |
 | [TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents](https://arxiv.org/abs/2610.41216) | §3 |
 | [TipDex-VTLA: Learning to Refine Actions with Visual Reliability and Tactile Feedback for Dexterous Manipulation](https://arxiv.org/abs/2611.25683) | §2 |
 | [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) | §5 |
@@ -379,7 +386,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control](https://arxiv.org/abs/2611.29277) | §3 |
 | [π*₀.₆: a VLA That Learns From Experience](https://www.roboticsproceedings.org/rss22/p087.html) | §3 |
 
-### 2025 (60)
+### 2025 (61)
 
 | Title · 题名 | Survey section · 引用位置 |
 |---|---|
@@ -431,6 +438,7 @@ The V2 bibliography contains **508 works**, including two additional December su
 | [PriorMotion: Generative Class-Agnostic Motion Prediction with Raster-Vector Motion Field Priors](https://openaccess.thecvf.com/content/ICCV2025/html/Qian_PriorMotion_Generative_Class-Agnostic_Motion_Prediction_with_Raster-Vector_Motion_Field_Priors_ICCV_2025_paper.html) | §2 |
 | [Qwen2.5-VL Technical Report](https://arxiv.org/abs/2502.13923) | §5 |
 | [Qwen3-VL Technical Report](https://arxiv.org/abs/2511.21631) | §3 |
+| [Real-Time Execution of Action Chunking Flow Policies](https://proceedings.neurips.cc/paper_files/paper/2025/hash/300ccb2187dedd4edcc07f7e76d8e553-Abstract-Conference.html) | §6 |
 | [ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation](https://proceedings.mlr.press/v270/huang25g.html) | §2, §3 |
 | [Robotic Control via Embodied Chain-of-Thought Reasoning](https://proceedings.mlr.press/v270/zawalski25a.html) | §3 |
 | [SimLingo: Vision-Only Closed-Loop Autonomous Driving with Language-Action Alignment](https://openaccess.thecvf.com/content/CVPR2025/html/Renz_SimLingo_Vision-Only_Closed-Loop_Autonomous_Driving_with_Language-Action_Alignment_CVPR_2025_paper.html) | §3 |

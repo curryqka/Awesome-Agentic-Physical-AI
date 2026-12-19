@@ -9,13 +9,13 @@
 
 **English** | [简体中文](README.zh-CN.md) · [中文论文导读](https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/)
 
-[Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Compare 55 systems](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 775 works](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI project page](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [Compare 55 systems](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [Preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [Full paper index · 783 entries](PAPERS.md) · [Plain-text resource guide](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 **[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** is the companion reading list for **A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution** by Kangan Qian et al. [Zenodo preprint](https://zenodo.org/records/25022311) · [DOI 10.5281/zenodo.25022311](https://doi.org/10.5281/zenodo.25022311)
 
 The Agentic Physical AI survey compares 55 systems for robot manipulation, mobile navigation and autonomous driving. **Fast-slow control** asks when slow reasoning should guide a fast executor. **Self-evolution** asks which changes from experience survive into the next episode.
 
-**V2 deployment analysis** · [Reproduce the figure and counts](analysis/README.md) · [Inspect the annotations](data/evidence_annotations.csv)
+**[V2 author preprint, 19 December 2026](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/Agentic4PAI-V2.pdf)** · [Reproduce the figure and counts](analysis/README.md) · [Inspect the annotations](data/evidence_annotations.csv)
 
 Among 45 agentic systems, 22 of 31 in manipulation and navigation report hardware trials, compared with one of 14 in driving. Omitting each agentic paradigm in turn leaves a gap of 59.0–73.9 percentage points. The analysis uses the same systems and benchmarks as Tables 3 and 4 of the original preprint.
 
@@ -28,6 +28,7 @@ Among 45 agentic systems, 22 of 31 in manipulation and navigation report hardwar
 - [Landmark reading guide](#landmark-reading-guide)
 - [Full paper index](PAPERS.md)
 - [Overview](#overview)
+- [Streaming control](#streaming-control)
 - [Representative systems](#representative-systems)
 - [Benchmarks and evaluations](#benchmarks-and-evaluations)
 - [Training and evaluation](#training-and-evaluation)
@@ -56,9 +57,17 @@ A system counts as agentic if its deployed configuration uses S2 guidance during
 
 The survey compares four within-episode designs. A pre-agentic baseline runs a single executor, which may include inline reasoning at every step or at a set interval, or a runtime guard. Programmatic and tool-using agents write code, compose skills or call tools to carry out a task. In a fast-slow dual system, a slow branch guides an action or trajectory executor during control. In a unified fast-slow model, the executor controls the timing, amount or influence of its own deliberation. **Self-evolution is a cross-episode property** that can extend any of these designs. The list groups systems with retained updates under self-evolving agents and all others by their deployed within-episode design.
 
+## Streaming control
+
+A cup slides as the gripper approaches. How late can a new observation still change the grasp? The V2 discussion in §§6.2 and 7.3 follows this question through the control loop.
+
+- [RTC](https://proceedings.neurips.cc/paper_files/paper/2025/hash/300ccb2187dedd4edcc07f7e76d8e553-Abstract-Conference.html) predicts the next action chunk while the robot executes the current one. [DynamicVLA](https://arxiv.org/abs/2601.22153) skips actions whose execution times have passed. [PACT-VLA](https://arxiv.org/abs/2610.28019) uses a fresh observation to choose among candidate chunks before execution.
+- [StreamRUA](https://arxiv.org/abs/2612.26902) checks queued commands against live observations and can interrupt motion. In [SuperServo](https://arxiv.org/abs/2612.28275), the [Skydive interface](https://openai.com/index/meet-skydive/) lets the planner observe a simulated arm in motion and revise upcoming waypoints.
+- [RUABench](https://arxiv.org/abs/2612.25287) tests how much extra reasoning helps when a simulated scene can change during inference. For a given S2 budget, how often does the correction reach the robot in time?
+
 ## Representative systems
 
-This section lists **167 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 3 (55 systems in total), followed by additional systems in the companion guide (112 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. Table 3 reports the specific settings reviewed in the manuscript, which covers work through early December 2026.
+This section lists **167 systems** across five paradigms. Each group starts with the comparison rows from the survey’s Table 3 (55 systems in total), followed by additional systems in the companion guide (112 in total). Each added entry describes how the system produces actions, plans a trajectory or learns from execution. We fixed the Table 3 comparison in early December 2026. V2 discusses selected related work through December 17.
 
 **Domain:** Manip. = manipulation; Nav. = navigation; AD = autonomous driving. **Evaluation:** Sim-OL = open-loop simulation or logged-scene scoring; Sim-CL = closed-loop simulation; Real = real-world; S+R = simulation and real-world. **Updates:** Frozen = no retained update; Cross-Ep = computation across episodes. **Architecture:** E2E = learned policy without language; VLA = vision-language-action model; WAM = world-action model; MoT = mixture of transformers; Ext-VLM = separate S2 model; Shared = S2 shares weights with S1; Code/Tool = program or tool-based guidance; Unified = one model sets the timing, amount or influence of its own deliberation at deployment, with no separate S2 call; models whose slow pathway serves only training, or whose inline reasoning follows a fixed interval, are listed as pre-agentic baselines. **Triggers:** Setup = task start or subtask boundary; Event = scene change or execution feedback; Val/Unc = value- or uncertainty-driven; Fixed = set interval. **Signals:** Sim-Priv = privileged simulator information; Rule Verif. = rule verifier; Judge = learned evaluator; Frozen Snap. = fixed evaluation snapshots. A dash denotes no such protocol in the named evaluation. Consult the manuscript for full definitions and context.
 

@@ -2,14 +2,15 @@
 
 > Agentic4PAI is the companion project for A Survey of Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution by Kangan Qian and coauthors. The author preprint (Zenodo, 9 December 2026, DOI 10.5281/zenodo.25022311) compares fast-slow control within episodes and self-evolution across episodes in robot manipulation, mobile navigation, and autonomous driving.
 
-Table 3 compares 55 systems across five paradigms. The GitHub guide expands this to 167 systems. Its 775-work index includes 508 V2 bibliography entries and 267 additional readings.
+Table 3 compares 55 systems across five paradigms. The GitHub guide expands this to 167 systems. The [paper index](https://github.com/curryqka/Awesome-Agentic-Physical-AI/blob/main/PAPERS.md) lists 783 sources, including 516 V2 bibliography entries and 267 additional readings.
 
 ## Paper
 
 - [Project homepage](https://curryqka.github.io/Awesome-Agentic-Physical-AI/): Paper title, authors, figures, and citation information.
 - [Abstract](https://curryqka.github.io/Awesome-Agentic-Physical-AI/#abstract): The preprint abstract in HTML.
 - [Zenodo preprint](https://zenodo.org/records/25022311): Publication record and DOI.
-- [Author preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf): Searchable full text with figures and references.
+- [V2 author preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/Agentic4PAI-V2.pdf): Agentic Systems in the Physical World: From Fast-Slow Control to Self-Evolution. Author revision dated 19 December 2026, including streaming control in Section 6.2. The Zenodo DOI identifies the original only.
+- [Original author preprint PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf): Searchable full text with figures and references.
 - [BibTeX](https://curryqka.github.io/Awesome-Agentic-Physical-AI/citation.bib): Citation for the author preprint.
 
 ## System comparison
@@ -20,6 +21,8 @@ Table 3 compares 55 systems across five paradigms. The GitHub guide expands this
 ## V2 deployment evidence
 
 The [analysis and replication code](https://github.com/curryqka/Awesome-Agentic-Physical-AI/tree/main/analysis) use the 55 systems and 34 protocols in the original author preprint. Among 45 agentic entries, 22 of 31 robotics systems and one of 14 driving systems report hardware trials. These are sample counts. The Zenodo record above describes the December 9 preprint.
+
+The [V2 streaming control guide](https://github.com/curryqka/Awesome-Agentic-Physical-AI#streaming-control) links to work through December 17, 2026 on overlapping inference and execution, revising actions with new observations and measuring corrections under real-time deadlines.
 
 ## Companion repository
 

@@ -9,7 +9,7 @@
 
 [English](README.md) | **简体中文**
 
-[Agentic4PAI 中文导读](https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/) · [英文项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [对比 55 个系统](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 775 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
+[Agentic4PAI 中文导读](https://curryqka.github.io/Awesome-Agentic-Physical-AI/zh/) · [英文项目主页](https://curryqka.github.io/Awesome-Agentic-Physical-AI/) · [对比 55 个系统](https://curryqka.github.io/Awesome-Agentic-Physical-AI/agentic4pai-systems.html) · [预印本 PDF](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/agentic-systems-survey.pdf) · [完整文献索引 · 783 条](PAPERS.md) · [AI 阅读入口](https://curryqka.github.io/Awesome-Agentic-Physical-AI/llms.txt)
 
 **[Agentic4PAI](https://curryqka.github.io/Awesome-Agentic-Physical-AI/)** 是 Kangan Qian 等人撰写的《物理世界中的智能体系统综述：从快慢控制到自进化》的配套阅读清单。
 
@@ -17,7 +17,7 @@
 
 这篇具身智能与自动驾驶综述比较了机器人操作、移动导航和自动驾驶中的 55 个系统。**快慢控制**关注执行过程中何时需要慢速推理，**自进化**关注系统如何把执行经验转化为下次任务仍然有效的改变。
 
-**V2 定量分析** · [数据、代码和图表](analysis/README.md) · [逐行标注](data/evidence_annotations.csv)
+**[V2 作者预印本，2026 年 12 月 19 日](https://curryqka.github.io/Awesome-Agentic-Physical-AI/assets/Agentic4PAI-V2.pdf)** · [数据、代码和图表](analysis/README.md) · [逐行标注](data/evidence_annotations.csv)
 
 在 45 个符合文中智能体定义的系统中，机器人操作与导航有 22/31 报告实机测试，自动驾驶有 1/14 报告实车测试。依次去掉任一智能体范式，两组的差距为 59.0–73.9 个百分点。统计沿用原预印本的表 3 和表 4，仅描述所选样本。
 
@@ -30,6 +30,7 @@
 - [代表作导读](#代表作导读)
 - [完整文献索引](PAPERS.md)
 - [系统框架](#系统框架)
+- [流式控制](#流式控制)
 - [代表系统](#代表系统)
 - [基准与评测](#基准与评测)
 - [训练与评估](#训练与评估)
@@ -58,9 +59,17 @@
 
 综述比较四种回合内设计。前智能体基线运行单一执行器，其中可以包含每步或按固定间隔进行的内联推理，或运行时护栏。程序化与工具调用智能体通过编写程序、组合技能或调用工具来完成任务。在快慢双系统中，慢分支在控制过程中为生成动作或轨迹的执行器提供指导。在统一快慢模型中，执行器自行决定何时推理、投入多少计算，或让推理在多大程度上影响动作。**自进化描述的是跨回合保留更新的能力**，可与上述任一设计结合。系统列表将保留更新的系统归入自进化组，其余系统按部署时的回合内设计归类。
 
+## 流式控制
+
+夹爪伸向杯子时，杯子在桌上滑动了。最晚在哪一刻，新的观测还能改变这次抓取？V2 第 6.2 和 7.3 节沿着控制过程讨论这个问题。
+
+- [RTC](https://proceedings.neurips.cc/paper_files/paper/2025/hash/300ccb2187dedd4edcc07f7e76d8e553-Abstract-Conference.html) 在机器人执行当前动作段时预测下一段动作。[DynamicVLA](https://arxiv.org/abs/2601.22153) 跳过已错过执行时刻的动作。[PACT-VLA](https://arxiv.org/abs/2610.28019) 在执行前利用最新观测从候选动作段中做出选择。
+- [StreamRUA](https://arxiv.org/abs/2612.26902) 根据实时观测检查排队中的指令，必要时中断动作。在 [SuperServo](https://arxiv.org/abs/2612.28275) 的仿真实验中，规划器通过 [Skydive 接口](https://openai.com/index/meet-skydive/) 持续观察机械臂运动，修订后续路径点。
+- [RUABench](https://arxiv.org/abs/2612.25287) 让仿真场景在推理时继续变化，检验多花时间推理能带来多少收益。在给定的 S2 预算下，有多少次修正能赶在截止时间前生效？
+
 ## 代表系统
 
-本节按五种范式列出 **167 个系统**。每组先列论文表 3 的对照条目（共 55 项），再列配套仓库增补的系统（共 112 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 3 的评测设置对应稿件讨论的具体实验，文献覆盖至 2026 年 12 月上旬。
+本节按五种范式列出 **167 个系统**。每组先列论文表 3 的对照条目（共 55 项），再列配套仓库增补的系统（共 112 项），并说明它们如何生成动作、规划轨迹或利用执行经验。表 3 的比较样本于 2026 年 12 月上旬确定。V2 另选录了截至 12 月 17 日的相关工作。
 
 架构列按 S1、S2 的顺序排列。E2E 指不使用语言的端到端学习策略，VLA 指视觉语言动作模型，WAM 指世界动作模型，MoT 指混合 Transformer。“共享权重”表示 S2 与 S1 共享参数，但可独立调度。“统一模型”表示同一模型在部署时自行决定推理的时机、多少或影响，无需单独调度 S2；慢通路只在训练中使用、或内联推理按固定间隔进行的模型归入前智能体基线。“启动时”涵盖任务起点和子任务边界，场景变化或执行反馈可以触发“事件”类调用。“冻结”表示没有跨回合保留的更新。
 
